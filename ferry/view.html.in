@@ -1,0 +1,171 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Night Ferry · Homebrewt</title>
+<style>
+:root{color-scheme:dark;--bg:#061923;--card:#0d2833;--paper:#f4faf7;--muted:#aec6cf;--lime:#e3ff64;--sea:#6eeaca;--line:#224250;--red:#ffb988}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 30% 0,#103c48,transparent 42%),var(--bg);color:var(--paper);font:16px/1.5 'Segoe UI',system-ui,sans-serif}
+main{max-width:1200px;padding:0 26px;margin:auto}header,.row,.buttons{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}
+header{padding:20px 0;border-bottom:1px solid var(--line)}header strong{font-size:21px;letter-spacing:-.7px}header strong::before{content:"H";color:var(--lime);font-weight:950;font-size:25px;margin-right:9px}
+h1,h2,h3,p{margin:0}h1,h2{letter-spacing:-.045em;line-height:1.1}h1{font-size:clamp(42px,5.6vw,70px);margin:7px 0 12px}h2{font-size:34px;margin:6px 0 10px}h3{font-size:17px}
+p{max-width:830px;color:var(--muted);margin:8px 0 10px}section{margin:38px 0}
+a{font-weight:650;color:var(--lime);text-underline-offset:4px}.k,th,small{font:600 12px/1.4 Consolas,monospace;letter-spacing:1.2px;text-transform:uppercase;color:var(--sea)}
+em{font-style:normal;color:var(--lime)}.grid{display:grid;grid-template-columns:minmax(0,1fr) 345px;gap:16px;margin:24px 0}
+.panel{border:1px solid var(--line);background:var(--card);border-radius:18px;overflow:hidden}
+#scene{background:#09243a}svg{display:block;width:100%;height:auto;touch-action:manipulation}svg g[tabindex]{cursor:pointer}
+button,select{background:#163b48;color:var(--paper);border:1px solid #41606d;border-radius:9px;padding:10px 13px;font:600 14px 'Segoe UI',system-ui,sans-serif;max-width:100%;cursor:pointer}
+button:hover,select:hover{border-color:var(--sea)}button:disabled{opacity:.45;cursor:default}
+button.primary{background:var(--lime);border-color:var(--lime);color:#0c2831}
+.buttons{justify-content:flex-start;gap:7px}.pad{padding:18px}.pad p{font-size:14px}#status{color:#fff;font-size:16px;margin:0 0 11px;min-height:24px}
+aside{padding:18px;display:flex;flex-direction:column;gap:12px}aside .row{border-bottom:1px solid var(--line);padding-bottom:12px}aside label{font-size:14px}aside p{font-size:14px;margin:0}
+#signal{background:#07202b;border-radius:12px;padding:12px}#keys{margin:12px 0 8px}#keys button{flex:1}#lamp{color:var(--red)}
+.ok{color:var(--sea)}.no{color:var(--red)}#cargo,#release{flex-grow:1}.scroll{overflow:auto;margin-top:20px}
+table{border-collapse:collapse;width:100%;white-space:nowrap;text-align:left}td,th{padding:14px 16px;border-bottom:1px solid var(--line)}tbody tr:last-child td{border:none}th{background:#113542}
+#summary{font-size:18px;color:var(--paper)}#checks{color:var(--sea);font-size:14px}footer{color:var(--muted);padding:24px 0;border-top:1px solid var(--line)}
+details{border-bottom:1px solid var(--line)}summary{font-weight:650;cursor:pointer;padding:13px 0}pre{white-space:pre-wrap;overflow-wrap:anywhere;font:14px/1.5 Consolas,monospace;padding:16px;background:#04161f;color:#cbefec;max-height:530px;overflow:auto}
+:focus-visible{outline:3px solid #ffdb70;outline-offset:3px}small{display:block;color:var(--muted);font-size:11px}
+@media(max-width:890px){.grid{grid-template-columns:1fr}main{padding:0 16px}section{margin:25px 0}.pad,aside{padding:14px}button,select{font-size:13px;padding:9px}h2{font-size:28px}header{padding:12px 0}header .k{font-size:10px}td,th{padding:12px}#status{font-size:14px}header strong{font-size:19px}.k{font-size:11px}}
+</style></head>
+<body><main>
+<header><strong>Homebrewt</strong><span class="k">GameDev Intelligence</span><a href="#results">Trial records ↓</a></header>
+<section><span class="k">Playable experiment &nbsp; / &nbsp; GPT-6.3 Astra</span><h1>Night <em>Ferry</em></h1>
+<p>Walk the cargo to the ferry, flash the right two lights and sail to the far bank. Staff must be able to cross on foot. The crate must be too tall to follow them.</p>
+<div class="grid"><div class="panel"><div id="scene"></div>
+<div class="pad"><p id="status" aria-live="polite"></p><div class="buttons" id="moves"></div><p id="checks"></p>
+<div class="buttons"><button id="auto" class="primary">Replay crossing</button><button id="reset">Reset</button><button id="save">Save</button><button id="restore">Reload save</button></div>
+<p>Pick a nearby tile or use the movement buttons. Orange tiles have low beams. The star marks the cargo or staff position. Saves belong to this demo.</p></div></div>
+<aside class="panel"><div class="row"><label for="variant">Variant</label><select id="variant"><option value="0">01</option><option value="1">02</option><option value="2">03</option></select></div>
+<label for="arm">Builder input</label><select id="arm"><option value="A">A · Discovered rule</option><option value="B">B · Correct rule</option><option value="C">C · Installed controller</option></select>
+<div class="buttons"><select id="release" aria-label="Release"><option value="first">First release</option><option value="update" selected>Update</option></select><select id="cargo" aria-label="Traveller"><option value="cargo">Cargo</option><option value="staff">Staff</option></select></div>
+<div class="row"><label><input type="checkbox" id="storm" checked> Storm</label><label><input type="checkbox" id="cut"> Ferry disabled</label></div>
+<div id="signal"><small>Dock console &nbsp; / &nbsp; F</small><div id="keys" class="buttons"></div><strong id="lamp"></strong><p id="hint"></p></div>
+<h3 id="grade"></h3><p id="why"></p></aside></div>
+</section><section id="results"><span class="k">One family &nbsp; / &nbsp; Three variants</span><h2>What changed with assistance?</h2>
+<p id="summary"></p><p>The model chose two sequences of up to twelve presses. It committed to a five-light cycle and predicted two new rooms. Three separate builders then received its rule, the true rule, or the working controller. Each submitted a layout and then revised it for storms.</p>
+<div class="panel scroll"><table><thead><tr><th>Variant</th><th>Discovery</th><th>A · Own rule</th><th>B · Given rule</th><th>C · Controller</th><th>Discovery + A</th></tr></thead><tbody id="table"></tbody></table></div>
+<p>Choose a result to replay that submission. A builder passes if its controller and both releases work. Discovery requires the correct cycle and both full predictions. These variants share one layout puzzle and cannot support a model ranking.</p>
+</section>
+<section id="audit"><span class="k">Inspection &nbsp; / &nbsp; Selected variant</span><h2>Read the original answers</h2><p id="chosen"></p><div id="history"></div>
+<p>The models received text. Homebrewt supplied this renderer. Game logic and platform selections come from the recorded submissions. Every four-key press sequence is covered in the reference tests. The verifier checks 30 controller transitions for each build and uses reachability on a finite grid. The drawing is illustrative and does not grade rendering quality.</p></section>
+<footer>Homebrewt · Night Ferry · One observation per condition and variant · December 2026</footer></main><script>
+/*data*/
+
+const $=s=>document.getElementById(s), score=b=>b?'Pass':'Fail', cells=E.all;
+const live=()=>runs[+$('variant').value], choice=()=>live().runs[$('arm').value];
+let state,graph,tiles,trav,route,ready=false,timer=null,steps=0;
+function safelyDraw(){
+ let bits='<defs><linearGradient id="w" x2="0" y2="1"><stop stop-color="#071d38"/><stop offset="1" stop-color="#125465"/></linearGradient><linearGradient id="w2" x2="0" y2="1"><stop stop-color="#182539"/><stop offset="1" stop-color="#163e57"/></linearGradient></defs>';
+ const storm=$('storm').checked;
+ bits+='<rect width="800" height="505" fill="url(#'+(storm?'w2':'w')+')"/>';
+ for(let i=0;i<260;i++){
+  const x=(i*137.4)%815,y=(i*71.6)%506;
+  bits+='<path d="M'+x+' '+y+(storm?' l-6 8':' q6 2 16 0')+'" fill="none" stroke="#8dd3e2" opacity="'+(.07+i%5*.025)+'"/>';
+ }
+ function pt(k){const [x,z,y]=cells[k];return [331+69*(x-z),66+32*(x+z)-23*y]}
+ function label(x,y,t,c,sz=16){return '<text x="'+x+'" y="'+y+'" text-anchor="middle" fill="'+c+'" font-size="'+sz+'" font-weight="700" font-family="Segoe UI, sans-serif">'+t+'</text>'}
+ function poly(p,c){return '<polygon points="'+p.join(' ')+'" fill="'+c+'" stroke="#071b2c" stroke-width="2"/>'}
+ const next=graph[state.at]||[], ids=[...Object.keys(E.fixed),...tiles].sort((a,b)=>cells[a][0]+cells[a][1]-cells[b][0]-cells[b][1]);
+ const [ax,ay]=pt('F'),[bx,by]=pt('T');
+ bits+='<path d="M'+ax+' '+ay+' L'+bx+' '+by+'" stroke="'+($('cut').checked?'#ff9c7e':'#dfff76')+'" stroke-width="5" stroke-dasharray="7 7"/>';
+ for(const k of ids){
+  let [x,y]=pt(k),h=24+cells[k][2]*20;
+  const a=[x-58,y],b=[x,y+26],c=[x+58,y],d=[x,y-26], closed=storm&&cells[k][1]===1, low='em'.includes(k);
+  const fill=closed?'#365569':low?'#ffba62':k==='E'?'#dfff68':k==='S'?'#c1d7fe':'FT'.includes(k)?'#75baff':tiles.includes(k)?'#63e5bc':'#b3d6dc';
+  const usable=next.includes(k)&&state.at!=='E'&&!timer;
+  bits+='<g '+(usable?'tabindex="0" role="button" aria-label="Walk to '+k+'" data-move="'+k+'"':'')+'>';
+  bits+=poly([a,b,[x,y+26+h],[x-58,y+h]],'#234d64')+poly([c,b,[x,y+26+h],[x+58,y+h]],'#0e354b')+poly([a,b,c,d],fill);
+  if(usable)bits+='<path d="M'+(x-49)+' '+y+'l49 -21 49 21 -49 21z" fill="none" stroke="#fff" stroke-width="3"/>';
+  bits+=label(x,y+6,closed?'×':k,closed?'#f4c6ad':'#052334',20);
+
+  bits+='</g>';
+ }
+ const [sx,sy]=pt(state.at);
+ bits+='<g pointer-events="none" transform="translate('+sx+' '+sy+')"><circle r="19" fill="#ffdc62" stroke="#061b28" stroke-width="3"/><path d="M0 -13 L4 -4 14 -4 6 3 9 13 0 7 -9 13 -6 3 -14 -4 -4 -4Z" fill="#0a2533"/></g>';
+ bits+=label(93,37,storm?'STORM  /  z1 shut':'CALM WATER','#a6f2de',14)+label(682,37,$('cut').checked?'FERRY DISABLED':'FERRY  /  F → T',$('cut').checked?'#ffc997':'#defa80',14);
+ bits+=label(400,475,'S Start   ?   F Console   ?   T Landing   ?   E Exit','#c2e4e8',16);
+ $('scene').innerHTML='<svg viewBox="0 0 800 505" role="group" aria-label="Night Ferry harbour">'+bits+'</svg>';
+ $('scene').querySelectorAll('[data-move]').forEach(n=>{n.onclick=()=>go(n.dataset.move);n.onkeydown=e=>{if(['Enter',' '].includes(e.key)){e.preventDefault();n.onclick()}}});
+}
+function press(k){
+ if(trav||state.at!=='F'||!choice().grade.format)return;
+ let c=choice().rows[state.register][k];state.on=c==='*';state.register=state.on?0:Number(c)+1;steps++;render();
+}
+function go(k){
+ if(state.at==='E')return;
+ if((graph[state.at]||[]).includes(k)||k==='T'&&state.at==='F'&&state.on&&!trav&&!$('cut').checked){
+ state={at:k,register:0,on:false};steps++;render();
+ }
+}
+function seq(){
+ if(!choice().grade.format)return null;
+ const rows=choice().rows,q=new Map([[0,[]]]);
+ for(const [r,a] of q)for(let k=0;k<5;k++){
+   const c=rows[r][k];if(c==='*')return a.concat(k);
+   const next=1+Number(c);if(!q.has(next))q.set(next,a.concat(k));
+ }
+ return null;
+}
+function btn(where,title,action,disabled=false){
+ const b=document.createElement('button');b.textContent=title;b.onclick=action;b.disabled=disabled;$(where).append(b);return b;
+}
+function render(){
+ safelyDraw();
+ const winning=state.at==='E', atF=state.at==='F'&&!trav;
+ $('moves').replaceChildren();$('keys').replaceChildren();
+ if(!winning)for(const k of graph[state.at]||[])btn('moves','Walk to '+k,()=>go(k),!!timer);
+ if(atF)btn('moves','Sail to T',()=>go('T'),!!timer||!state.on||$('cut').checked);
+ for(let i=0;i<5;i++)btn('keys',i,()=>press(i),!atF||!!timer||!choice().grade.format);
+ $('lamp').textContent=atF?(state.on?'Signal open':state.register?'Stored key '+(state.register-1):'Waiting for input'):'Console at F';
+ $('lamp').style.color=state.on?'#e3ff64':'#ffc492';
+ $('hint').textContent='Keys 01234 → '+live().keys+'. Leaving F clears the signal.';
+ $('status').textContent=winning?(trav?'Staff reached the exit.':'Cargo delivered.')+'  '+steps+' actions.':(trav?'Walking':'Carrying cargo')+' at '+state.at+'  ·  '+steps+' actions';
+ $('checks').textContent=route?'Shortest route   '+[...route].join(' → '):'No route under these conditions.';
+ $('checks').style.color=route?'#70edc3':'#ffba80';
+ $('auto').disabled=!route||!!timer;
+ $('save').disabled=!!timer;$('restore').disabled=!!timer;
+ const g=choice().grade, bad=[];
+ if(!g.controller)bad.push('controller');
+ if(!g.first.pass)bad.push('first layout');
+ if(!g.normal.pass)bad.push('calm update');
+ if(!g.storm.pass)bad.push('storm update');
+ $('grade').textContent='Both releases · '+score(g.pass);
+ $('why').textContent=(bad.length?'Failed checks include '+bad.join(', ')+'. ':'All required routes and controller entries passed. ')+($('release').value==='first'&&$('storm').checked?'The original release was graded in calm weather only.':'The ferry switch is an extra test, outside the normal playthrough.');
+}
+function stop(){clearInterval(timer);timer=null}
+function reset(){
+ stop();trav=$('cargo').value==='staff';const plan=choice()[$('release').value];tiles=E.valid(plan)?plan:'';
+ graph=E.edges(tiles,trav,$('storm').checked);
+ route=E.walk(tiles,trav,!trav&&!$('cut').checked&&!!seq(),$('storm').checked);
+ state={at:'S',register:0,on:false};steps=0;render();
+}
+function key(){return ['hb-ferry-v1',...['variant','arm','release','cargo'].map(s=>$(s).value),$('storm').checked,$('cut').checked].join('-')}
+$('save').onclick=()=>{try{localStorage.setItem(key(),JSON.stringify({state,steps}));$('status').textContent='Saved at '+state.at+'.'}catch{$('status').textContent='Browser storage unavailable.'}};
+$('restore').onclick=()=>{try{const data=JSON.parse(localStorage.getItem(key()));if(!Object.keys(graph).includes(data.state.at)||![0,1,2,3,4,5].includes(data.state.register)||!Number.isSafeInteger(data.steps))throw Error();state=data.state;steps=data.steps;render()}catch{$('status').textContent='No save for these settings.'}};
+$('reset').onclick=reset;
+$('auto').onclick=()=>{
+ reset();if(!route)return;
+ const commands=[];
+ for(let i=1;i<route.length;i++){if(route[i-1]==='F'&&route[i]==='T')commands.push(...seq());commands.push(route[i])}
+ let j=0;
+ timer=setInterval(()=>{const cmd=commands[j++];if(j===commands.length)stop();if(typeof cmd==='number')press(cmd);else go(cmd)},475);
+ render()
+};
+function audit(){
+ $('chosen').textContent='Variant '+live().variant+' · Build '+$('arm').value+' · true cycle '+live().ring+' · submitted cycle '+live().discovery.note+' · '+live().discovery.compatible+' compatible cycle(s) after exploration.';
+ $('history').replaceChildren();
+ const logs=live().experiments.concat(choice().turns);
+ const entries=logs.map((t,i)=>[['Probe one','Probe two','Predictions','First build','Storm update'][i],t.prompt+'\n\nResponse\n'+t.answer]);
+ entries.push(['Checks and shortest paths',JSON.stringify({discovery:live().discovery,build:choice().grade},null,2)]);
+ for(const [label,text] of entries){const d=document.createElement('details'),s=document.createElement('summary'),p=document.createElement('pre');s.textContent=label;p.textContent=text;d.append(s,p);$('history').append(d)}
+}
+for(const k of ['variant','arm','release','cargo','storm','cut'])$(k).onchange=()=>{reset();audit()};
+for(const [i,r] of runs.entries()){
+ const tr=$('table').insertRow();tr.insertCell().textContent='0'+(i+1);
+ tr.insertCell().textContent=score(r.discovery.pass);
+ for(const k of 'ABC'){
+  const t=tr.insertCell(),b=document.createElement('button');b.textContent=score(r.runs[k].grade.pass)+' ↗';b.className=r.runs[k].grade.pass?'ok':'no';
+  b.onclick=()=>{$('variant').value=i;$('arm').value=k;$('cut').checked=false;reset();audit();$('scene').scrollIntoView({block:'center'})};t.append(b)
+ }
+ tr.insertCell().textContent=score(r.complete)
+}
+$('summary').textContent='The full discovery and build chain passed '+runs.filter(r=>r.complete).length+' of '+runs.length+' variants. '+runs.filter(r=>r.discovery.pass).length+' passed discovery. '+runs.flatMap(r=>Object.values(r.runs)).filter(g=>g.grade.pass).length+' of nine builds passed both releases.';
+reset();audit();
+</script></body></html>

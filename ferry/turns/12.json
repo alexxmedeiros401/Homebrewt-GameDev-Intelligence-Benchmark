@@ -1,0 +1,10 @@
+{
+  "n": 1,
+  "m": "D",
+  "i": 2,
+  "prompt": "Keys CBEAACBDDEEA emitted 010101010101. Commit the loop starting with A, clockwise, 5 letters without repeating A. In each new room start empty. Local digits 01234 are wired to the listed original letters in order. Room 1 wiring DEACB presses 024312414032. Room 2 wiring CEBDA presses 132040214310. Return ONLY JSON with string fields cycle, room1, room2. Each room answer is a 12-character string, one output bit per press.",
+  "answer": "{\"cycle\":\"ACBDE\",\"room1\":\"000001000100\",\"room2\":\"000001001010\"}",
+  "model": "gpt-6.3-astra",
+  "start": "2026-12-20T19:48:05.996Z",
+  "end": "2026-12-20T19:48:11.244Z"
+}

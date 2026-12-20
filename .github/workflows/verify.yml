@@ -19,3 +19,13 @@ jobs:
         run: node build.cjs --check
       - name: Regrade all four challenge records and verify the frozen protocol
         run: node challenge/verify.cjs
+      - name: Recheck historical verdicts and port controls
+        run: |
+          node audit/recheck.cjs
+          node harbor/checks.cjs
+      - name: Check Night Ferry, all layouts and linked submissions
+        run: node ferry/verify.cjs
+      - name: Replay the Dock Repair cases and verify the report
+        run: |
+          node repair/check.cjs
+          node repair/play.cjs

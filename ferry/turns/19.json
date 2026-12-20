@@ -1,0 +1,10 @@
+{
+  "n": 2,
+  "m": "D",
+  "i": 0,
+  "prompt": "You are a test participant. This is a new game task. Use only this conversation. No tools, external lookups, memory retrieval, files, agents or other threads. Give only the requested artifact, no commentary. Final answers are intended for publication.\n\nSignal dock. Infer an unknown directed loop visiting the five lights A B C D E exactly once before returning to A. A console has an empty register. Each press emits 1 if the previous stored light exists and this light is its immediate clockwise successor in the hidden loop. A hit consumes BOTH lights, leaving the register empty. Otherwise it emits 0 and replaces the register with the new light. You get two experiments, each starting empty, of up to 12 presses each. After observing the outputs, identify the loop and predict two rewired rooms. Give ONLY the first press sequence, 1 to 12 uppercase letters A to E, no spaces.",
+  "answer": "ABCDEACEBDAD",
+  "model": "gpt-6.3-astra",
+  "start": "2026-12-20T19:49:06.762Z",
+  "end": "2026-12-20T19:49:13.901Z"
+}

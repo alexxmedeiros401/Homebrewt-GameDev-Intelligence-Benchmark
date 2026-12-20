@@ -1,6 +1,19 @@
 # Homebrewt GameDev Intelligence Benchmark
 
-## Three new model tests
+Can an AI discover a rule, implement it in a new game and design a level where a player actually needs it? These runnable prototypes test different parts of that question.
+
+**Start with [Night Ferry](https://alexxmedeiros401.github.io/Homebrewt-GameDev-Intelligence-Benchmark/ferry/).** Replay a crossing, disable the ferry and switch from cargo to staff. The player can walk under a beam that blocks a loaded trolley. The model supplied the controller logic and level configuration. Homebrewt supplied the game kit and renderer.
+
+| Evidence | What a reviewer can verify |
+|---|---|
+| [Night Ferry experiment](ferry/) | GPT-6.3 Astra passed the linked discovery, build and storm update across all three variants. All nine builds passed, so the assistance conditions showed no separation. |
+| [Dock Repair replay](https://alexxmedeiros401.github.io/Homebrewt-GameDev-Intelligence-Benchmark/repair/) | Astra made three correct repairs. Two responses met the exact replay contract. The last sent one command after delivery. [Pre-run record](https://github.com/alexxmedeiros401/Homebrewt-GameDev-Intelligence-Benchmark/commit/ba9481f1d802ccd060c5be727698cfcb700aabf7) · [Evidence](repair/) |
+| [Harbor task and validation](harbor/) | A two-release game-maintenance task ran in local Docker. Reference agent reward 1, no-op reward 0. The model trials below ran separately. |
+| [Audit and correction](audit/) | A missed valid route and an incomplete controller menu are documented. No historical verdict changed. |
+
+The current demonstrations are public examples only. All prompts, solutions, layouts and variants here are excluded from future private tests. The same model family contributed to task design and some runs. These results demonstrate a method and a difficulty ceiling. They cannot justify broad claims about production game development.
+
+## First three model tests
 
 [Explore the results and recorded answers](https://alexxmedeiros401.github.io/Homebrewt-GameDev-Intelligence-Benchmark/challenge/) · [Method and limitations](challenge/README.md) · [Results CSV](challenge/results.csv)
 
@@ -13,7 +26,7 @@ We tested four configurations on the same three interactive, coding and spatial 
 | Phi-4 Mini 3.8B | 0/3 | 24/88 | 51/696 | Invalid submission | 0/3 |
 | Qwen2.5-Coder 7B | 0/3 | 83/88 | 528/696 | Invalid submission | 0/3 |
 
-There was one attempt per task per configuration. Both code releases count as one task. An invalid layout fails the task before geometry is measured. The same model family helped author the tasks and supplied one of the evaluated configurations. These exploratory results do not establish a general ranking. The [pre-run fingerprints](https://github.com/alexxmedeiros401/Homebrewt-GameDev-Intelligence-Benchmark/commit/75c5a127cbb25475d1b78dca20de9a79f1fb0946) and [all 24 replies](challenge/records) are available for review.
+There was one attempt per task per configuration. Both code releases count as one task. An invalid layout fails the task before geometry is measured. The [pre-run fingerprints](https://github.com/alexxmedeiros401/Homebrewt-GameDev-Intelligence-Benchmark/commit/75c5a127cbb25475d1b78dca20de9a79f1fb0946) and [all 24 replies](challenge/records) are available for review.
 
 Run `node challenge/verify.cjs` to reproduce the scores from the recorded artifacts.
 

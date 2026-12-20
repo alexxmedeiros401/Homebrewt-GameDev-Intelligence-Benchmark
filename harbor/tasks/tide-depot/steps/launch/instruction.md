@@ -1,0 +1,1 @@
+Build the cargo game described in /app/launch.md. Work in /app. Edit step.cjs, then run `node engine.cjs build launch` to write /app/launch.json. Test a route with `node engine.cjs play launch right take right use right right`. Only launch.json will be graded. Every reachable state and action must work. If this release fails, the run ends.

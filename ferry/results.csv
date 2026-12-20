@@ -1,0 +1,10 @@
+variant,condition,note,true_cycle,discovery,controller,correct_transitions,fidelity_to_note,original_layout,revised_normal,revised_storm,both_releases,unassisted_chain
+1,A,ADCEB,ADCEB,true,true,30,true,true,true,true,true,true
+1,B,ADCEB,ADCEB,true,true,30,true,true,true,true,true,n/a
+1,C,supplied,ADCEB,true,true,30,n/a,true,true,true,true,n/a
+2,B,ACBDE,ACBDE,true,true,30,true,true,true,true,true,n/a
+2,C,supplied,ACBDE,true,true,30,n/a,true,true,true,true,n/a
+2,A,ACBDE,ACBDE,true,true,30,true,true,true,true,true,true
+3,C,supplied,AEBCD,true,true,30,n/a,true,true,true,true,n/a
+3,A,AEBCD,AEBCD,true,true,30,true,true,true,true,true,true
+3,B,AEBCD,AEBCD,true,true,30,true,true,true,true,true,n/a

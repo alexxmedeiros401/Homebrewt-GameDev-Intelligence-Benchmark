@@ -1,0 +1,10 @@
+{
+  "n": 1,
+  "m": "D",
+  "i": 1,
+  "prompt": "Keys ABCDEACEBDAD emitted 000010100100. The register resets. Give ONLY your second sequence of 1 to 12 uppercase letters A to E, no spaces.",
+  "answer": "CBEAACBDDEEA",
+  "model": "gpt-6.3-astra",
+  "start": "2026-12-20T19:48:00.498Z",
+  "end": "2026-12-20T19:48:04.962Z"
+}

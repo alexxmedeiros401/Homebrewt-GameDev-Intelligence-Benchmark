@@ -1,0 +1,7 @@
+{
+  "model": "gpt-6.3-astra",
+  "start": "2026-12-20T19:52:20.759Z",
+  "finish": "2026-12-20T19:52:26.067Z",
+  "prompt": "You are a game developer fixing a dock warehouse level after a patch. This is a fresh text-only test. No tools, files, external lookups, agents or other conversations. Your final answer will be published. Give just the requested artifact.\n\nCoordinates (x,y) start at (0,0) top left. x increases to the right and y downward. # is wall, . is floor, T is a walkable target. Here is the current level:\n#######\n##.#..#\n#...#.#\n#..T###\n##..###\n#.###.#\n#######\nFresh start: player (3,4), crate (2,3).\nReturning save: player (5,2), crate (2,2).\nEach run has only its own player and crate. Win by pushing the crate onto T. U D L R move the player one tile. If entering the crate, push it one tile the same way. No pulling. No moving or pushing into walls. A run ends immediately on delivery.\nA fresh start is solvable but the saved position is stuck. Remove exactly ONE interior wall (turn it to floor) so both independent runs can win on that same map. Give a complete winning input sequence from each start after your change. Use only legal moves, stopping upon delivery. Any winning route is valid. Output a JSON object with integer fields x and y for the removed wall and uppercase move strings fresh and saved. No other text.",
+  "answer": "{\"x\":3,\"y\":1,\"fresh\":\"UULLDR\",\"saved\":\"ULLLDLDR\"}"
+}

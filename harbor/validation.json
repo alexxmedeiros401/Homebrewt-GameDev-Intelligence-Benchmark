@@ -1,0 +1,89 @@
+{
+  "harbor": "0.30.0",
+  "docker_server": "29.9.3",
+  "task_digest": "sha256:a2354a86b95f43708c28a3841e570306cb4bcabd291be882a9e908fe4d2e3061",
+  "runs": [
+    {
+      "task_name": "homebrewt/tide-depot",
+      "started_at": "2026-12-20T19:45:22.411315Z",
+      "finished_at": "2026-12-20T19:46:28.731909Z",
+      "verifier_result": {
+        "rewards": {
+          "reward": 1.0
+        }
+      },
+      "reward_valid": true,
+      "exception_info": null,
+      "agent": "oracle",
+      "steps": [
+        {
+          "phase": "launch",
+          "checks": 88,
+          "matched": 88,
+          "legacyChecks": 0,
+          "legacyMatched": 0,
+          "reward": 1,
+          "artifact_sha256": "40687617146472918477702a3fb5627dafd7b497cc987eda40b0fe3c54b74d49"
+        },
+        {
+          "phase": "update",
+          "checks": 696,
+          "matched": 696,
+          "legacyChecks": 88,
+          "legacyMatched": 88,
+          "reward": 1,
+          "artifact_sha256": "f53d836d56eed64d95e747839e069b394141102b3d1ca5ae3f7baa21981fdf1a"
+        }
+      ]
+    },
+    {
+      "task_name": "homebrewt/tide-depot",
+      "started_at": "2026-12-20T19:46:25.737432Z",
+      "finished_at": "2026-12-20T19:46:55.373680Z",
+      "verifier_result": {
+        "rewards": {
+          "reward": 0.0
+        }
+      },
+      "reward_valid": true,
+      "exception_info": null,
+      "agent": "nop",
+      "steps": [
+        {
+          "phase": "launch",
+          "checks": 88,
+          "matched": 0,
+          "legacyChecks": 0,
+          "legacyMatched": 0,
+          "firstFailure": {
+            "route": [],
+            "state": {
+              "x": 0,
+              "cell": false,
+              "gate": false,
+              "points": 0
+            },
+            "action": "left",
+            "legacy": false,
+            "expected": {
+              "x": 0,
+              "cell": false,
+              "gate": false,
+              "points": 0
+            },
+            "actual": null
+          },
+          "reward": 0,
+          "artifact_sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+        }
+      ]
+    }
+  ],
+  "infrastructure_notes": [
+    "Initial concurrent nop job encountered a Windows Docker Buildx file lock before grading. A retry with the same task digest completed."
+  ],
+  "resolved_step_verifier_modes": {
+    "launch": "separate",
+    "update": "separate"
+  }
+}

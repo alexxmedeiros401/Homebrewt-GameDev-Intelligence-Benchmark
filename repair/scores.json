@@ -1,0 +1,94 @@
+[
+  {
+    "size": 7,
+    "reference": {
+      "x": 3,
+      "y": 1,
+      "fresh": "UULLDR",
+      "saved": "ULLLDLDR"
+    },
+    "result": {
+      "wall": true,
+      "solves": true,
+      "fresh": {
+        "win": true,
+        "end": [
+          2,
+          3,
+          3,
+          3
+        ]
+      },
+      "saved": {
+        "win": true,
+        "end": [
+          2,
+          3,
+          3,
+          3
+        ]
+      },
+      "pass": true
+    }
+  },
+  {
+    "size": 8,
+    "reference": {
+      "x": 4,
+      "y": 1,
+      "fresh": "UUUURDDD",
+      "saved": "UUUULDDDLDRURD"
+    },
+    "result": {
+      "wall": true,
+      "solves": true,
+      "fresh": {
+        "win": true,
+        "end": [
+          4,
+          5,
+          4,
+          6
+        ]
+      },
+      "saved": {
+        "win": true,
+        "end": [
+          4,
+          5,
+          4,
+          6
+        ]
+      },
+      "pass": true
+    }
+  },
+  {
+    "size": 9,
+    "reference": {
+      "x": 5,
+      "y": 7,
+      "fresh": "LLLLLLDDRDLDR",
+      "saved": "UULUUUURRRDDDDDURRDDLL"
+    },
+    "result": {
+      "wall": true,
+      "solves": true,
+      "fresh": {
+        "win": true,
+        "end": [
+          2,
+          7,
+          3,
+          7
+        ]
+      },
+      "saved": {
+        "win": false,
+        "error": "after delivery",
+        "at": 23
+      },
+      "pass": false
+    }
+  }
+]
