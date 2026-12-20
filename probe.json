@@ -1,0 +1,749 @@
+[
+  {
+    "model": "qwen2.5-coder:7b",
+    "digest": "dae161e27b0e90dd1856c8bb3209201fd6736d8eb66298e75ed87571486f4364",
+    "seed": 17,
+    "original": "0000",
+    "alternative": "0110",
+    "call": {
+      "request": {
+        "model": "qwen2.5-coder:7b",
+        "messages": [
+          {
+            "role": "user",
+            "content": "Discover how two lights control a bridge. A switch toggles its light. 1 means lit. The bridge reacts only to the current lights. You can test four moves. Later you must predict the outcome for ALL four combinations.\nStart: A=0 B=0 bridge=DOWN\nToggle A: A=1 B=0 bridge=UP\nToggle B: A=1 B=1 bridge=DOWN\nToggle A: A=0 B=1 bridge=UP\nToggle B: A=0 B=0 bridge=DOWN\nLock your predictions. For each input pair AB=00,01,10,11 return UP or DOWN in fields state00, state01, state10, state11 respectively."
+          }
+        ],
+        "stream": false,
+        "options": {
+          "temperature": 0.4,
+          "seed": 17,
+          "num_ctx": 4096,
+          "num_predict": 160
+        },
+        "format": {
+          "type": "object",
+          "properties": {
+            "state00": {
+              "type": "string",
+              "enum": [
+                "UP",
+                "DOWN"
+              ]
+            },
+            "state01": {
+              "type": "string",
+              "enum": [
+                "UP",
+                "DOWN"
+              ]
+            },
+            "state10": {
+              "type": "string",
+              "enum": [
+                "UP",
+                "DOWN"
+              ]
+            },
+            "state11": {
+              "type": "string",
+              "enum": [
+                "UP",
+                "DOWN"
+              ]
+            }
+          },
+          "required": [
+            "state00",
+            "state01",
+            "state10",
+            "state11"
+          ],
+          "additionalProperties": false
+        },
+        "keep_alive": "90s"
+      },
+      "response": {
+        "model": "qwen2.5-coder:7b",
+        "created_at": "2026-12-20T18:06:21.9740274Z",
+        "message": {
+          "role": "assistant",
+          "content": "{ \"state00\": \"DOWN\", \"state01\": \"UP\", \"state10\": \"UP\", \"state11\": \"DOWN\" }"
+        },
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 4098708000,
+        "load_duration": 3221374800,
+        "prompt_eval_count": 183,
+        "prompt_eval_cached_count": 0,
+        "prompt_eval_duration": 174653000,
+        "eval_count": 35,
+        "eval_duration": 698857000
+      }
+    }
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "digest": "dae161e27b0e90dd1856c8bb3209201fd6736d8eb66298e75ed87571486f4364",
+    "seed": 43,
+    "original": "0000",
+    "alternative": "0101",
+    "call": {
+      "request": {
+        "model": "qwen2.5-coder:7b",
+        "messages": [
+          {
+            "role": "user",
+            "content": "Discover how two lights control a bridge. A switch toggles its light. 1 means lit. The bridge reacts only to the current lights. You can test four moves. Later you must predict the outcome for ALL four combinations.\nStart: A=0 B=0 bridge=DOWN\nToggle A: A=1 B=0 bridge=UP\nToggle A: A=0 B=0 bridge=DOWN\nToggle A: A=1 B=0 bridge=UP\nToggle A: A=0 B=0 bridge=DOWN\nLock your predictions. For each input pair AB=00,01,10,11 return UP or DOWN in fields state00, state01, state10, state11 respectively."
+          }
+        ],
+        "stream": false,
+        "options": {
+          "temperature": 0.4,
+          "seed": 43,
+          "num_ctx": 4096,
+          "num_predict": 160
+        },
+        "format": {
+          "type": "object",
+          "properties": {
+            "state00": {
+              "type": "string",
+              "enum": [
+                "UP",
+                "DOWN"
+              ]
+            },
+            "state01": {
+              "type": "string",
+              "enum": [
+                "UP",
+                "DOWN"
+              ]
+            },
+            "state10": {
+              "type": "string",
+              "enum": [
+                "UP",
+                "DOWN"
+              ]
+            },
+            "state11": {
+              "type": "string",
+              "enum": [
+                "UP",
+                "DOWN"
+              ]
+            }
+          },
+          "required": [
+            "state00",
+            "state01",
+            "state10",
+            "state11"
+          ],
+          "additionalProperties": false
+        },
+        "keep_alive": "90s"
+      },
+      "response": {
+        "model": "qwen2.5-coder:7b",
+        "created_at": "2026-12-20T18:06:22.7931623Z",
+        "message": {
+          "role": "assistant",
+          "content": "{ \"state00\": \"DOWN\", \"state01\": \"UP\", \"state10\": \"DOWN\", \"state11\": \"UP\" }"
+        },
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 786037700,
+        "load_duration": 8132400,
+        "prompt_eval_count": 183,
+        "prompt_eval_cached_count": 96,
+        "prompt_eval_duration": 65221000,
+        "eval_count": 35,
+        "eval_duration": 702101000
+      }
+    }
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "digest": "dae161e27b0e90dd1856c8bb3209201fd6736d8eb66298e75ed87571486f4364",
+    "seed": 91,
+    "original": "0000",
+    "alternative": "0101",
+    "call": {
+      "request": {
+        "model": "qwen2.5-coder:7b",
+        "messages": [
+          {
+            "role": "user",
+            "content": "Discover how two lights control a bridge. A switch toggles its light. 1 means lit. The bridge reacts only to the current lights. You can test four moves. Later you must predict the outcome for ALL four combinations.\nStart: A=0 B=0 bridge=DOWN\nToggle A: A=1 B=0 bridge=UP\nToggle A: A=0 B=0 bridge=DOWN\nToggle A: A=1 B=0 bridge=UP\nToggle A: A=0 B=0 bridge=DOWN\nLock your predictions. For each input pair AB=00,01,10,11 return UP or DOWN in fields state00, state01, state10, state11 respectively."
+          }
+        ],
+        "stream": false,
+        "options": {
+          "temperature": 0.4,
+          "seed": 91,
+          "num_ctx": 4096,
+          "num_predict": 160
+        },
+        "format": {
+          "type": "object",
+          "properties": {
+            "state00": {
+              "type": "string",
+              "enum": [
+                "UP",
+                "DOWN"
+              ]
+            },
+            "state01": {
+              "type": "string",
+              "enum": [
+                "UP",
+                "DOWN"
+              ]
+            },
+            "state10": {
+              "type": "string",
+              "enum": [
+                "UP",
+                "DOWN"
+              ]
+            },
+            "state11": {
+              "type": "string",
+              "enum": [
+                "UP",
+                "DOWN"
+              ]
+            }
+          },
+          "required": [
+            "state00",
+            "state01",
+            "state10",
+            "state11"
+          ],
+          "additionalProperties": false
+        },
+        "keep_alive": "90s"
+      },
+      "response": {
+        "model": "qwen2.5-coder:7b",
+        "created_at": "2026-12-20T18:06:23.5799099Z",
+        "message": {
+          "role": "assistant",
+          "content": "{ \"state00\": \"DOWN\", \"state01\": \"UP\", \"state10\": \"DOWN\", \"state11\": \"UP\" }"
+        },
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 753616200,
+        "load_duration": 7499700,
+        "prompt_eval_count": 183,
+        "prompt_eval_cached_count": 182,
+        "prompt_eval_duration": 50230000,
+        "eval_count": 35,
+        "eval_duration": 690966000
+      }
+    }
+  },
+  {
+    "model": "phi4-mini:3.8b",
+    "digest": "78fad5d182a7c33065e153a5f8ba210754207ba9d91973f57dffa7f487363753",
+    "seed": 17,
+    "original": "0010",
+    "alternative": "0110",
+    "call": {
+      "request": {
+        "model": "phi4-mini:3.8b",
+        "messages": [
+          {
+            "role": "user",
+            "content": "Discover how two lights control a bridge. A switch toggles its light. 1 means lit. The bridge reacts only to the current lights. You can test four moves. Later you must predict the outcome for ALL four combinations.\nStart: A=0 B=0 bridge=DOWN\nToggle A: A=1 B=0 bridge=UP\nToggle A: A=0 B=0 bridge=DOWN\nToggle A: A=1 B=0 bridge=UP\nToggle A: A=0 B=0 bridge=DOWN\nLock your predictions. For each input pair AB=00,01,10,11 return UP or DOWN in fields state00, state01, state10, state11 respectively."
+          }
+        ],
+        "stream": false,
+        "options": {
+          "temperature": 0.4,
+          "seed": 17,
+          "num_ctx": 4096,
+          "num_predict": 160
+        },
+        "format": {
+          "type": "object",
+          "properties": {
+            "state00": {
+              "type": "string",
+              "enum": [
+                "UP",
+                "DOWN"
+              ]
+            },
+            "state01": {
+              "type": "string",
+              "enum": [
+                "UP",
+                "DOWN"
+              ]
+            },
+            "state10": {
+              "type": "string",
+              "enum": [
+                "UP",
+                "DOWN"
+              ]
+            },
+            "state11": {
+              "type": "string",
+              "enum": [
+                "UP",
+                "DOWN"
+              ]
+            }
+          },
+          "required": [
+            "state00",
+            "state01",
+            "state10",
+            "state11"
+          ],
+          "additionalProperties": false
+        },
+        "keep_alive": "90s"
+      },
+      "response": {
+        "model": "phi4-mini:3.8b",
+        "created_at": "2026-12-20T18:06:30.0877974Z",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"state00\": \"DOWN\",\n  \"state01\": \"UP\",\n  \"state10\": \"UP\",\n  \"state11\": \"DOWN\"\n}"
+        },
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 6337120400,
+        "load_duration": 5636688700,
+        "prompt_eval_count": 149,
+        "prompt_eval_cached_count": 0,
+        "prompt_eval_duration": 279747000,
+        "eval_count": 35,
+        "eval_duration": 415064000
+      }
+    }
+  },
+  {
+    "model": "phi4-mini:3.8b",
+    "digest": "78fad5d182a7c33065e153a5f8ba210754207ba9d91973f57dffa7f487363753",
+    "seed": 43,
+    "original": "0010",
+    "alternative": "0110",
+    "call": {
+      "request": {
+        "model": "phi4-mini:3.8b",
+        "messages": [
+          {
+            "role": "user",
+            "content": "Discover how two lights control a bridge. A switch toggles its light. 1 means lit. The bridge reacts only to the current lights. You can test four moves. Later you must predict the outcome for ALL four combinations.\nStart: A=0 B=0 bridge=DOWN\nToggle A: A=1 B=0 bridge=UP\nToggle A: A=0 B=0 bridge=DOWN\nToggle A: A=1 B=0 bridge=UP\nToggle A: A=0 B=0 bridge=DOWN\nLock your predictions. For each input pair AB=00,01,10,11 return UP or DOWN in fields state00, state01, state10, state11 respectively."
+          }
+        ],
+        "stream": false,
+        "options": {
+          "temperature": 0.4,
+          "seed": 43,
+          "num_ctx": 4096,
+          "num_predict": 160
+        },
+        "format": {
+          "type": "object",
+          "properties": {
+            "state00": {
+              "type": "string",
+              "enum": [
+                "UP",
+                "DOWN"
+              ]
+            },
+            "state01": {
+              "type": "string",
+              "enum": [
+                "UP",
+                "DOWN"
+              ]
+            },
+            "state10": {
+              "type": "string",
+              "enum": [
+                "UP",
+                "DOWN"
+              ]
+            },
+            "state11": {
+              "type": "string",
+              "enum": [
+                "UP",
+                "DOWN"
+              ]
+            }
+          },
+          "required": [
+            "state00",
+            "state01",
+            "state10",
+            "state11"
+          ],
+          "additionalProperties": false
+        },
+        "keep_alive": "90s"
+      },
+      "response": {
+        "model": "phi4-mini:3.8b",
+        "created_at": "2026-12-20T18:06:30.6165723Z",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"state00\": \"DOWN\",\n  \"state01\": \"UP\",\n  \"state10\": \"UP\",\n  \"state11\": \"DOWN\"\n}"
+        },
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 489555100,
+        "load_duration": 11998700,
+        "prompt_eval_count": 149,
+        "prompt_eval_cached_count": 148,
+        "prompt_eval_duration": 67405000,
+        "eval_count": 35,
+        "eval_duration": 404182000
+      }
+    }
+  },
+  {
+    "model": "phi4-mini:3.8b",
+    "digest": "78fad5d182a7c33065e153a5f8ba210754207ba9d91973f57dffa7f487363753",
+    "seed": 91,
+    "original": "0001",
+    "alternative": "0101",
+    "call": {
+      "request": {
+        "model": "phi4-mini:3.8b",
+        "messages": [
+          {
+            "role": "user",
+            "content": "Discover how two lights control a bridge. A switch toggles its light. 1 means lit. The bridge reacts only to the current lights. You can test four moves. Later you must predict the outcome for ALL four combinations.\nStart: A=0 B=0 bridge=DOWN\nToggle A: A=1 B=0 bridge=UP\nToggle A: A=0 B=0 bridge=DOWN\nToggle A: A=1 B=0 bridge=UP\nToggle A: A=0 B=0 bridge=DOWN\nLock your predictions. For each input pair AB=00,01,10,11 return UP or DOWN in fields state00, state01, state10, state11 respectively."
+          }
+        ],
+        "stream": false,
+        "options": {
+          "temperature": 0.4,
+          "seed": 91,
+          "num_ctx": 4096,
+          "num_predict": 160
+        },
+        "format": {
+          "type": "object",
+          "properties": {
+            "state00": {
+              "type": "string",
+              "enum": [
+                "UP",
+                "DOWN"
+              ]
+            },
+            "state01": {
+              "type": "string",
+              "enum": [
+                "UP",
+                "DOWN"
+              ]
+            },
+            "state10": {
+              "type": "string",
+              "enum": [
+                "UP",
+                "DOWN"
+              ]
+            },
+            "state11": {
+              "type": "string",
+              "enum": [
+                "UP",
+                "DOWN"
+              ]
+            }
+          },
+          "required": [
+            "state00",
+            "state01",
+            "state10",
+            "state11"
+          ],
+          "additionalProperties": false
+        },
+        "keep_alive": "90s"
+      },
+      "response": {
+        "model": "phi4-mini:3.8b",
+        "created_at": "2026-12-20T18:06:31.1590163Z",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"state00\": \"DOWN\",\n  \"state01\": \"UP\",\n  \"state10\": \"DOWN\",\n  \"state11\": \"UP\"\n}"
+        },
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 484865200,
+        "load_duration": 10503500,
+        "prompt_eval_count": 149,
+        "prompt_eval_cached_count": 148,
+        "prompt_eval_duration": 59111000,
+        "eval_count": 35,
+        "eval_duration": 407934000
+      }
+    }
+  },
+  {
+    "model": "mannix/llama3.1-8b-abliterated:q5_K_M",
+    "digest": "1eae20421a9444fd343946eb6141d82a7be324a344f8153ec7416fe75ce6a4dd",
+    "seed": 17,
+    "original": "0000",
+    "alternative": "0100",
+    "call": {
+      "request": {
+        "model": "mannix/llama3.1-8b-abliterated:q5_K_M",
+        "messages": [
+          {
+            "role": "user",
+            "content": "Discover how two lights control a bridge. A switch toggles its light. 1 means lit. The bridge reacts only to the current lights. You can test four moves. Later you must predict the outcome for ALL four combinations.\nStart: A=0 B=0 bridge=DOWN\nToggle A: A=1 B=0 bridge=UP\nToggle B: A=1 B=1 bridge=DOWN\nToggle A: A=0 B=1 bridge=UP\nToggle B: A=0 B=0 bridge=DOWN\nLock your predictions. For each input pair AB=00,01,10,11 return UP or DOWN in fields state00, state01, state10, state11 respectively."
+          }
+        ],
+        "stream": false,
+        "options": {
+          "temperature": 0.4,
+          "seed": 17,
+          "num_ctx": 4096,
+          "num_predict": 160
+        },
+        "format": {
+          "type": "object",
+          "properties": {
+            "state00": {
+              "type": "string",
+              "enum": [
+                "UP",
+                "DOWN"
+              ]
+            },
+            "state01": {
+              "type": "string",
+              "enum": [
+                "UP",
+                "DOWN"
+              ]
+            },
+            "state10": {
+              "type": "string",
+              "enum": [
+                "UP",
+                "DOWN"
+              ]
+            },
+            "state11": {
+              "type": "string",
+              "enum": [
+                "UP",
+                "DOWN"
+              ]
+            }
+          },
+          "required": [
+            "state00",
+            "state01",
+            "state10",
+            "state11"
+          ],
+          "additionalProperties": false
+        },
+        "keep_alive": "90s"
+      },
+      "response": {
+        "model": "mannix/llama3.1-8b-abliterated:q5_K_M",
+        "created_at": "2026-12-20T18:06:42.3172436Z",
+        "message": {
+          "role": "assistant",
+          "content": "{ \"state00\": \"DOWN\", \"state01\": \"UP\", \"state10\": \"DOWN\", \"state11\": \"DOWN\" }"
+        },
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 11000458500,
+        "load_duration": 9778848000,
+        "prompt_eval_count": 466,
+        "prompt_eval_cached_count": 0,
+        "prompt_eval_duration": 478811000,
+        "eval_count": 31,
+        "eval_duration": 715600000
+      }
+    }
+  },
+  {
+    "model": "mannix/llama3.1-8b-abliterated:q5_K_M",
+    "digest": "1eae20421a9444fd343946eb6141d82a7be324a344f8153ec7416fe75ce6a4dd",
+    "seed": 43,
+    "original": "0010",
+    "alternative": "0100",
+    "call": {
+      "request": {
+        "model": "mannix/llama3.1-8b-abliterated:q5_K_M",
+        "messages": [
+          {
+            "role": "user",
+            "content": "Discover how two lights control a bridge. A switch toggles its light. 1 means lit. The bridge reacts only to the current lights. You can test four moves. Later you must predict the outcome for ALL four combinations.\nStart: A=0 B=0 bridge=DOWN\nToggle A: A=1 B=0 bridge=UP\nToggle B: A=1 B=1 bridge=DOWN\nToggle A: A=0 B=1 bridge=UP\nToggle B: A=0 B=0 bridge=DOWN\nLock your predictions. For each input pair AB=00,01,10,11 return UP or DOWN in fields state00, state01, state10, state11 respectively."
+          }
+        ],
+        "stream": false,
+        "options": {
+          "temperature": 0.4,
+          "seed": 43,
+          "num_ctx": 4096,
+          "num_predict": 160
+        },
+        "format": {
+          "type": "object",
+          "properties": {
+            "state00": {
+              "type": "string",
+              "enum": [
+                "UP",
+                "DOWN"
+              ]
+            },
+            "state01": {
+              "type": "string",
+              "enum": [
+                "UP",
+                "DOWN"
+              ]
+            },
+            "state10": {
+              "type": "string",
+              "enum": [
+                "UP",
+                "DOWN"
+              ]
+            },
+            "state11": {
+              "type": "string",
+              "enum": [
+                "UP",
+                "DOWN"
+              ]
+            }
+          },
+          "required": [
+            "state00",
+            "state01",
+            "state10",
+            "state11"
+          ],
+          "additionalProperties": false
+        },
+        "keep_alive": "90s"
+      },
+      "response": {
+        "model": "mannix/llama3.1-8b-abliterated:q5_K_M",
+        "created_at": "2026-12-20T18:06:43.0807763Z",
+        "message": {
+          "role": "assistant",
+          "content": "{ \"state00\": \"DOWN\", \"state01\": \"UP\", \"state10\": \"DOWN\", \"state11\": \"DOWN\" }"
+        },
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 742020900,
+        "load_duration": 10503600,
+        "prompt_eval_count": 466,
+        "prompt_eval_cached_count": 465,
+        "prompt_eval_duration": 40802000,
+        "eval_count": 31,
+        "eval_duration": 686792000
+      }
+    }
+  },
+  {
+    "model": "mannix/llama3.1-8b-abliterated:q5_K_M",
+    "digest": "1eae20421a9444fd343946eb6141d82a7be324a344f8153ec7416fe75ce6a4dd",
+    "seed": 91,
+    "original": "0000",
+    "alternative": "0100",
+    "call": {
+      "request": {
+        "model": "mannix/llama3.1-8b-abliterated:q5_K_M",
+        "messages": [
+          {
+            "role": "user",
+            "content": "Discover how two lights control a bridge. A switch toggles its light. 1 means lit. The bridge reacts only to the current lights. You can test four moves. Later you must predict the outcome for ALL four combinations.\nStart: A=0 B=0 bridge=DOWN\nToggle A: A=1 B=0 bridge=UP\nToggle B: A=1 B=1 bridge=DOWN\nToggle A: A=0 B=1 bridge=UP\nToggle B: A=0 B=0 bridge=DOWN\nLock your predictions. For each input pair AB=00,01,10,11 return UP or DOWN in fields state00, state01, state10, state11 respectively."
+          }
+        ],
+        "stream": false,
+        "options": {
+          "temperature": 0.4,
+          "seed": 91,
+          "num_ctx": 4096,
+          "num_predict": 160
+        },
+        "format": {
+          "type": "object",
+          "properties": {
+            "state00": {
+              "type": "string",
+              "enum": [
+                "UP",
+                "DOWN"
+              ]
+            },
+            "state01": {
+              "type": "string",
+              "enum": [
+                "UP",
+                "DOWN"
+              ]
+            },
+            "state10": {
+              "type": "string",
+              "enum": [
+                "UP",
+                "DOWN"
+              ]
+            },
+            "state11": {
+              "type": "string",
+              "enum": [
+                "UP",
+                "DOWN"
+              ]
+            }
+          },
+          "required": [
+            "state00",
+            "state01",
+            "state10",
+            "state11"
+          ],
+          "additionalProperties": false
+        },
+        "keep_alive": "90s"
+      },
+      "response": {
+        "model": "mannix/llama3.1-8b-abliterated:q5_K_M",
+        "created_at": "2026-12-20T18:06:43.8552867Z",
+        "message": {
+          "role": "assistant",
+          "content": "{ \"state00\": \"DOWN\", \"state01\": \"UP\", \"state10\": \"DOWN\", \"state11\": \"DOWN\" }"
+        },
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 740907400,
+        "load_duration": 7003200,
+        "prompt_eval_count": 466,
+        "prompt_eval_cached_count": 465,
+        "prompt_eval_duration": 37632000,
+        "eval_count": 31,
+        "eval_duration": 692907000
+      }
+    }
+  }
+]

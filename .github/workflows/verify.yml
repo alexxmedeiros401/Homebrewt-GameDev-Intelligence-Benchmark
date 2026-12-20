@@ -1,0 +1,19 @@
+name: Verify benchmark
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Replay model submissions and cross-check all 160 levels
+        run: node check.cjs
+      - name: Check the interactive replay and CSV against the records
+        run: node build.cjs --check

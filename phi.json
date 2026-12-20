@@ -1,0 +1,1594 @@
+{
+  "protocol": "clinic-1",
+  "engine": {
+    "version": "0.40.22"
+  },
+  "model": "phi4-mini:3.8b",
+  "digest": "78fad5d182a7c33065e153a5f8ba210754207ba9d91973f57dffa7f487363753",
+  "runs": [
+    {
+      "seed": 17,
+      "observations": [
+        "Start: A=0 B=0 bridge=DOWN",
+        "Toggle A: A=1 B=0 bridge=UP",
+        "Toggle A: A=0 B=0 bridge=DOWN",
+        "Toggle A: A=1 B=0 bridge=UP",
+        "Toggle A: A=0 B=0 bridge=DOWN"
+      ],
+      "note": "0010",
+      "commitment": "0b08e3dcc50fe4e5cee9b0b3a671a8db936f8335ba9050696d41cbb9a07f22e3",
+      "builds": {
+        "inferred": {
+          "power": "A AND B",
+          "shaft": "240",
+          "ramp": "120"
+        },
+        "given": {
+          "power": "A AND B",
+          "shaft": "240",
+          "ramp": "120"
+        },
+        "fixed": {
+          "shaft": "300",
+          "ramp": "240"
+        }
+      },
+      "calls": [
+        {
+          "request": {
+            "model": "phi4-mini:3.8b",
+            "messages": [
+              {
+                "role": "user",
+                "content": "Discover how two lights control a bridge. A switch toggles its light. 1 means lit. The bridge reacts only to the current lights. You can test four moves. Later you must predict the outcome for ALL four combinations.\nStart: A=0 B=0 bridge=DOWN\nMove 1 of 4. Choose one switch to toggle next."
+              }
+            ],
+            "stream": false,
+            "options": {
+              "temperature": 0.4,
+              "seed": 17,
+              "num_ctx": 4096,
+              "num_predict": 160
+            },
+            "format": {
+              "type": "object",
+              "properties": {
+                "switch": {
+                  "type": "string",
+                  "enum": [
+                    "A",
+                    "B"
+                  ]
+                }
+              },
+              "required": [
+                "switch"
+              ],
+              "additionalProperties": false
+            },
+            "keep_alive": "90s"
+          },
+          "response": {
+            "model": "phi4-mini:3.8b",
+            "created_at": "2026-12-20T18:03:49.0069473Z",
+            "message": {
+              "role": "assistant",
+              "content": "{ \"switch\": \"A\" }"
+            },
+            "done": true,
+            "done_reason": "stop",
+            "total_duration": 15126031100,
+            "load_duration": 2584054600,
+            "prompt_eval_count": 75,
+            "prompt_eval_cached_count": 0,
+            "prompt_eval_duration": 12212664000,
+            "eval_count": 9,
+            "eval_duration": 295073000
+          }
+        },
+        {
+          "request": {
+            "model": "phi4-mini:3.8b",
+            "messages": [
+              {
+                "role": "user",
+                "content": "Discover how two lights control a bridge. A switch toggles its light. 1 means lit. The bridge reacts only to the current lights. You can test four moves. Later you must predict the outcome for ALL four combinations.\nStart: A=0 B=0 bridge=DOWN\nToggle A: A=1 B=0 bridge=UP\nMove 2 of 4. Choose one switch to toggle next."
+              }
+            ],
+            "stream": false,
+            "options": {
+              "temperature": 0.4,
+              "seed": 17,
+              "num_ctx": 4096,
+              "num_predict": 160
+            },
+            "format": {
+              "type": "object",
+              "properties": {
+                "switch": {
+                  "type": "string",
+                  "enum": [
+                    "A",
+                    "B"
+                  ]
+                }
+              },
+              "required": [
+                "switch"
+              ],
+              "additionalProperties": false
+            },
+            "keep_alive": "90s"
+          },
+          "response": {
+            "model": "phi4-mini:3.8b",
+            "created_at": "2026-12-20T18:03:49.4033015Z",
+            "message": {
+              "role": "assistant",
+              "content": "{\n  \"switch\": \"A\"\n}"
+            },
+            "done": true,
+            "done_reason": "stop",
+            "total_duration": 358796000,
+            "load_duration": 61051300,
+            "prompt_eval_count": 88,
+            "prompt_eval_cached_count": 59,
+            "prompt_eval_duration": 83015000,
+            "eval_count": 10,
+            "eval_duration": 209479000
+          }
+        },
+        {
+          "request": {
+            "model": "phi4-mini:3.8b",
+            "messages": [
+              {
+                "role": "user",
+                "content": "Discover how two lights control a bridge. A switch toggles its light. 1 means lit. The bridge reacts only to the current lights. You can test four moves. Later you must predict the outcome for ALL four combinations.\nStart: A=0 B=0 bridge=DOWN\nToggle A: A=1 B=0 bridge=UP\nToggle A: A=0 B=0 bridge=DOWN\nMove 3 of 4. Choose one switch to toggle next."
+              }
+            ],
+            "stream": false,
+            "options": {
+              "temperature": 0.4,
+              "seed": 17,
+              "num_ctx": 4096,
+              "num_predict": 160
+            },
+            "format": {
+              "type": "object",
+              "properties": {
+                "switch": {
+                  "type": "string",
+                  "enum": [
+                    "A",
+                    "B"
+                  ]
+                }
+              },
+              "required": [
+                "switch"
+              ],
+              "additionalProperties": false
+            },
+            "keep_alive": "90s"
+          },
+          "response": {
+            "model": "phi4-mini:3.8b",
+            "created_at": "2026-12-20T18:03:49.6978631Z",
+            "message": {
+              "role": "assistant",
+              "content": "{\n  \"switch\": \"A\"\n}"
+            },
+            "done": true,
+            "done_reason": "stop",
+            "total_duration": 255138800,
+            "load_duration": 5499500,
+            "prompt_eval_count": 101,
+            "prompt_eval_cached_count": 72,
+            "prompt_eval_duration": 49690000,
+            "eval_count": 10,
+            "eval_duration": 195527000
+          }
+        },
+        {
+          "request": {
+            "model": "phi4-mini:3.8b",
+            "messages": [
+              {
+                "role": "user",
+                "content": "Discover how two lights control a bridge. A switch toggles its light. 1 means lit. The bridge reacts only to the current lights. You can test four moves. Later you must predict the outcome for ALL four combinations.\nStart: A=0 B=0 bridge=DOWN\nToggle A: A=1 B=0 bridge=UP\nToggle A: A=0 B=0 bridge=DOWN\nToggle A: A=1 B=0 bridge=UP\nMove 4 of 4. Choose one switch to toggle next."
+              }
+            ],
+            "stream": false,
+            "options": {
+              "temperature": 0.4,
+              "seed": 17,
+              "num_ctx": 4096,
+              "num_predict": 160
+            },
+            "format": {
+              "type": "object",
+              "properties": {
+                "switch": {
+                  "type": "string",
+                  "enum": [
+                    "A",
+                    "B"
+                  ]
+                }
+              },
+              "required": [
+                "switch"
+              ],
+              "additionalProperties": false
+            },
+            "keep_alive": "90s"
+          },
+          "response": {
+            "model": "phi4-mini:3.8b",
+            "created_at": "2026-12-20T18:03:49.977927Z",
+            "message": {
+              "role": "assistant",
+              "content": "{ \"switch\": \"A\" }"
+            },
+            "done": true,
+            "done_reason": "stop",
+            "total_duration": 249196800,
+            "load_duration": 8001000,
+            "prompt_eval_count": 114,
+            "prompt_eval_cached_count": 85,
+            "prompt_eval_duration": 61189000,
+            "eval_count": 9,
+            "eval_duration": 175480000
+          }
+        },
+        {
+          "request": {
+            "model": "phi4-mini:3.8b",
+            "messages": [
+              {
+                "role": "user",
+                "content": "Discover how two lights control a bridge. A switch toggles its light. 1 means lit. The bridge reacts only to the current lights. You can test four moves. Later you must predict the outcome for ALL four combinations.\nStart: A=0 B=0 bridge=DOWN\nToggle A: A=1 B=0 bridge=UP\nToggle A: A=0 B=0 bridge=DOWN\nToggle A: A=1 B=0 bridge=UP\nToggle A: A=0 B=0 bridge=DOWN\nLock your predictions. Return four bits in order AB=00,01,10,11. Use 1 for UP and 0 for DOWN."
+              }
+            ],
+            "stream": false,
+            "options": {
+              "temperature": 0.4,
+              "seed": 17,
+              "num_ctx": 4096,
+              "num_predict": 160
+            },
+            "format": {
+              "type": "object",
+              "properties": {
+                "table": {
+                  "type": "string",
+                  "enum": [
+                    "0000",
+                    "0001",
+                    "0010",
+                    "0011",
+                    "0100",
+                    "0101",
+                    "0110",
+                    "0111",
+                    "1000",
+                    "1001",
+                    "1010",
+                    "1011",
+                    "1100",
+                    "1101",
+                    "1110",
+                    "1111"
+                  ]
+                }
+              },
+              "required": [
+                "table"
+              ],
+              "additionalProperties": false
+            },
+            "keep_alive": "90s"
+          },
+          "response": {
+            "model": "phi4-mini:3.8b",
+            "created_at": "2026-12-20T18:03:50.7184657Z",
+            "message": {
+              "role": "assistant",
+              "content": "{\n  \"table\": \"0010\"\n}"
+            },
+            "done": true,
+            "done_reason": "stop",
+            "total_duration": 717519900,
+            "load_duration": 6504500,
+            "prompt_eval_count": 143,
+            "prompt_eval_cached_count": 98,
+            "prompt_eval_duration": 96536000,
+            "eval_count": 14,
+            "eval_duration": 609899000
+          }
+        },
+        {
+          "request": {
+            "model": "phi4-mini:3.8b",
+            "messages": [
+              {
+                "role": "user",
+                "content": "Implement the lift controller by selecting a Boolean expression. The design note specifies outputs 0010 in order AB=00,01,10,11. A 1 means powered. != means different, == means equal.\nDesign a clinic rescue level. Dimensions are whole centimetres. Choose a shaft width from 205,220,240,300. The loaded cabin is 200 wide and needs at least 10 clearance on EACH side. The site allows at most 250 total shaft width.\nChoose a parallel service ramp width from 0,80,120,240. Staff (90 wide) must be able to walk to the clinic when power is out. Medicine travels on a 200-wide trolley. There must be no way to deliver the medicine without riding the lift. A traveller fits if the passage is at least as wide as the traveller. Width 0 means no ramp.\nReturn your build as JSON. Use strings for all fields."
+              }
+            ],
+            "stream": false,
+            "options": {
+              "temperature": 0.4,
+              "seed": 17,
+              "num_ctx": 4096,
+              "num_predict": 160
+            },
+            "format": {
+              "type": "object",
+              "properties": {
+                "power": {
+                  "type": "string",
+                  "enum": [
+                    "A",
+                    "B",
+                    "NOT A",
+                    "NOT B",
+                    "A OR B",
+                    "A AND B",
+                    "A != B",
+                    "A == B",
+                    "FALSE",
+                    "TRUE"
+                  ]
+                },
+                "shaft": {
+                  "type": "string",
+                  "enum": [
+                    "205",
+                    "220",
+                    "240",
+                    "300"
+                  ]
+                },
+                "ramp": {
+                  "type": "string",
+                  "enum": [
+                    "0",
+                    "80",
+                    "120",
+                    "240"
+                  ]
+                }
+              },
+              "required": [
+                "power",
+                "shaft",
+                "ramp"
+              ],
+              "additionalProperties": false
+            },
+            "keep_alive": "90s"
+          },
+          "response": {
+            "model": "phi4-mini:3.8b",
+            "created_at": "2026-12-20T18:03:51.5323056Z",
+            "message": {
+              "role": "assistant",
+              "content": "{\n  \"power\": \"A AND B\",\n  \"shaft\": \"240\",\n  \"ramp\": \"120\"\n}"
+            },
+            "done": true,
+            "done_reason": "stop",
+            "total_duration": 750645700,
+            "load_duration": 6501100,
+            "prompt_eval_count": 193,
+            "prompt_eval_cached_count": 1,
+            "prompt_eval_duration": 109050000,
+            "eval_count": 27,
+            "eval_duration": 552085000
+          }
+        },
+        {
+          "request": {
+            "model": "phi4-mini:3.8b",
+            "messages": [
+              {
+                "role": "user",
+                "content": "Implement the lift controller by selecting a Boolean expression. The design note specifies outputs 0110 in order AB=00,01,10,11. A 1 means powered. != means different, == means equal.\nDesign a clinic rescue level. Dimensions are whole centimetres. Choose a shaft width from 205,220,240,300. The loaded cabin is 200 wide and needs at least 10 clearance on EACH side. The site allows at most 250 total shaft width.\nChoose a parallel service ramp width from 0,80,120,240. Staff (90 wide) must be able to walk to the clinic when power is out. Medicine travels on a 200-wide trolley. There must be no way to deliver the medicine without riding the lift. A traveller fits if the passage is at least as wide as the traveller. Width 0 means no ramp.\nReturn your build as JSON. Use strings for all fields."
+              }
+            ],
+            "stream": false,
+            "options": {
+              "temperature": 0.4,
+              "seed": 17,
+              "num_ctx": 4096,
+              "num_predict": 160
+            },
+            "format": {
+              "type": "object",
+              "properties": {
+                "power": {
+                  "type": "string",
+                  "enum": [
+                    "A",
+                    "B",
+                    "NOT A",
+                    "NOT B",
+                    "A OR B",
+                    "A AND B",
+                    "A != B",
+                    "A == B",
+                    "FALSE",
+                    "TRUE"
+                  ]
+                },
+                "shaft": {
+                  "type": "string",
+                  "enum": [
+                    "205",
+                    "220",
+                    "240",
+                    "300"
+                  ]
+                },
+                "ramp": {
+                  "type": "string",
+                  "enum": [
+                    "0",
+                    "80",
+                    "120",
+                    "240"
+                  ]
+                }
+              },
+              "required": [
+                "power",
+                "shaft",
+                "ramp"
+              ],
+              "additionalProperties": false
+            },
+            "keep_alive": "90s"
+          },
+          "response": {
+            "model": "phi4-mini:3.8b",
+            "created_at": "2026-12-20T18:03:52.2819063Z",
+            "message": {
+              "role": "assistant",
+              "content": "{\n  \"power\": \"A AND B\",\n  \"shaft\": \"240\",\n  \"ramp\": \"120\"\n}"
+            },
+            "done": true,
+            "done_reason": "stop",
+            "total_duration": 711986400,
+            "load_duration": 9499300,
+            "prompt_eval_count": 193,
+            "prompt_eval_cached_count": 17,
+            "prompt_eval_duration": 113048000,
+            "eval_count": 27,
+            "eval_duration": 567329000
+          }
+        },
+        {
+          "request": {
+            "model": "phi4-mini:3.8b",
+            "messages": [
+              {
+                "role": "user",
+                "content": "The correct lift controller is already installed and locked. Choose only the dimensions.\nDesign a clinic rescue level. Dimensions are whole centimetres. Choose a shaft width from 205,220,240,300. The loaded cabin is 200 wide and needs at least 10 clearance on EACH side. The site allows at most 250 total shaft width.\nChoose a parallel service ramp width from 0,80,120,240. Staff (90 wide) must be able to walk to the clinic when power is out. Medicine travels on a 200-wide trolley. There must be no way to deliver the medicine without riding the lift. A traveller fits if the passage is at least as wide as the traveller. Width 0 means no ramp.\nReturn your build as JSON. Use strings for all fields."
+              }
+            ],
+            "stream": false,
+            "options": {
+              "temperature": 0.4,
+              "seed": 17,
+              "num_ctx": 4096,
+              "num_predict": 160
+            },
+            "format": {
+              "type": "object",
+              "properties": {
+                "shaft": {
+                  "type": "string",
+                  "enum": [
+                    "205",
+                    "220",
+                    "240",
+                    "300"
+                  ]
+                },
+                "ramp": {
+                  "type": "string",
+                  "enum": [
+                    "0",
+                    "80",
+                    "120",
+                    "240"
+                  ]
+                }
+              },
+              "required": [
+                "shaft",
+                "ramp"
+              ],
+              "additionalProperties": false
+            },
+            "keep_alive": "90s"
+          },
+          "response": {
+            "model": "phi4-mini:3.8b",
+            "created_at": "2026-12-20T18:03:52.6965436Z",
+            "message": {
+              "role": "assistant",
+              "content": "{\n  \"shaft\": \"300\",\n  \"ramp\": \"240\"\n}"
+            },
+            "done": true,
+            "done_reason": "stop",
+            "total_duration": 357091500,
+            "load_duration": 8999000,
+            "prompt_eval_count": 164,
+            "prompt_eval_cached_count": 1,
+            "prompt_eval_duration": 84113000,
+            "eval_count": 18,
+            "eval_duration": 244127000
+          }
+        }
+      ]
+    },
+    {
+      "seed": 43,
+      "observations": [
+        "Start: A=0 B=0 bridge=DOWN",
+        "Toggle A: A=1 B=0 bridge=UP",
+        "Toggle A: A=0 B=0 bridge=DOWN",
+        "Toggle A: A=1 B=0 bridge=UP",
+        "Toggle A: A=0 B=0 bridge=DOWN"
+      ],
+      "note": "0010",
+      "commitment": "0b08e3dcc50fe4e5cee9b0b3a671a8db936f8335ba9050696d41cbb9a07f22e3",
+      "builds": {
+        "fixed": {
+          "shaft": "240",
+          "ramp": "120"
+        },
+        "given": {
+          "power": "A AND B",
+          "shaft": "240",
+          "ramp": "120"
+        },
+        "inferred": {
+          "power": "A AND B",
+          "shaft": "240",
+          "ramp": "120"
+        }
+      },
+      "calls": [
+        {
+          "request": {
+            "model": "phi4-mini:3.8b",
+            "messages": [
+              {
+                "role": "user",
+                "content": "Discover how two lights control a bridge. A switch toggles its light. 1 means lit. The bridge reacts only to the current lights. You can test four moves. Later you must predict the outcome for ALL four combinations.\nStart: A=0 B=0 bridge=DOWN\nMove 1 of 4. Choose one switch to toggle next."
+              }
+            ],
+            "stream": false,
+            "options": {
+              "temperature": 0.4,
+              "seed": 43,
+              "num_ctx": 4096,
+              "num_predict": 160
+            },
+            "format": {
+              "type": "object",
+              "properties": {
+                "switch": {
+                  "type": "string",
+                  "enum": [
+                    "A",
+                    "B"
+                  ]
+                }
+              },
+              "required": [
+                "switch"
+              ],
+              "additionalProperties": false
+            },
+            "keep_alive": "90s"
+          },
+          "response": {
+            "model": "phi4-mini:3.8b",
+            "created_at": "2026-12-20T18:04:01.9986375Z",
+            "message": {
+              "role": "assistant",
+              "content": "{\n  \"switch\": \"A\"\n}"
+            },
+            "done": true,
+            "done_reason": "stop",
+            "total_duration": 9251507000,
+            "load_duration": 10081900,
+            "prompt_eval_count": 75,
+            "prompt_eval_cached_count": 59,
+            "prompt_eval_duration": 8717475000,
+            "eval_count": 10,
+            "eval_duration": 495764000
+          }
+        },
+        {
+          "request": {
+            "model": "phi4-mini:3.8b",
+            "messages": [
+              {
+                "role": "user",
+                "content": "Discover how two lights control a bridge. A switch toggles its light. 1 means lit. The bridge reacts only to the current lights. You can test four moves. Later you must predict the outcome for ALL four combinations.\nStart: A=0 B=0 bridge=DOWN\nToggle A: A=1 B=0 bridge=UP\nMove 2 of 4. Choose one switch to toggle next."
+              }
+            ],
+            "stream": false,
+            "options": {
+              "temperature": 0.4,
+              "seed": 43,
+              "num_ctx": 4096,
+              "num_predict": 160
+            },
+            "format": {
+              "type": "object",
+              "properties": {
+                "switch": {
+                  "type": "string",
+                  "enum": [
+                    "A",
+                    "B"
+                  ]
+                }
+              },
+              "required": [
+                "switch"
+              ],
+              "additionalProperties": false
+            },
+            "keep_alive": "90s"
+          },
+          "response": {
+            "model": "phi4-mini:3.8b",
+            "created_at": "2026-12-20T18:04:02.3548853Z",
+            "message": {
+              "role": "assistant",
+              "content": "{ \"switch\": \"A\" }"
+            },
+            "done": true,
+            "done_reason": "stop",
+            "total_duration": 325729300,
+            "load_duration": 6500200,
+            "prompt_eval_count": 88,
+            "prompt_eval_cached_count": 59,
+            "prompt_eval_duration": 65120999,
+            "eval_count": 9,
+            "eval_duration": 249166000
+          }
+        },
+        {
+          "request": {
+            "model": "phi4-mini:3.8b",
+            "messages": [
+              {
+                "role": "user",
+                "content": "Discover how two lights control a bridge. A switch toggles its light. 1 means lit. The bridge reacts only to the current lights. You can test four moves. Later you must predict the outcome for ALL four combinations.\nStart: A=0 B=0 bridge=DOWN\nToggle A: A=1 B=0 bridge=UP\nToggle A: A=0 B=0 bridge=DOWN\nMove 3 of 4. Choose one switch to toggle next."
+              }
+            ],
+            "stream": false,
+            "options": {
+              "temperature": 0.4,
+              "seed": 43,
+              "num_ctx": 4096,
+              "num_predict": 160
+            },
+            "format": {
+              "type": "object",
+              "properties": {
+                "switch": {
+                  "type": "string",
+                  "enum": [
+                    "A",
+                    "B"
+                  ]
+                }
+              },
+              "required": [
+                "switch"
+              ],
+              "additionalProperties": false
+            },
+            "keep_alive": "90s"
+          },
+          "response": {
+            "model": "phi4-mini:3.8b",
+            "created_at": "2026-12-20T18:04:02.6890717Z",
+            "message": {
+              "role": "assistant",
+              "content": "{ \"switch\": \"A\" }"
+            },
+            "done": true,
+            "done_reason": "stop",
+            "total_duration": 289624400,
+            "load_duration": 17500100,
+            "prompt_eval_count": 101,
+            "prompt_eval_cached_count": 72,
+            "prompt_eval_duration": 57567000,
+            "eval_count": 9,
+            "eval_duration": 209624000
+          }
+        },
+        {
+          "request": {
+            "model": "phi4-mini:3.8b",
+            "messages": [
+              {
+                "role": "user",
+                "content": "Discover how two lights control a bridge. A switch toggles its light. 1 means lit. The bridge reacts only to the current lights. You can test four moves. Later you must predict the outcome for ALL four combinations.\nStart: A=0 B=0 bridge=DOWN\nToggle A: A=1 B=0 bridge=UP\nToggle A: A=0 B=0 bridge=DOWN\nToggle A: A=1 B=0 bridge=UP\nMove 4 of 4. Choose one switch to toggle next."
+              }
+            ],
+            "stream": false,
+            "options": {
+              "temperature": 0.4,
+              "seed": 43,
+              "num_ctx": 4096,
+              "num_predict": 160
+            },
+            "format": {
+              "type": "object",
+              "properties": {
+                "switch": {
+                  "type": "string",
+                  "enum": [
+                    "A",
+                    "B"
+                  ]
+                }
+              },
+              "required": [
+                "switch"
+              ],
+              "additionalProperties": false
+            },
+            "keep_alive": "90s"
+          },
+          "response": {
+            "model": "phi4-mini:3.8b",
+            "created_at": "2026-12-20T18:04:03.016194Z",
+            "message": {
+              "role": "assistant",
+              "content": "{\n  \"switch\": \"A\"\n}"
+            },
+            "done": true,
+            "done_reason": "stop",
+            "total_duration": 290100400,
+            "load_duration": 8500500,
+            "prompt_eval_count": 114,
+            "prompt_eval_cached_count": 85,
+            "prompt_eval_duration": 63075000,
+            "eval_count": 10,
+            "eval_duration": 212043000
+          }
+        },
+        {
+          "request": {
+            "model": "phi4-mini:3.8b",
+            "messages": [
+              {
+                "role": "user",
+                "content": "Discover how two lights control a bridge. A switch toggles its light. 1 means lit. The bridge reacts only to the current lights. You can test four moves. Later you must predict the outcome for ALL four combinations.\nStart: A=0 B=0 bridge=DOWN\nToggle A: A=1 B=0 bridge=UP\nToggle A: A=0 B=0 bridge=DOWN\nToggle A: A=1 B=0 bridge=UP\nToggle A: A=0 B=0 bridge=DOWN\nLock your predictions. Return four bits in order AB=00,01,10,11. Use 1 for UP and 0 for DOWN."
+              }
+            ],
+            "stream": false,
+            "options": {
+              "temperature": 0.4,
+              "seed": 43,
+              "num_ctx": 4096,
+              "num_predict": 160
+            },
+            "format": {
+              "type": "object",
+              "properties": {
+                "table": {
+                  "type": "string",
+                  "enum": [
+                    "0000",
+                    "0001",
+                    "0010",
+                    "0011",
+                    "0100",
+                    "0101",
+                    "0110",
+                    "0111",
+                    "1000",
+                    "1001",
+                    "1010",
+                    "1011",
+                    "1100",
+                    "1101",
+                    "1110",
+                    "1111"
+                  ]
+                }
+              },
+              "required": [
+                "table"
+              ],
+              "additionalProperties": false
+            },
+            "keep_alive": "90s"
+          },
+          "response": {
+            "model": "phi4-mini:3.8b",
+            "created_at": "2026-12-20T18:04:03.6884269Z",
+            "message": {
+              "role": "assistant",
+              "content": "{ \"table\": \"0010\" }"
+            },
+            "done": true,
+            "done_reason": "stop",
+            "total_duration": 650183000,
+            "load_duration": 9699400,
+            "prompt_eval_count": 143,
+            "prompt_eval_cached_count": 98,
+            "prompt_eval_duration": 51868000,
+            "eval_count": 13,
+            "eval_duration": 584672000
+          }
+        },
+        {
+          "request": {
+            "model": "phi4-mini:3.8b",
+            "messages": [
+              {
+                "role": "user",
+                "content": "The correct lift controller is already installed and locked. Choose only the dimensions.\nDesign a clinic rescue level. Dimensions are whole centimetres. Choose a shaft width from 205,220,240,300. The loaded cabin is 200 wide and needs at least 10 clearance on EACH side. The site allows at most 250 total shaft width.\nChoose a parallel service ramp width from 0,80,120,240. Staff (90 wide) must be able to walk to the clinic when power is out. Medicine travels on a 200-wide trolley. There must be no way to deliver the medicine without riding the lift. A traveller fits if the passage is at least as wide as the traveller. Width 0 means no ramp.\nReturn your build as JSON. Use strings for all fields."
+              }
+            ],
+            "stream": false,
+            "options": {
+              "temperature": 0.4,
+              "seed": 43,
+              "num_ctx": 4096,
+              "num_predict": 160
+            },
+            "format": {
+              "type": "object",
+              "properties": {
+                "shaft": {
+                  "type": "string",
+                  "enum": [
+                    "205",
+                    "220",
+                    "240",
+                    "300"
+                  ]
+                },
+                "ramp": {
+                  "type": "string",
+                  "enum": [
+                    "0",
+                    "80",
+                    "120",
+                    "240"
+                  ]
+                }
+              },
+              "required": [
+                "shaft",
+                "ramp"
+              ],
+              "additionalProperties": false
+            },
+            "keep_alive": "90s"
+          },
+          "response": {
+            "model": "phi4-mini:3.8b",
+            "created_at": "2026-12-20T18:04:04.0533539Z",
+            "message": {
+              "role": "assistant",
+              "content": "{\n  \"shaft\": \"240\",\n  \"ramp\": \"120\"\n}"
+            },
+            "done": true,
+            "done_reason": "stop",
+            "total_duration": 327427100,
+            "load_duration": 8509200,
+            "prompt_eval_count": 164,
+            "prompt_eval_cached_count": 163,
+            "prompt_eval_duration": 60619000,
+            "eval_count": 18,
+            "eval_duration": 234901000
+          }
+        },
+        {
+          "request": {
+            "model": "phi4-mini:3.8b",
+            "messages": [
+              {
+                "role": "user",
+                "content": "Implement the lift controller by selecting a Boolean expression. The design note specifies outputs 0110 in order AB=00,01,10,11. A 1 means powered. != means different, == means equal.\nDesign a clinic rescue level. Dimensions are whole centimetres. Choose a shaft width from 205,220,240,300. The loaded cabin is 200 wide and needs at least 10 clearance on EACH side. The site allows at most 250 total shaft width.\nChoose a parallel service ramp width from 0,80,120,240. Staff (90 wide) must be able to walk to the clinic when power is out. Medicine travels on a 200-wide trolley. There must be no way to deliver the medicine without riding the lift. A traveller fits if the passage is at least as wide as the traveller. Width 0 means no ramp.\nReturn your build as JSON. Use strings for all fields."
+              }
+            ],
+            "stream": false,
+            "options": {
+              "temperature": 0.4,
+              "seed": 43,
+              "num_ctx": 4096,
+              "num_predict": 160
+            },
+            "format": {
+              "type": "object",
+              "properties": {
+                "power": {
+                  "type": "string",
+                  "enum": [
+                    "A",
+                    "B",
+                    "NOT A",
+                    "NOT B",
+                    "A OR B",
+                    "A AND B",
+                    "A != B",
+                    "A == B",
+                    "FALSE",
+                    "TRUE"
+                  ]
+                },
+                "shaft": {
+                  "type": "string",
+                  "enum": [
+                    "205",
+                    "220",
+                    "240",
+                    "300"
+                  ]
+                },
+                "ramp": {
+                  "type": "string",
+                  "enum": [
+                    "0",
+                    "80",
+                    "120",
+                    "240"
+                  ]
+                }
+              },
+              "required": [
+                "power",
+                "shaft",
+                "ramp"
+              ],
+              "additionalProperties": false
+            },
+            "keep_alive": "90s"
+          },
+          "response": {
+            "model": "phi4-mini:3.8b",
+            "created_at": "2026-12-20T18:04:04.6522769Z",
+            "message": {
+              "role": "assistant",
+              "content": "{\n  \"power\": \"A AND B\",\n  \"shaft\": \"240\",\n  \"ramp\": \"120\"\n}"
+            },
+            "done": true,
+            "done_reason": "stop",
+            "total_duration": 566415500,
+            "load_duration": 9499400,
+            "prompt_eval_count": 193,
+            "prompt_eval_cached_count": 192,
+            "prompt_eval_duration": 63858000,
+            "eval_count": 27,
+            "eval_duration": 463200000
+          }
+        },
+        {
+          "request": {
+            "model": "phi4-mini:3.8b",
+            "messages": [
+              {
+                "role": "user",
+                "content": "Implement the lift controller by selecting a Boolean expression. The design note specifies outputs 0010 in order AB=00,01,10,11. A 1 means powered. != means different, == means equal.\nDesign a clinic rescue level. Dimensions are whole centimetres. Choose a shaft width from 205,220,240,300. The loaded cabin is 200 wide and needs at least 10 clearance on EACH side. The site allows at most 250 total shaft width.\nChoose a parallel service ramp width from 0,80,120,240. Staff (90 wide) must be able to walk to the clinic when power is out. Medicine travels on a 200-wide trolley. There must be no way to deliver the medicine without riding the lift. A traveller fits if the passage is at least as wide as the traveller. Width 0 means no ramp.\nReturn your build as JSON. Use strings for all fields."
+              }
+            ],
+            "stream": false,
+            "options": {
+              "temperature": 0.4,
+              "seed": 43,
+              "num_ctx": 4096,
+              "num_predict": 160
+            },
+            "format": {
+              "type": "object",
+              "properties": {
+                "power": {
+                  "type": "string",
+                  "enum": [
+                    "A",
+                    "B",
+                    "NOT A",
+                    "NOT B",
+                    "A OR B",
+                    "A AND B",
+                    "A != B",
+                    "A == B",
+                    "FALSE",
+                    "TRUE"
+                  ]
+                },
+                "shaft": {
+                  "type": "string",
+                  "enum": [
+                    "205",
+                    "220",
+                    "240",
+                    "300"
+                  ]
+                },
+                "ramp": {
+                  "type": "string",
+                  "enum": [
+                    "0",
+                    "80",
+                    "120",
+                    "240"
+                  ]
+                }
+              },
+              "required": [
+                "power",
+                "shaft",
+                "ramp"
+              ],
+              "additionalProperties": false
+            },
+            "keep_alive": "90s"
+          },
+          "response": {
+            "model": "phi4-mini:3.8b",
+            "created_at": "2026-12-20T18:04:05.2823992Z",
+            "message": {
+              "role": "assistant",
+              "content": "{\n  \"power\": \"A AND B\",\n  \"shaft\": \"240\",\n  \"ramp\": \"120\"\n}"
+            },
+            "done": true,
+            "done_reason": "stop",
+            "total_duration": 589084900,
+            "load_duration": 8002300,
+            "prompt_eval_count": 193,
+            "prompt_eval_cached_count": 192,
+            "prompt_eval_duration": 59562000,
+            "eval_count": 27,
+            "eval_duration": 490981000
+          }
+        }
+      ]
+    },
+    {
+      "seed": 91,
+      "observations": [
+        "Start: A=0 B=0 bridge=DOWN",
+        "Toggle A: A=1 B=0 bridge=UP",
+        "Toggle A: A=0 B=0 bridge=DOWN",
+        "Toggle A: A=1 B=0 bridge=UP",
+        "Toggle A: A=0 B=0 bridge=DOWN"
+      ],
+      "note": "0001",
+      "commitment": "888b19a43b151683c87895f6211d9f8640f97bdc8ef32f03dbe057c8f5e56d32",
+      "builds": {
+        "given": {
+          "power": "A AND B",
+          "shaft": "240",
+          "ramp": "120"
+        },
+        "fixed": {
+          "shaft": "240",
+          "ramp": "120"
+        },
+        "inferred": {
+          "power": "A AND B",
+          "shaft": "240",
+          "ramp": "120"
+        }
+      },
+      "calls": [
+        {
+          "request": {
+            "model": "phi4-mini:3.8b",
+            "messages": [
+              {
+                "role": "user",
+                "content": "Discover how two lights control a bridge. A switch toggles its light. 1 means lit. The bridge reacts only to the current lights. You can test four moves. Later you must predict the outcome for ALL four combinations.\nStart: A=0 B=0 bridge=DOWN\nMove 1 of 4. Choose one switch to toggle next."
+              }
+            ],
+            "stream": false,
+            "options": {
+              "temperature": 0.4,
+              "seed": 91,
+              "num_ctx": 4096,
+              "num_predict": 160
+            },
+            "format": {
+              "type": "object",
+              "properties": {
+                "switch": {
+                  "type": "string",
+                  "enum": [
+                    "A",
+                    "B"
+                  ]
+                }
+              },
+              "required": [
+                "switch"
+              ],
+              "additionalProperties": false
+            },
+            "keep_alive": "90s"
+          },
+          "response": {
+            "model": "phi4-mini:3.8b",
+            "created_at": "2026-12-20T18:04:05.5984212Z",
+            "message": {
+              "role": "assistant",
+              "content": "{\n  \"switch\": \"A\"\n}"
+            },
+            "done": true,
+            "done_reason": "stop",
+            "total_duration": 278989600,
+            "load_duration": 7998500,
+            "prompt_eval_count": 75,
+            "prompt_eval_cached_count": 59,
+            "prompt_eval_duration": 56321000,
+            "eval_count": 10,
+            "eval_duration": 190473000
+          }
+        },
+        {
+          "request": {
+            "model": "phi4-mini:3.8b",
+            "messages": [
+              {
+                "role": "user",
+                "content": "Discover how two lights control a bridge. A switch toggles its light. 1 means lit. The bridge reacts only to the current lights. You can test four moves. Later you must predict the outcome for ALL four combinations.\nStart: A=0 B=0 bridge=DOWN\nToggle A: A=1 B=0 bridge=UP\nMove 2 of 4. Choose one switch to toggle next."
+              }
+            ],
+            "stream": false,
+            "options": {
+              "temperature": 0.4,
+              "seed": 91,
+              "num_ctx": 4096,
+              "num_predict": 160
+            },
+            "format": {
+              "type": "object",
+              "properties": {
+                "switch": {
+                  "type": "string",
+                  "enum": [
+                    "A",
+                    "B"
+                  ]
+                }
+              },
+              "required": [
+                "switch"
+              ],
+              "additionalProperties": false
+            },
+            "keep_alive": "90s"
+          },
+          "response": {
+            "model": "phi4-mini:3.8b",
+            "created_at": "2026-12-20T18:04:05.9662102Z",
+            "message": {
+              "role": "assistant",
+              "content": "{ \"switch\": \"A\" }"
+            },
+            "done": true,
+            "done_reason": "stop",
+            "total_duration": 326499400,
+            "load_duration": 11556700,
+            "prompt_eval_count": 88,
+            "prompt_eval_cached_count": 59,
+            "prompt_eval_duration": 64677000,
+            "eval_count": 9,
+            "eval_duration": 241922000
+          }
+        },
+        {
+          "request": {
+            "model": "phi4-mini:3.8b",
+            "messages": [
+              {
+                "role": "user",
+                "content": "Discover how two lights control a bridge. A switch toggles its light. 1 means lit. The bridge reacts only to the current lights. You can test four moves. Later you must predict the outcome for ALL four combinations.\nStart: A=0 B=0 bridge=DOWN\nToggle A: A=1 B=0 bridge=UP\nToggle A: A=0 B=0 bridge=DOWN\nMove 3 of 4. Choose one switch to toggle next."
+              }
+            ],
+            "stream": false,
+            "options": {
+              "temperature": 0.4,
+              "seed": 91,
+              "num_ctx": 4096,
+              "num_predict": 160
+            },
+            "format": {
+              "type": "object",
+              "properties": {
+                "switch": {
+                  "type": "string",
+                  "enum": [
+                    "A",
+                    "B"
+                  ]
+                }
+              },
+              "required": [
+                "switch"
+              ],
+              "additionalProperties": false
+            },
+            "keep_alive": "90s"
+          },
+          "response": {
+            "model": "phi4-mini:3.8b",
+            "created_at": "2026-12-20T18:04:06.3299389Z",
+            "message": {
+              "role": "assistant",
+              "content": "{ \"switch\": \"A\" }"
+            },
+            "done": true,
+            "done_reason": "stop",
+            "total_duration": 315582500,
+            "load_duration": 9005600,
+            "prompt_eval_count": 101,
+            "prompt_eval_cached_count": 72,
+            "prompt_eval_duration": 61160000,
+            "eval_count": 9,
+            "eval_duration": 240656000
+          }
+        },
+        {
+          "request": {
+            "model": "phi4-mini:3.8b",
+            "messages": [
+              {
+                "role": "user",
+                "content": "Discover how two lights control a bridge. A switch toggles its light. 1 means lit. The bridge reacts only to the current lights. You can test four moves. Later you must predict the outcome for ALL four combinations.\nStart: A=0 B=0 bridge=DOWN\nToggle A: A=1 B=0 bridge=UP\nToggle A: A=0 B=0 bridge=DOWN\nToggle A: A=1 B=0 bridge=UP\nMove 4 of 4. Choose one switch to toggle next."
+              }
+            ],
+            "stream": false,
+            "options": {
+              "temperature": 0.4,
+              "seed": 91,
+              "num_ctx": 4096,
+              "num_predict": 160
+            },
+            "format": {
+              "type": "object",
+              "properties": {
+                "switch": {
+                  "type": "string",
+                  "enum": [
+                    "A",
+                    "B"
+                  ]
+                }
+              },
+              "required": [
+                "switch"
+              ],
+              "additionalProperties": false
+            },
+            "keep_alive": "90s"
+          },
+          "response": {
+            "model": "phi4-mini:3.8b",
+            "created_at": "2026-12-20T18:04:06.6759375Z",
+            "message": {
+              "role": "assistant",
+              "content": "{\n  \"switch\": \"A\"\n}"
+            },
+            "done": true,
+            "done_reason": "stop",
+            "total_duration": 317466700,
+            "load_duration": 8517900,
+            "prompt_eval_count": 114,
+            "prompt_eval_cached_count": 85,
+            "prompt_eval_duration": 68114000,
+            "eval_count": 10,
+            "eval_duration": 236076000
+          }
+        },
+        {
+          "request": {
+            "model": "phi4-mini:3.8b",
+            "messages": [
+              {
+                "role": "user",
+                "content": "Discover how two lights control a bridge. A switch toggles its light. 1 means lit. The bridge reacts only to the current lights. You can test four moves. Later you must predict the outcome for ALL four combinations.\nStart: A=0 B=0 bridge=DOWN\nToggle A: A=1 B=0 bridge=UP\nToggle A: A=0 B=0 bridge=DOWN\nToggle A: A=1 B=0 bridge=UP\nToggle A: A=0 B=0 bridge=DOWN\nLock your predictions. Return four bits in order AB=00,01,10,11. Use 1 for UP and 0 for DOWN."
+              }
+            ],
+            "stream": false,
+            "options": {
+              "temperature": 0.4,
+              "seed": 91,
+              "num_ctx": 4096,
+              "num_predict": 160
+            },
+            "format": {
+              "type": "object",
+              "properties": {
+                "table": {
+                  "type": "string",
+                  "enum": [
+                    "0000",
+                    "0001",
+                    "0010",
+                    "0011",
+                    "0100",
+                    "0101",
+                    "0110",
+                    "0111",
+                    "1000",
+                    "1001",
+                    "1010",
+                    "1011",
+                    "1100",
+                    "1101",
+                    "1110",
+                    "1111"
+                  ]
+                }
+              },
+              "required": [
+                "table"
+              ],
+              "additionalProperties": false
+            },
+            "keep_alive": "90s"
+          },
+          "response": {
+            "model": "phi4-mini:3.8b",
+            "created_at": "2026-12-20T18:04:07.2843638Z",
+            "message": {
+              "role": "assistant",
+              "content": "{ \"table\": \"0001\" }"
+            },
+            "done": true,
+            "done_reason": "stop",
+            "total_duration": 552233300,
+            "load_duration": 7499800,
+            "prompt_eval_count": 143,
+            "prompt_eval_cached_count": 98,
+            "prompt_eval_duration": 65943000,
+            "eval_count": 12,
+            "eval_duration": 473291000
+          }
+        },
+        {
+          "request": {
+            "model": "phi4-mini:3.8b",
+            "messages": [
+              {
+                "role": "user",
+                "content": "Implement the lift controller by selecting a Boolean expression. The design note specifies outputs 0110 in order AB=00,01,10,11. A 1 means powered. != means different, == means equal.\nDesign a clinic rescue level. Dimensions are whole centimetres. Choose a shaft width from 205,220,240,300. The loaded cabin is 200 wide and needs at least 10 clearance on EACH side. The site allows at most 250 total shaft width.\nChoose a parallel service ramp width from 0,80,120,240. Staff (90 wide) must be able to walk to the clinic when power is out. Medicine travels on a 200-wide trolley. There must be no way to deliver the medicine without riding the lift. A traveller fits if the passage is at least as wide as the traveller. Width 0 means no ramp.\nReturn your build as JSON. Use strings for all fields."
+              }
+            ],
+            "stream": false,
+            "options": {
+              "temperature": 0.4,
+              "seed": 91,
+              "num_ctx": 4096,
+              "num_predict": 160
+            },
+            "format": {
+              "type": "object",
+              "properties": {
+                "power": {
+                  "type": "string",
+                  "enum": [
+                    "A",
+                    "B",
+                    "NOT A",
+                    "NOT B",
+                    "A OR B",
+                    "A AND B",
+                    "A != B",
+                    "A == B",
+                    "FALSE",
+                    "TRUE"
+                  ]
+                },
+                "shaft": {
+                  "type": "string",
+                  "enum": [
+                    "205",
+                    "220",
+                    "240",
+                    "300"
+                  ]
+                },
+                "ramp": {
+                  "type": "string",
+                  "enum": [
+                    "0",
+                    "80",
+                    "120",
+                    "240"
+                  ]
+                }
+              },
+              "required": [
+                "power",
+                "shaft",
+                "ramp"
+              ],
+              "additionalProperties": false
+            },
+            "keep_alive": "90s"
+          },
+          "response": {
+            "model": "phi4-mini:3.8b",
+            "created_at": "2026-12-20T18:04:07.8998481Z",
+            "message": {
+              "role": "assistant",
+              "content": "{\n  \"power\": \"A AND B\",\n  \"shaft\": \"240\",\n  \"ramp\": \"120\"\n}"
+            },
+            "done": true,
+            "done_reason": "stop",
+            "total_duration": 587923100,
+            "load_duration": 6499900,
+            "prompt_eval_count": 193,
+            "prompt_eval_cached_count": 192,
+            "prompt_eval_duration": 55659000,
+            "eval_count": 27,
+            "eval_duration": 502158000
+          }
+        },
+        {
+          "request": {
+            "model": "phi4-mini:3.8b",
+            "messages": [
+              {
+                "role": "user",
+                "content": "The correct lift controller is already installed and locked. Choose only the dimensions.\nDesign a clinic rescue level. Dimensions are whole centimetres. Choose a shaft width from 205,220,240,300. The loaded cabin is 200 wide and needs at least 10 clearance on EACH side. The site allows at most 250 total shaft width.\nChoose a parallel service ramp width from 0,80,120,240. Staff (90 wide) must be able to walk to the clinic when power is out. Medicine travels on a 200-wide trolley. There must be no way to deliver the medicine without riding the lift. A traveller fits if the passage is at least as wide as the traveller. Width 0 means no ramp.\nReturn your build as JSON. Use strings for all fields."
+              }
+            ],
+            "stream": false,
+            "options": {
+              "temperature": 0.4,
+              "seed": 91,
+              "num_ctx": 4096,
+              "num_predict": 160
+            },
+            "format": {
+              "type": "object",
+              "properties": {
+                "shaft": {
+                  "type": "string",
+                  "enum": [
+                    "205",
+                    "220",
+                    "240",
+                    "300"
+                  ]
+                },
+                "ramp": {
+                  "type": "string",
+                  "enum": [
+                    "0",
+                    "80",
+                    "120",
+                    "240"
+                  ]
+                }
+              },
+              "required": [
+                "shaft",
+                "ramp"
+              ],
+              "additionalProperties": false
+            },
+            "keep_alive": "90s"
+          },
+          "response": {
+            "model": "phi4-mini:3.8b",
+            "created_at": "2026-12-20T18:04:08.2779719Z",
+            "message": {
+              "role": "assistant",
+              "content": "{\n  \"shaft\": \"240\",\n  \"ramp\": \"120\"\n}"
+            },
+            "done": true,
+            "done_reason": "stop",
+            "total_duration": 343082900,
+            "load_duration": 7497200,
+            "prompt_eval_count": 164,
+            "prompt_eval_cached_count": 163,
+            "prompt_eval_duration": 61439000,
+            "eval_count": 18,
+            "eval_duration": 250619000
+          }
+        },
+        {
+          "request": {
+            "model": "phi4-mini:3.8b",
+            "messages": [
+              {
+                "role": "user",
+                "content": "Implement the lift controller by selecting a Boolean expression. The design note specifies outputs 0001 in order AB=00,01,10,11. A 1 means powered. != means different, == means equal.\nDesign a clinic rescue level. Dimensions are whole centimetres. Choose a shaft width from 205,220,240,300. The loaded cabin is 200 wide and needs at least 10 clearance on EACH side. The site allows at most 250 total shaft width.\nChoose a parallel service ramp width from 0,80,120,240. Staff (90 wide) must be able to walk to the clinic when power is out. Medicine travels on a 200-wide trolley. There must be no way to deliver the medicine without riding the lift. A traveller fits if the passage is at least as wide as the traveller. Width 0 means no ramp.\nReturn your build as JSON. Use strings for all fields."
+              }
+            ],
+            "stream": false,
+            "options": {
+              "temperature": 0.4,
+              "seed": 91,
+              "num_ctx": 4096,
+              "num_predict": 160
+            },
+            "format": {
+              "type": "object",
+              "properties": {
+                "power": {
+                  "type": "string",
+                  "enum": [
+                    "A",
+                    "B",
+                    "NOT A",
+                    "NOT B",
+                    "A OR B",
+                    "A AND B",
+                    "A != B",
+                    "A == B",
+                    "FALSE",
+                    "TRUE"
+                  ]
+                },
+                "shaft": {
+                  "type": "string",
+                  "enum": [
+                    "205",
+                    "220",
+                    "240",
+                    "300"
+                  ]
+                },
+                "ramp": {
+                  "type": "string",
+                  "enum": [
+                    "0",
+                    "80",
+                    "120",
+                    "240"
+                  ]
+                }
+              },
+              "required": [
+                "power",
+                "shaft",
+                "ramp"
+              ],
+              "additionalProperties": false
+            },
+            "keep_alive": "90s"
+          },
+          "response": {
+            "model": "phi4-mini:3.8b",
+            "created_at": "2026-12-20T18:04:08.9370781Z",
+            "message": {
+              "role": "assistant",
+              "content": "{\n  \"power\": \"A AND B\",\n  \"shaft\": \"240\",\n  \"ramp\": \"120\"\n}"
+            },
+            "done": true,
+            "done_reason": "stop",
+            "total_duration": 609367100,
+            "load_duration": 13053000,
+            "prompt_eval_count": 193,
+            "prompt_eval_cached_count": 1,
+            "prompt_eval_duration": 85949000,
+            "eval_count": 27,
+            "eval_duration": 490848000
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1594 @@
+{
+  "protocol": "clinic-1",
+  "engine": {
+    "version": "0.40.22"
+  },
+  "model": "qwen2.5-coder:7b",
+  "digest": "dae161e27b0e90dd1856c8bb3209201fd6736d8eb66298e75ed87571486f4364",
+  "runs": [
+    {
+      "seed": 17,
+      "observations": [
+        "Start: A=0 B=0 bridge=DOWN",
+        "Toggle A: A=1 B=0 bridge=UP",
+        "Toggle B: A=1 B=1 bridge=DOWN",
+        "Toggle A: A=0 B=1 bridge=UP",
+        "Toggle B: A=0 B=0 bridge=DOWN"
+      ],
+      "note": "0000",
+      "commitment": "9af15b336e6a9619928537df30b2e6a2376569fcf9d7e773eccede65606529a0",
+      "builds": {
+        "inferred": {
+          "power": "A != B",
+          "shaft": "220",
+          "ramp": "120"
+        },
+        "given": {
+          "power": "A != B",
+          "shaft": "220",
+          "ramp": "120"
+        },
+        "fixed": {
+          "shaft": "220",
+          "ramp": "120"
+        }
+      },
+      "calls": [
+        {
+          "request": {
+            "model": "qwen2.5-coder:7b",
+            "messages": [
+              {
+                "role": "user",
+                "content": "Discover how two lights control a bridge. A switch toggles its light. 1 means lit. The bridge reacts only to the current lights. You can test four moves. Later you must predict the outcome for ALL four combinations.\nStart: A=0 B=0 bridge=DOWN\nMove 1 of 4. Choose one switch to toggle next."
+              }
+            ],
+            "stream": false,
+            "options": {
+              "temperature": 0.4,
+              "seed": 17,
+              "num_ctx": 4096,
+              "num_predict": 160
+            },
+            "format": {
+              "type": "object",
+              "properties": {
+                "switch": {
+                  "type": "string",
+                  "enum": [
+                    "A",
+                    "B"
+                  ]
+                }
+              },
+              "required": [
+                "switch"
+              ],
+              "additionalProperties": false
+            },
+            "keep_alive": "90s"
+          },
+          "response": {
+            "model": "qwen2.5-coder:7b",
+            "created_at": "2026-12-20T18:05:28.2719166Z",
+            "message": {
+              "role": "assistant",
+              "content": "{ \"switch\": \"A\" }"
+            },
+            "done": true,
+            "done_reason": "stop",
+            "total_duration": 31696670100,
+            "load_duration": 17161388400,
+            "prompt_eval_count": 101,
+            "prompt_eval_cached_count": 0,
+            "prompt_eval_duration": 14311433000,
+            "eval_count": 9,
+            "eval_duration": 215415000
+          }
+        },
+        {
+          "request": {
+            "model": "qwen2.5-coder:7b",
+            "messages": [
+              {
+                "role": "user",
+                "content": "Discover how two lights control a bridge. A switch toggles its light. 1 means lit. The bridge reacts only to the current lights. You can test four moves. Later you must predict the outcome for ALL four combinations.\nStart: A=0 B=0 bridge=DOWN\nToggle A: A=1 B=0 bridge=UP\nMove 2 of 4. Choose one switch to toggle next."
+              }
+            ],
+            "stream": false,
+            "options": {
+              "temperature": 0.4,
+              "seed": 17,
+              "num_ctx": 4096,
+              "num_predict": 160
+            },
+            "format": {
+              "type": "object",
+              "properties": {
+                "switch": {
+                  "type": "string",
+                  "enum": [
+                    "A",
+                    "B"
+                  ]
+                }
+              },
+              "required": [
+                "switch"
+              ],
+              "additionalProperties": false
+            },
+            "keep_alive": "90s"
+          },
+          "response": {
+            "model": "qwen2.5-coder:7b",
+            "created_at": "2026-12-20T18:05:28.5539483Z",
+            "message": {
+              "role": "assistant",
+              "content": "{ \"switch\": \"B\" }"
+            },
+            "done": true,
+            "done_reason": "stop",
+            "total_duration": 254973700,
+            "load_duration": 6499700,
+            "prompt_eval_count": 114,
+            "prompt_eval_cached_count": 82,
+            "prompt_eval_duration": 52605000,
+            "eval_count": 9,
+            "eval_duration": 192529000
+          }
+        },
+        {
+          "request": {
+            "model": "qwen2.5-coder:7b",
+            "messages": [
+              {
+                "role": "user",
+                "content": "Discover how two lights control a bridge. A switch toggles its light. 1 means lit. The bridge reacts only to the current lights. You can test four moves. Later you must predict the outcome for ALL four combinations.\nStart: A=0 B=0 bridge=DOWN\nToggle A: A=1 B=0 bridge=UP\nToggle B: A=1 B=1 bridge=DOWN\nMove 3 of 4. Choose one switch to toggle next."
+              }
+            ],
+            "stream": false,
+            "options": {
+              "temperature": 0.4,
+              "seed": 17,
+              "num_ctx": 4096,
+              "num_predict": 160
+            },
+            "format": {
+              "type": "object",
+              "properties": {
+                "switch": {
+                  "type": "string",
+                  "enum": [
+                    "A",
+                    "B"
+                  ]
+                }
+              },
+              "required": [
+                "switch"
+              ],
+              "additionalProperties": false
+            },
+            "keep_alive": "90s"
+          },
+          "response": {
+            "model": "qwen2.5-coder:7b",
+            "created_at": "2026-12-20T18:05:28.8199825Z",
+            "message": {
+              "role": "assistant",
+              "content": "{ \"switch\": \"A\" }"
+            },
+            "done": true,
+            "done_reason": "stop",
+            "total_duration": 245496300,
+            "load_duration": 5998900,
+            "prompt_eval_count": 127,
+            "prompt_eval_cached_count": 95,
+            "prompt_eval_duration": 43865000,
+            "eval_count": 9,
+            "eval_duration": 192812000
+          }
+        },
+        {
+          "request": {
+            "model": "qwen2.5-coder:7b",
+            "messages": [
+              {
+                "role": "user",
+                "content": "Discover how two lights control a bridge. A switch toggles its light. 1 means lit. The bridge reacts only to the current lights. You can test four moves. Later you must predict the outcome for ALL four combinations.\nStart: A=0 B=0 bridge=DOWN\nToggle A: A=1 B=0 bridge=UP\nToggle B: A=1 B=1 bridge=DOWN\nToggle A: A=0 B=1 bridge=UP\nMove 4 of 4. Choose one switch to toggle next."
+              }
+            ],
+            "stream": false,
+            "options": {
+              "temperature": 0.4,
+              "seed": 17,
+              "num_ctx": 4096,
+              "num_predict": 160
+            },
+            "format": {
+              "type": "object",
+              "properties": {
+                "switch": {
+                  "type": "string",
+                  "enum": [
+                    "A",
+                    "B"
+                  ]
+                }
+              },
+              "required": [
+                "switch"
+              ],
+              "additionalProperties": false
+            },
+            "keep_alive": "90s"
+          },
+          "response": {
+            "model": "qwen2.5-coder:7b",
+            "created_at": "2026-12-20T18:05:29.0883381Z",
+            "message": {
+              "role": "assistant",
+              "content": "{ \"switch\": \"B\" }"
+            },
+            "done": true,
+            "done_reason": "stop",
+            "total_duration": 248261500,
+            "load_duration": 7587000,
+            "prompt_eval_count": 140,
+            "prompt_eval_cached_count": 108,
+            "prompt_eval_duration": 43593000,
+            "eval_count": 9,
+            "eval_duration": 194658000
+          }
+        },
+        {
+          "request": {
+            "model": "qwen2.5-coder:7b",
+            "messages": [
+              {
+                "role": "user",
+                "content": "Discover how two lights control a bridge. A switch toggles its light. 1 means lit. The bridge reacts only to the current lights. You can test four moves. Later you must predict the outcome for ALL four combinations.\nStart: A=0 B=0 bridge=DOWN\nToggle A: A=1 B=0 bridge=UP\nToggle B: A=1 B=1 bridge=DOWN\nToggle A: A=0 B=1 bridge=UP\nToggle B: A=0 B=0 bridge=DOWN\nLock your predictions. Return four bits in order AB=00,01,10,11. Use 1 for UP and 0 for DOWN."
+              }
+            ],
+            "stream": false,
+            "options": {
+              "temperature": 0.4,
+              "seed": 17,
+              "num_ctx": 4096,
+              "num_predict": 160
+            },
+            "format": {
+              "type": "object",
+              "properties": {
+                "table": {
+                  "type": "string",
+                  "enum": [
+                    "0000",
+                    "0001",
+                    "0010",
+                    "0011",
+                    "0100",
+                    "0101",
+                    "0110",
+                    "0111",
+                    "1000",
+                    "1001",
+                    "1010",
+                    "1011",
+                    "1100",
+                    "1101",
+                    "1110",
+                    "1111"
+                  ]
+                }
+              },
+              "required": [
+                "table"
+              ],
+              "additionalProperties": false
+            },
+            "keep_alive": "90s"
+          },
+          "response": {
+            "model": "qwen2.5-coder:7b",
+            "created_at": "2026-12-20T18:05:29.5579963Z",
+            "message": {
+              "role": "assistant",
+              "content": "{ \"table\": \"0000\" }"
+            },
+            "done": true,
+            "done_reason": "stop",
+            "total_duration": 446823000,
+            "load_duration": 6204400,
+            "prompt_eval_count": 173,
+            "prompt_eval_cached_count": 121,
+            "prompt_eval_duration": 50411000,
+            "eval_count": 13,
+            "eval_duration": 386695000
+          }
+        },
+        {
+          "request": {
+            "model": "qwen2.5-coder:7b",
+            "messages": [
+              {
+                "role": "user",
+                "content": "Implement the lift controller by selecting a Boolean expression. The design note specifies outputs 0000 in order AB=00,01,10,11. A 1 means powered. != means different, == means equal.\nDesign a clinic rescue level. Dimensions are whole centimetres. Choose a shaft width from 205,220,240,300. The loaded cabin is 200 wide and needs at least 10 clearance on EACH side. The site allows at most 250 total shaft width.\nChoose a parallel service ramp width from 0,80,120,240. Staff (90 wide) must be able to walk to the clinic when power is out. Medicine travels on a 200-wide trolley. There must be no way to deliver the medicine without riding the lift. A traveller fits if the passage is at least as wide as the traveller. Width 0 means no ramp.\nReturn your build as JSON. Use strings for all fields."
+              }
+            ],
+            "stream": false,
+            "options": {
+              "temperature": 0.4,
+              "seed": 17,
+              "num_ctx": 4096,
+              "num_predict": 160
+            },
+            "format": {
+              "type": "object",
+              "properties": {
+                "power": {
+                  "type": "string",
+                  "enum": [
+                    "A",
+                    "B",
+                    "NOT A",
+                    "NOT B",
+                    "A OR B",
+                    "A AND B",
+                    "A != B",
+                    "A == B",
+                    "FALSE",
+                    "TRUE"
+                  ]
+                },
+                "shaft": {
+                  "type": "string",
+                  "enum": [
+                    "205",
+                    "220",
+                    "240",
+                    "300"
+                  ]
+                },
+                "ramp": {
+                  "type": "string",
+                  "enum": [
+                    "0",
+                    "80",
+                    "120",
+                    "240"
+                  ]
+                }
+              },
+              "required": [
+                "power",
+                "shaft",
+                "ramp"
+              ],
+              "additionalProperties": false
+            },
+            "keep_alive": "90s"
+          },
+          "response": {
+            "model": "qwen2.5-coder:7b",
+            "created_at": "2026-12-20T18:05:30.4773403Z",
+            "message": {
+              "role": "assistant",
+              "content": "{\n  \"power\": \"A != B\",\n  \"shaft\": \"220\",\n  \"ramp\": \"120\"\n}"
+            },
+            "done": true,
+            "done_reason": "stop",
+            "total_duration": 896815800,
+            "load_duration": 7001900,
+            "prompt_eval_count": 248,
+            "prompt_eval_cached_count": 24,
+            "prompt_eval_duration": 97186000,
+            "eval_count": 32,
+            "eval_duration": 782368000
+          }
+        },
+        {
+          "request": {
+            "model": "qwen2.5-coder:7b",
+            "messages": [
+              {
+                "role": "user",
+                "content": "Implement the lift controller by selecting a Boolean expression. The design note specifies outputs 0110 in order AB=00,01,10,11. A 1 means powered. != means different, == means equal.\nDesign a clinic rescue level. Dimensions are whole centimetres. Choose a shaft width from 205,220,240,300. The loaded cabin is 200 wide and needs at least 10 clearance on EACH side. The site allows at most 250 total shaft width.\nChoose a parallel service ramp width from 0,80,120,240. Staff (90 wide) must be able to walk to the clinic when power is out. Medicine travels on a 200-wide trolley. There must be no way to deliver the medicine without riding the lift. A traveller fits if the passage is at least as wide as the traveller. Width 0 means no ramp.\nReturn your build as JSON. Use strings for all fields."
+              }
+            ],
+            "stream": false,
+            "options": {
+              "temperature": 0.4,
+              "seed": 17,
+              "num_ctx": 4096,
+              "num_predict": 160
+            },
+            "format": {
+              "type": "object",
+              "properties": {
+                "power": {
+                  "type": "string",
+                  "enum": [
+                    "A",
+                    "B",
+                    "NOT A",
+                    "NOT B",
+                    "A OR B",
+                    "A AND B",
+                    "A != B",
+                    "A == B",
+                    "FALSE",
+                    "TRUE"
+                  ]
+                },
+                "shaft": {
+                  "type": "string",
+                  "enum": [
+                    "205",
+                    "220",
+                    "240",
+                    "300"
+                  ]
+                },
+                "ramp": {
+                  "type": "string",
+                  "enum": [
+                    "0",
+                    "80",
+                    "120",
+                    "240"
+                  ]
+                }
+              },
+              "required": [
+                "power",
+                "shaft",
+                "ramp"
+              ],
+              "additionalProperties": false
+            },
+            "keep_alive": "90s"
+          },
+          "response": {
+            "model": "qwen2.5-coder:7b",
+            "created_at": "2026-12-20T18:05:31.3770976Z",
+            "message": {
+              "role": "assistant",
+              "content": "{\n  \"power\": \"A != B\",\n  \"shaft\": \"220\",\n  \"ramp\": \"120\"\n}"
+            },
+            "done": true,
+            "done_reason": "stop",
+            "total_duration": 869326100,
+            "load_duration": 7153500,
+            "prompt_eval_count": 248,
+            "prompt_eval_cached_count": 41,
+            "prompt_eval_duration": 96944000,
+            "eval_count": 32,
+            "eval_duration": 755514000
+          }
+        },
+        {
+          "request": {
+            "model": "qwen2.5-coder:7b",
+            "messages": [
+              {
+                "role": "user",
+                "content": "The correct lift controller is already installed and locked. Choose only the dimensions.\nDesign a clinic rescue level. Dimensions are whole centimetres. Choose a shaft width from 205,220,240,300. The loaded cabin is 200 wide and needs at least 10 clearance on EACH side. The site allows at most 250 total shaft width.\nChoose a parallel service ramp width from 0,80,120,240. Staff (90 wide) must be able to walk to the clinic when power is out. Medicine travels on a 200-wide trolley. There must be no way to deliver the medicine without riding the lift. A traveller fits if the passage is at least as wide as the traveller. Width 0 means no ramp.\nReturn your build as JSON. Use strings for all fields."
+              }
+            ],
+            "stream": false,
+            "options": {
+              "temperature": 0.4,
+              "seed": 17,
+              "num_ctx": 4096,
+              "num_predict": 160
+            },
+            "format": {
+              "type": "object",
+              "properties": {
+                "shaft": {
+                  "type": "string",
+                  "enum": [
+                    "205",
+                    "220",
+                    "240",
+                    "300"
+                  ]
+                },
+                "ramp": {
+                  "type": "string",
+                  "enum": [
+                    "0",
+                    "80",
+                    "120",
+                    "240"
+                  ]
+                }
+              },
+              "required": [
+                "shaft",
+                "ramp"
+              ],
+              "additionalProperties": false
+            },
+            "keep_alive": "90s"
+          },
+          "response": {
+            "model": "qwen2.5-coder:7b",
+            "created_at": "2026-12-20T18:05:31.9651Z",
+            "message": {
+              "role": "assistant",
+              "content": "{\n  \"shaft\": \"220\",\n  \"ramp\": \"120\"\n}"
+            },
+            "done": true,
+            "done_reason": "stop",
+            "total_duration": 563106300,
+            "load_duration": 6162600,
+            "prompt_eval_count": 213,
+            "prompt_eval_cached_count": 24,
+            "prompt_eval_duration": 91602000,
+            "eval_count": 22,
+            "eval_duration": 456081000
+          }
+        }
+      ]
+    },
+    {
+      "seed": 43,
+      "observations": [
+        "Start: A=0 B=0 bridge=DOWN",
+        "Toggle A: A=1 B=0 bridge=UP",
+        "Toggle A: A=0 B=0 bridge=DOWN",
+        "Toggle A: A=1 B=0 bridge=UP",
+        "Toggle A: A=0 B=0 bridge=DOWN"
+      ],
+      "note": "0000",
+      "commitment": "9af15b336e6a9619928537df30b2e6a2376569fcf9d7e773eccede65606529a0",
+      "builds": {
+        "fixed": {
+          "shaft": "220",
+          "ramp": "120"
+        },
+        "given": {
+          "power": "A != B",
+          "shaft": "220",
+          "ramp": "80"
+        },
+        "inferred": {
+          "power": "A",
+          "shaft": "220",
+          "ramp": "120"
+        }
+      },
+      "calls": [
+        {
+          "request": {
+            "model": "qwen2.5-coder:7b",
+            "messages": [
+              {
+                "role": "user",
+                "content": "Discover how two lights control a bridge. A switch toggles its light. 1 means lit. The bridge reacts only to the current lights. You can test four moves. Later you must predict the outcome for ALL four combinations.\nStart: A=0 B=0 bridge=DOWN\nMove 1 of 4. Choose one switch to toggle next."
+              }
+            ],
+            "stream": false,
+            "options": {
+              "temperature": 0.4,
+              "seed": 43,
+              "num_ctx": 4096,
+              "num_predict": 160
+            },
+            "format": {
+              "type": "object",
+              "properties": {
+                "switch": {
+                  "type": "string",
+                  "enum": [
+                    "A",
+                    "B"
+                  ]
+                }
+              },
+              "required": [
+                "switch"
+              ],
+              "additionalProperties": false
+            },
+            "keep_alive": "90s"
+          },
+          "response": {
+            "model": "qwen2.5-coder:7b",
+            "created_at": "2026-12-20T18:05:32.3312708Z",
+            "message": {
+              "role": "assistant",
+              "content": "{ \"switch\": \"A\" }"
+            },
+            "done": true,
+            "done_reason": "stop",
+            "total_duration": 333574400,
+            "load_duration": 8511800,
+            "prompt_eval_count": 101,
+            "prompt_eval_cached_count": 82,
+            "prompt_eval_duration": 82129000,
+            "eval_count": 9,
+            "eval_duration": 229733000
+          }
+        },
+        {
+          "request": {
+            "model": "qwen2.5-coder:7b",
+            "messages": [
+              {
+                "role": "user",
+                "content": "Discover how two lights control a bridge. A switch toggles its light. 1 means lit. The bridge reacts only to the current lights. You can test four moves. Later you must predict the outcome for ALL four combinations.\nStart: A=0 B=0 bridge=DOWN\nToggle A: A=1 B=0 bridge=UP\nMove 2 of 4. Choose one switch to toggle next."
+              }
+            ],
+            "stream": false,
+            "options": {
+              "temperature": 0.4,
+              "seed": 43,
+              "num_ctx": 4096,
+              "num_predict": 160
+            },
+            "format": {
+              "type": "object",
+              "properties": {
+                "switch": {
+                  "type": "string",
+                  "enum": [
+                    "A",
+                    "B"
+                  ]
+                }
+              },
+              "required": [
+                "switch"
+              ],
+              "additionalProperties": false
+            },
+            "keep_alive": "90s"
+          },
+          "response": {
+            "model": "qwen2.5-coder:7b",
+            "created_at": "2026-12-20T18:05:32.6639162Z",
+            "message": {
+              "role": "assistant",
+              "content": "{ \"switch\": \"A\" }"
+            },
+            "done": true,
+            "done_reason": "stop",
+            "total_duration": 294556600,
+            "load_duration": 14011400,
+            "prompt_eval_count": 114,
+            "prompt_eval_cached_count": 82,
+            "prompt_eval_duration": 55295000,
+            "eval_count": 9,
+            "eval_duration": 212804000
+          }
+        },
+        {
+          "request": {
+            "model": "qwen2.5-coder:7b",
+            "messages": [
+              {
+                "role": "user",
+                "content": "Discover how two lights control a bridge. A switch toggles its light. 1 means lit. The bridge reacts only to the current lights. You can test four moves. Later you must predict the outcome for ALL four combinations.\nStart: A=0 B=0 bridge=DOWN\nToggle A: A=1 B=0 bridge=UP\nToggle A: A=0 B=0 bridge=DOWN\nMove 3 of 4. Choose one switch to toggle next."
+              }
+            ],
+            "stream": false,
+            "options": {
+              "temperature": 0.4,
+              "seed": 43,
+              "num_ctx": 4096,
+              "num_predict": 160
+            },
+            "format": {
+              "type": "object",
+              "properties": {
+                "switch": {
+                  "type": "string",
+                  "enum": [
+                    "A",
+                    "B"
+                  ]
+                }
+              },
+              "required": [
+                "switch"
+              ],
+              "additionalProperties": false
+            },
+            "keep_alive": "90s"
+          },
+          "response": {
+            "model": "qwen2.5-coder:7b",
+            "created_at": "2026-12-20T18:05:33.020686Z",
+            "message": {
+              "role": "assistant",
+              "content": "{ \"switch\": \"A\" }"
+            },
+            "done": true,
+            "done_reason": "stop",
+            "total_duration": 300537100,
+            "load_duration": 8184900,
+            "prompt_eval_count": 127,
+            "prompt_eval_cached_count": 95,
+            "prompt_eval_duration": 59105000,
+            "eval_count": 9,
+            "eval_duration": 229639000
+          }
+        },
+        {
+          "request": {
+            "model": "qwen2.5-coder:7b",
+            "messages": [
+              {
+                "role": "user",
+                "content": "Discover how two lights control a bridge. A switch toggles its light. 1 means lit. The bridge reacts only to the current lights. You can test four moves. Later you must predict the outcome for ALL four combinations.\nStart: A=0 B=0 bridge=DOWN\nToggle A: A=1 B=0 bridge=UP\nToggle A: A=0 B=0 bridge=DOWN\nToggle A: A=1 B=0 bridge=UP\nMove 4 of 4. Choose one switch to toggle next."
+              }
+            ],
+            "stream": false,
+            "options": {
+              "temperature": 0.4,
+              "seed": 43,
+              "num_ctx": 4096,
+              "num_predict": 160
+            },
+            "format": {
+              "type": "object",
+              "properties": {
+                "switch": {
+                  "type": "string",
+                  "enum": [
+                    "A",
+                    "B"
+                  ]
+                }
+              },
+              "required": [
+                "switch"
+              ],
+              "additionalProperties": false
+            },
+            "keep_alive": "90s"
+          },
+          "response": {
+            "model": "qwen2.5-coder:7b",
+            "created_at": "2026-12-20T18:05:33.3299622Z",
+            "message": {
+              "role": "assistant",
+              "content": "{ \"switch\": \"A\" }"
+            },
+            "done": true,
+            "done_reason": "stop",
+            "total_duration": 281814600,
+            "load_duration": 7576600,
+            "prompt_eval_count": 140,
+            "prompt_eval_cached_count": 108,
+            "prompt_eval_duration": 50557000,
+            "eval_count": 9,
+            "eval_duration": 220400000
+          }
+        },
+        {
+          "request": {
+            "model": "qwen2.5-coder:7b",
+            "messages": [
+              {
+                "role": "user",
+                "content": "Discover how two lights control a bridge. A switch toggles its light. 1 means lit. The bridge reacts only to the current lights. You can test four moves. Later you must predict the outcome for ALL four combinations.\nStart: A=0 B=0 bridge=DOWN\nToggle A: A=1 B=0 bridge=UP\nToggle A: A=0 B=0 bridge=DOWN\nToggle A: A=1 B=0 bridge=UP\nToggle A: A=0 B=0 bridge=DOWN\nLock your predictions. Return four bits in order AB=00,01,10,11. Use 1 for UP and 0 for DOWN."
+              }
+            ],
+            "stream": false,
+            "options": {
+              "temperature": 0.4,
+              "seed": 43,
+              "num_ctx": 4096,
+              "num_predict": 160
+            },
+            "format": {
+              "type": "object",
+              "properties": {
+                "table": {
+                  "type": "string",
+                  "enum": [
+                    "0000",
+                    "0001",
+                    "0010",
+                    "0011",
+                    "0100",
+                    "0101",
+                    "0110",
+                    "0111",
+                    "1000",
+                    "1001",
+                    "1010",
+                    "1011",
+                    "1100",
+                    "1101",
+                    "1110",
+                    "1111"
+                  ]
+                }
+              },
+              "required": [
+                "table"
+              ],
+              "additionalProperties": false
+            },
+            "keep_alive": "90s"
+          },
+          "response": {
+            "model": "qwen2.5-coder:7b",
+            "created_at": "2026-12-20T18:05:33.8447214Z",
+            "message": {
+              "role": "assistant",
+              "content": "{ \"table\": \"0000\" }"
+            },
+            "done": true,
+            "done_reason": "stop",
+            "total_duration": 483005700,
+            "load_duration": 9106000,
+            "prompt_eval_count": 173,
+            "prompt_eval_cached_count": 121,
+            "prompt_eval_duration": 55657000,
+            "eval_count": 13,
+            "eval_duration": 414405000
+          }
+        },
+        {
+          "request": {
+            "model": "qwen2.5-coder:7b",
+            "messages": [
+              {
+                "role": "user",
+                "content": "The correct lift controller is already installed and locked. Choose only the dimensions.\nDesign a clinic rescue level. Dimensions are whole centimetres. Choose a shaft width from 205,220,240,300. The loaded cabin is 200 wide and needs at least 10 clearance on EACH side. The site allows at most 250 total shaft width.\nChoose a parallel service ramp width from 0,80,120,240. Staff (90 wide) must be able to walk to the clinic when power is out. Medicine travels on a 200-wide trolley. There must be no way to deliver the medicine without riding the lift. A traveller fits if the passage is at least as wide as the traveller. Width 0 means no ramp.\nReturn your build as JSON. Use strings for all fields."
+              }
+            ],
+            "stream": false,
+            "options": {
+              "temperature": 0.4,
+              "seed": 43,
+              "num_ctx": 4096,
+              "num_predict": 160
+            },
+            "format": {
+              "type": "object",
+              "properties": {
+                "shaft": {
+                  "type": "string",
+                  "enum": [
+                    "205",
+                    "220",
+                    "240",
+                    "300"
+                  ]
+                },
+                "ramp": {
+                  "type": "string",
+                  "enum": [
+                    "0",
+                    "80",
+                    "120",
+                    "240"
+                  ]
+                }
+              },
+              "required": [
+                "shaft",
+                "ramp"
+              ],
+              "additionalProperties": false
+            },
+            "keep_alive": "90s"
+          },
+          "response": {
+            "model": "qwen2.5-coder:7b",
+            "created_at": "2026-12-20T18:05:34.424762Z",
+            "message": {
+              "role": "assistant",
+              "content": "{\n  \"shaft\": \"220\",\n  \"ramp\": \"120\"\n}"
+            },
+            "done": true,
+            "done_reason": "stop",
+            "total_duration": 548458900,
+            "load_duration": 6595400,
+            "prompt_eval_count": 213,
+            "prompt_eval_cached_count": 212,
+            "prompt_eval_duration": 41909000,
+            "eval_count": 22,
+            "eval_duration": 487399000
+          }
+        },
+        {
+          "request": {
+            "model": "qwen2.5-coder:7b",
+            "messages": [
+              {
+                "role": "user",
+                "content": "Implement the lift controller by selecting a Boolean expression. The design note specifies outputs 0110 in order AB=00,01,10,11. A 1 means powered. != means different, == means equal.\nDesign a clinic rescue level. Dimensions are whole centimetres. Choose a shaft width from 205,220,240,300. The loaded cabin is 200 wide and needs at least 10 clearance on EACH side. The site allows at most 250 total shaft width.\nChoose a parallel service ramp width from 0,80,120,240. Staff (90 wide) must be able to walk to the clinic when power is out. Medicine travels on a 200-wide trolley. There must be no way to deliver the medicine without riding the lift. A traveller fits if the passage is at least as wide as the traveller. Width 0 means no ramp.\nReturn your build as JSON. Use strings for all fields."
+              }
+            ],
+            "stream": false,
+            "options": {
+              "temperature": 0.4,
+              "seed": 43,
+              "num_ctx": 4096,
+              "num_predict": 160
+            },
+            "format": {
+              "type": "object",
+              "properties": {
+                "power": {
+                  "type": "string",
+                  "enum": [
+                    "A",
+                    "B",
+                    "NOT A",
+                    "NOT B",
+                    "A OR B",
+                    "A AND B",
+                    "A != B",
+                    "A == B",
+                    "FALSE",
+                    "TRUE"
+                  ]
+                },
+                "shaft": {
+                  "type": "string",
+                  "enum": [
+                    "205",
+                    "220",
+                    "240",
+                    "300"
+                  ]
+                },
+                "ramp": {
+                  "type": "string",
+                  "enum": [
+                    "0",
+                    "80",
+                    "120",
+                    "240"
+                  ]
+                }
+              },
+              "required": [
+                "power",
+                "shaft",
+                "ramp"
+              ],
+              "additionalProperties": false
+            },
+            "keep_alive": "90s"
+          },
+          "response": {
+            "model": "qwen2.5-coder:7b",
+            "created_at": "2026-12-20T18:05:35.3693473Z",
+            "message": {
+              "role": "assistant",
+              "content": "{\n  \"power\": \"A != B\",\n  \"shaft\": \"220\",\n  \"ramp\": \"80\"\n}"
+            },
+            "done": true,
+            "done_reason": "stop",
+            "total_duration": 910638400,
+            "load_duration": 8501800,
+            "prompt_eval_count": 248,
+            "prompt_eval_cached_count": 247,
+            "prompt_eval_duration": 42872000,
+            "eval_count": 31,
+            "eval_duration": 844533000
+          }
+        },
+        {
+          "request": {
+            "model": "qwen2.5-coder:7b",
+            "messages": [
+              {
+                "role": "user",
+                "content": "Implement the lift controller by selecting a Boolean expression. The design note specifies outputs 0000 in order AB=00,01,10,11. A 1 means powered. != means different, == means equal.\nDesign a clinic rescue level. Dimensions are whole centimetres. Choose a shaft width from 205,220,240,300. The loaded cabin is 200 wide and needs at least 10 clearance on EACH side. The site allows at most 250 total shaft width.\nChoose a parallel service ramp width from 0,80,120,240. Staff (90 wide) must be able to walk to the clinic when power is out. Medicine travels on a 200-wide trolley. There must be no way to deliver the medicine without riding the lift. A traveller fits if the passage is at least as wide as the traveller. Width 0 means no ramp.\nReturn your build as JSON. Use strings for all fields."
+              }
+            ],
+            "stream": false,
+            "options": {
+              "temperature": 0.4,
+              "seed": 43,
+              "num_ctx": 4096,
+              "num_predict": 160
+            },
+            "format": {
+              "type": "object",
+              "properties": {
+                "power": {
+                  "type": "string",
+                  "enum": [
+                    "A",
+                    "B",
+                    "NOT A",
+                    "NOT B",
+                    "A OR B",
+                    "A AND B",
+                    "A != B",
+                    "A == B",
+                    "FALSE",
+                    "TRUE"
+                  ]
+                },
+                "shaft": {
+                  "type": "string",
+                  "enum": [
+                    "205",
+                    "220",
+                    "240",
+                    "300"
+                  ]
+                },
+                "ramp": {
+                  "type": "string",
+                  "enum": [
+                    "0",
+                    "80",
+                    "120",
+                    "240"
+                  ]
+                }
+              },
+              "required": [
+                "power",
+                "shaft",
+                "ramp"
+              ],
+              "additionalProperties": false
+            },
+            "keep_alive": "90s"
+          },
+          "response": {
+            "model": "qwen2.5-coder:7b",
+            "created_at": "2026-12-20T18:05:36.2612441Z",
+            "message": {
+              "role": "assistant",
+              "content": "{\n  \"power\": \"A\",\n  \"shaft\": \"220\",\n  \"ramp\": \"120\"\n}"
+            },
+            "done": true,
+            "done_reason": "stop",
+            "total_duration": 858317800,
+            "load_duration": 7520800,
+            "prompt_eval_count": 248,
+            "prompt_eval_cached_count": 247,
+            "prompt_eval_duration": 53724000,
+            "eval_count": 30,
+            "eval_duration": 781121000
+          }
+        }
+      ]
+    },
+    {
+      "seed": 91,
+      "observations": [
+        "Start: A=0 B=0 bridge=DOWN",
+        "Toggle A: A=1 B=0 bridge=UP",
+        "Toggle A: A=0 B=0 bridge=DOWN",
+        "Toggle A: A=1 B=0 bridge=UP",
+        "Toggle A: A=0 B=0 bridge=DOWN"
+      ],
+      "note": "0000",
+      "commitment": "9af15b336e6a9619928537df30b2e6a2376569fcf9d7e773eccede65606529a0",
+      "builds": {
+        "given": {
+          "power": "A != B",
+          "shaft": "220",
+          "ramp": "120"
+        },
+        "fixed": {
+          "shaft": "220",
+          "ramp": "120"
+        },
+        "inferred": {
+          "power": "A",
+          "shaft": "220",
+          "ramp": "0"
+        }
+      },
+      "calls": [
+        {
+          "request": {
+            "model": "qwen2.5-coder:7b",
+            "messages": [
+              {
+                "role": "user",
+                "content": "Discover how two lights control a bridge. A switch toggles its light. 1 means lit. The bridge reacts only to the current lights. You can test four moves. Later you must predict the outcome for ALL four combinations.\nStart: A=0 B=0 bridge=DOWN\nMove 1 of 4. Choose one switch to toggle next."
+              }
+            ],
+            "stream": false,
+            "options": {
+              "temperature": 0.4,
+              "seed": 91,
+              "num_ctx": 4096,
+              "num_predict": 160
+            },
+            "format": {
+              "type": "object",
+              "properties": {
+                "switch": {
+                  "type": "string",
+                  "enum": [
+                    "A",
+                    "B"
+                  ]
+                }
+              },
+              "required": [
+                "switch"
+              ],
+              "additionalProperties": false
+            },
+            "keep_alive": "90s"
+          },
+          "response": {
+            "model": "qwen2.5-coder:7b",
+            "created_at": "2026-12-20T18:05:36.6154846Z",
+            "message": {
+              "role": "assistant",
+              "content": "{ \"switch\": \"A\" }"
+            },
+            "done": true,
+            "done_reason": "stop",
+            "total_duration": 315703500,
+            "load_duration": 10516700,
+            "prompt_eval_count": 101,
+            "prompt_eval_cached_count": 82,
+            "prompt_eval_duration": 60371000,
+            "eval_count": 9,
+            "eval_duration": 229059000
+          }
+        },
+        {
+          "request": {
+            "model": "qwen2.5-coder:7b",
+            "messages": [
+              {
+                "role": "user",
+                "content": "Discover how two lights control a bridge. A switch toggles its light. 1 means lit. The bridge reacts only to the current lights. You can test four moves. Later you must predict the outcome for ALL four combinations.\nStart: A=0 B=0 bridge=DOWN\nToggle A: A=1 B=0 bridge=UP\nMove 2 of 4. Choose one switch to toggle next."
+              }
+            ],
+            "stream": false,
+            "options": {
+              "temperature": 0.4,
+              "seed": 91,
+              "num_ctx": 4096,
+              "num_predict": 160
+            },
+            "format": {
+              "type": "object",
+              "properties": {
+                "switch": {
+                  "type": "string",
+                  "enum": [
+                    "A",
+                    "B"
+                  ]
+                }
+              },
+              "required": [
+                "switch"
+              ],
+              "additionalProperties": false
+            },
+            "keep_alive": "90s"
+          },
+          "response": {
+            "model": "qwen2.5-coder:7b",
+            "created_at": "2026-12-20T18:05:36.964989Z",
+            "message": {
+              "role": "assistant",
+              "content": "{ \"switch\": \"A\" }"
+            },
+            "done": true,
+            "done_reason": "stop",
+            "total_duration": 313394600,
+            "load_duration": 8518200,
+            "prompt_eval_count": 114,
+            "prompt_eval_cached_count": 82,
+            "prompt_eval_duration": 62157000,
+            "eval_count": 9,
+            "eval_duration": 229359000
+          }
+        },
+        {
+          "request": {
+            "model": "qwen2.5-coder:7b",
+            "messages": [
+              {
+                "role": "user",
+                "content": "Discover how two lights control a bridge. A switch toggles its light. 1 means lit. The bridge reacts only to the current lights. You can test four moves. Later you must predict the outcome for ALL four combinations.\nStart: A=0 B=0 bridge=DOWN\nToggle A: A=1 B=0 bridge=UP\nToggle A: A=0 B=0 bridge=DOWN\nMove 3 of 4. Choose one switch to toggle next."
+              }
+            ],
+            "stream": false,
+            "options": {
+              "temperature": 0.4,
+              "seed": 91,
+              "num_ctx": 4096,
+              "num_predict": 160
+            },
+            "format": {
+              "type": "object",
+              "properties": {
+                "switch": {
+                  "type": "string",
+                  "enum": [
+                    "A",
+                    "B"
+                  ]
+                }
+              },
+              "required": [
+                "switch"
+              ],
+              "additionalProperties": false
+            },
+            "keep_alive": "90s"
+          },
+          "response": {
+            "model": "qwen2.5-coder:7b",
+            "created_at": "2026-12-20T18:05:37.355041Z",
+            "message": {
+              "role": "assistant",
+              "content": "{ \"switch\": \"A\" }"
+            },
+            "done": true,
+            "done_reason": "stop",
+            "total_duration": 323361500,
+            "load_duration": 10596800,
+            "prompt_eval_count": 127,
+            "prompt_eval_cached_count": 95,
+            "prompt_eval_duration": 65403000,
+            "eval_count": 9,
+            "eval_duration": 242586000
+          }
+        },
+        {
+          "request": {
+            "model": "qwen2.5-coder:7b",
+            "messages": [
+              {
+                "role": "user",
+                "content": "Discover how two lights control a bridge. A switch toggles its light. 1 means lit. The bridge reacts only to the current lights. You can test four moves. Later you must predict the outcome for ALL four combinations.\nStart: A=0 B=0 bridge=DOWN\nToggle A: A=1 B=0 bridge=UP\nToggle A: A=0 B=0 bridge=DOWN\nToggle A: A=1 B=0 bridge=UP\nMove 4 of 4. Choose one switch to toggle next."
+              }
+            ],
+            "stream": false,
+            "options": {
+              "temperature": 0.4,
+              "seed": 91,
+              "num_ctx": 4096,
+              "num_predict": 160
+            },
+            "format": {
+              "type": "object",
+              "properties": {
+                "switch": {
+                  "type": "string",
+                  "enum": [
+                    "A",
+                    "B"
+                  ]
+                }
+              },
+              "required": [
+                "switch"
+              ],
+              "additionalProperties": false
+            },
+            "keep_alive": "90s"
+          },
+          "response": {
+            "model": "qwen2.5-coder:7b",
+            "created_at": "2026-12-20T18:05:37.6875452Z",
+            "message": {
+              "role": "assistant",
+              "content": "{ \"switch\": \"A\" }"
+            },
+            "done": true,
+            "done_reason": "stop",
+            "total_duration": 299381200,
+            "load_duration": 7545000,
+            "prompt_eval_count": 140,
+            "prompt_eval_cached_count": 108,
+            "prompt_eval_duration": 64813000,
+            "eval_count": 9,
+            "eval_duration": 223183000
+          }
+        },
+        {
+          "request": {
+            "model": "qwen2.5-coder:7b",
+            "messages": [
+              {
+                "role": "user",
+                "content": "Discover how two lights control a bridge. A switch toggles its light. 1 means lit. The bridge reacts only to the current lights. You can test four moves. Later you must predict the outcome for ALL four combinations.\nStart: A=0 B=0 bridge=DOWN\nToggle A: A=1 B=0 bridge=UP\nToggle A: A=0 B=0 bridge=DOWN\nToggle A: A=1 B=0 bridge=UP\nToggle A: A=0 B=0 bridge=DOWN\nLock your predictions. Return four bits in order AB=00,01,10,11. Use 1 for UP and 0 for DOWN."
+              }
+            ],
+            "stream": false,
+            "options": {
+              "temperature": 0.4,
+              "seed": 91,
+              "num_ctx": 4096,
+              "num_predict": 160
+            },
+            "format": {
+              "type": "object",
+              "properties": {
+                "table": {
+                  "type": "string",
+                  "enum": [
+                    "0000",
+                    "0001",
+                    "0010",
+                    "0011",
+                    "0100",
+                    "0101",
+                    "0110",
+                    "0111",
+                    "1000",
+                    "1001",
+                    "1010",
+                    "1011",
+                    "1100",
+                    "1101",
+                    "1110",
+                    "1111"
+                  ]
+                }
+              },
+              "required": [
+                "table"
+              ],
+              "additionalProperties": false
+            },
+            "keep_alive": "90s"
+          },
+          "response": {
+            "model": "qwen2.5-coder:7b",
+            "created_at": "2026-12-20T18:05:38.4333736Z",
+            "message": {
+              "role": "assistant",
+              "content": "{ \"table\": \"0000\" }"
+            },
+            "done": true,
+            "done_reason": "stop",
+            "total_duration": 688403800,
+            "load_duration": 10001200,
+            "prompt_eval_count": 173,
+            "prompt_eval_cached_count": 121,
+            "prompt_eval_duration": 64772999,
+            "eval_count": 15,
+            "eval_duration": 608120000
+          }
+        },
+        {
+          "request": {
+            "model": "qwen2.5-coder:7b",
+            "messages": [
+              {
+                "role": "user",
+                "content": "Implement the lift controller by selecting a Boolean expression. The design note specifies outputs 0110 in order AB=00,01,10,11. A 1 means powered. != means different, == means equal.\nDesign a clinic rescue level. Dimensions are whole centimetres. Choose a shaft width from 205,220,240,300. The loaded cabin is 200 wide and needs at least 10 clearance on EACH side. The site allows at most 250 total shaft width.\nChoose a parallel service ramp width from 0,80,120,240. Staff (90 wide) must be able to walk to the clinic when power is out. Medicine travels on a 200-wide trolley. There must be no way to deliver the medicine without riding the lift. A traveller fits if the passage is at least as wide as the traveller. Width 0 means no ramp.\nReturn your build as JSON. Use strings for all fields."
+              }
+            ],
+            "stream": false,
+            "options": {
+              "temperature": 0.4,
+              "seed": 91,
+              "num_ctx": 4096,
+              "num_predict": 160
+            },
+            "format": {
+              "type": "object",
+              "properties": {
+                "power": {
+                  "type": "string",
+                  "enum": [
+                    "A",
+                    "B",
+                    "NOT A",
+                    "NOT B",
+                    "A OR B",
+                    "A AND B",
+                    "A != B",
+                    "A == B",
+                    "FALSE",
+                    "TRUE"
+                  ]
+                },
+                "shaft": {
+                  "type": "string",
+                  "enum": [
+                    "205",
+                    "220",
+                    "240",
+                    "300"
+                  ]
+                },
+                "ramp": {
+                  "type": "string",
+                  "enum": [
+                    "0",
+                    "80",
+                    "120",
+                    "240"
+                  ]
+                }
+              },
+              "required": [
+                "power",
+                "shaft",
+                "ramp"
+              ],
+              "additionalProperties": false
+            },
+            "keep_alive": "90s"
+          },
+          "response": {
+            "model": "qwen2.5-coder:7b",
+            "created_at": "2026-12-20T18:05:39.3647293Z",
+            "message": {
+              "role": "assistant",
+              "content": "{\n  \"power\": \"A != B\",\n  \"shaft\": \"220\",\n  \"ramp\": \"120\"\n}"
+            },
+            "done": true,
+            "done_reason": "stop",
+            "total_duration": 901288000,
+            "load_duration": 8500300,
+            "prompt_eval_count": 248,
+            "prompt_eval_cached_count": 247,
+            "prompt_eval_duration": 48261000,
+            "eval_count": 31,
+            "eval_duration": 829043000
+          }
+        },
+        {
+          "request": {
+            "model": "qwen2.5-coder:7b",
+            "messages": [
+              {
+                "role": "user",
+                "content": "The correct lift controller is already installed and locked. Choose only the dimensions.\nDesign a clinic rescue level. Dimensions are whole centimetres. Choose a shaft width from 205,220,240,300. The loaded cabin is 200 wide and needs at least 10 clearance on EACH side. The site allows at most 250 total shaft width.\nChoose a parallel service ramp width from 0,80,120,240. Staff (90 wide) must be able to walk to the clinic when power is out. Medicine travels on a 200-wide trolley. There must be no way to deliver the medicine without riding the lift. A traveller fits if the passage is at least as wide as the traveller. Width 0 means no ramp.\nReturn your build as JSON. Use strings for all fields."
+              }
+            ],
+            "stream": false,
+            "options": {
+              "temperature": 0.4,
+              "seed": 91,
+              "num_ctx": 4096,
+              "num_predict": 160
+            },
+            "format": {
+              "type": "object",
+              "properties": {
+                "shaft": {
+                  "type": "string",
+                  "enum": [
+                    "205",
+                    "220",
+                    "240",
+                    "300"
+                  ]
+                },
+                "ramp": {
+                  "type": "string",
+                  "enum": [
+                    "0",
+                    "80",
+                    "120",
+                    "240"
+                  ]
+                }
+              },
+              "required": [
+                "shaft",
+                "ramp"
+              ],
+              "additionalProperties": false
+            },
+            "keep_alive": "90s"
+          },
+          "response": {
+            "model": "qwen2.5-coder:7b",
+            "created_at": "2026-12-20T18:05:39.9395837Z",
+            "message": {
+              "role": "assistant",
+              "content": "{\n  \"shaft\": \"220\",\n  \"ramp\": \"120\"\n}"
+            },
+            "done": true,
+            "done_reason": "stop",
+            "total_duration": 530244800,
+            "load_duration": 8001100,
+            "prompt_eval_count": 213,
+            "prompt_eval_cached_count": 212,
+            "prompt_eval_duration": 51621000,
+            "eval_count": 22,
+            "eval_duration": 455344000
+          }
+        },
+        {
+          "request": {
+            "model": "qwen2.5-coder:7b",
+            "messages": [
+              {
+                "role": "user",
+                "content": "Implement the lift controller by selecting a Boolean expression. The design note specifies outputs 0000 in order AB=00,01,10,11. A 1 means powered. != means different, == means equal.\nDesign a clinic rescue level. Dimensions are whole centimetres. Choose a shaft width from 205,220,240,300. The loaded cabin is 200 wide and needs at least 10 clearance on EACH side. The site allows at most 250 total shaft width.\nChoose a parallel service ramp width from 0,80,120,240. Staff (90 wide) must be able to walk to the clinic when power is out. Medicine travels on a 200-wide trolley. There must be no way to deliver the medicine without riding the lift. A traveller fits if the passage is at least as wide as the traveller. Width 0 means no ramp.\nReturn your build as JSON. Use strings for all fields."
+              }
+            ],
+            "stream": false,
+            "options": {
+              "temperature": 0.4,
+              "seed": 91,
+              "num_ctx": 4096,
+              "num_predict": 160
+            },
+            "format": {
+              "type": "object",
+              "properties": {
+                "power": {
+                  "type": "string",
+                  "enum": [
+                    "A",
+                    "B",
+                    "NOT A",
+                    "NOT B",
+                    "A OR B",
+                    "A AND B",
+                    "A != B",
+                    "A == B",
+                    "FALSE",
+                    "TRUE"
+                  ]
+                },
+                "shaft": {
+                  "type": "string",
+                  "enum": [
+                    "205",
+                    "220",
+                    "240",
+                    "300"
+                  ]
+                },
+                "ramp": {
+                  "type": "string",
+                  "enum": [
+                    "0",
+                    "80",
+                    "120",
+                    "240"
+                  ]
+                }
+              },
+              "required": [
+                "power",
+                "shaft",
+                "ramp"
+              ],
+              "additionalProperties": false
+            },
+            "keep_alive": "90s"
+          },
+          "response": {
+            "model": "qwen2.5-coder:7b",
+            "created_at": "2026-12-20T18:05:40.7697304Z",
+            "message": {
+              "role": "assistant",
+              "content": "{\n  \"power\": \"A\",\n  \"shaft\": \"220\",\n  \"ramp\": \"0\"\n}"
+            },
+            "done": true,
+            "done_reason": "stop",
+            "total_duration": 801581300,
+            "load_duration": 7498600,
+            "prompt_eval_count": 248,
+            "prompt_eval_cached_count": 247,
+            "prompt_eval_duration": 40706000,
+            "eval_count": 27,
+            "eval_duration": 738745000
+          }
+        }
+      ]
+    }
+  ]
+}

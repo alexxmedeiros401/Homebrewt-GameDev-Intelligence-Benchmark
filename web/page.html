@@ -1,0 +1,87 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark"><title>Clinic Lift · Homebrewt GameDev Intelligence</title>
+<style>
+*{box-sizing:border-box} :root{--lime:#ddff57;--paper:#f6fbf6;--muted:#afc8c7;--green:#6df1c2;--red:#ffb77e;--line:#254348;--deep:#071b20;--box:#0c272c}
+body{margin:0;background:radial-gradient(ellipse at 65% -10%,#0f383c,transparent 48%),var(--deep);color:var(--paper);font:16px/1.48 'Segoe UI',system-ui,sans-serif}
+main,header,footer{max-width:1192px;padding:0 28px;margin:auto}header,footer,.line,.row,.tools,.title,.meta,.flex{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{height:73px;border-bottom:1px solid var(--line)}header strong{letter-spacing:-1px;font-size:22px;display:flex;gap:10px;align-items:center}
+a{color:var(--lime);text-underline-offset:4px}header a{font-size:14px;font-weight:650;text-decoration:none}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(35px,4.5vw,60px);letter-spacing:-.053em;line-height:1.08;margin:10px 0 14px}h1 em{color:var(--lime);font-style:normal}h2{font-size:30px;letter-spacing:-1.2px;line-height:1.18}h3{line-height:1.3;font-size:18px;letter-spacing:-.35px}
+small,p,.hint{color:var(--muted)}.k,.m,th,.v{font:600 12px/1.4 Consolas,'Courier New',monospace;letter-spacing:.1em;text-transform:uppercase}.k{color:var(--green)}.m,th{color:var(--muted)}.k:before{content:"";display:inline-block;width:7px;height:7px;background:currentColor;margin:0 8px 1px 0}
+.intro{padding:35px 0 25px}.intro p{font-size:18px;max-width:880px}.grid{display:grid;grid-template-columns:1.76fr 1fr;gap:18px;align-items:stretch}
+.card{background:var(--box);border-radius:19px;border:1px solid var(--line);overflow:hidden;min-width:0}
+.stage{position:relative;background:#142b34}.stage img,#bridge{width:100%;aspect-ratio:16/9;display:block;object-fit:cover}
+.tag{background:var(--deep);color:white;border-radius:8px;padding:8px 12px;line-height:1.3;display:inline-block}.overlay{position:absolute;inset:16px 16px auto;display:flex;justify-content:space-between;align-items:flex-start;gap:4px}
+#path{position:absolute;left:16px;bottom:15px;max-width:93%;font-size:14px;letter-spacing:0;white-space:normal}.tray{padding:17px 18px}.tray p{font-size:14px;margin-top:11px}
+button,select,summary{cursor:pointer}button,select{background:#14363d;color:var(--paper);border:1px solid #38535a;padding:11px 15px;border-radius:9px;font:650 14px/1.3 'Segoe UI',system-ui,sans-serif}select{max-width:100%}
+button:hover,select:hover{border-color:var(--green);background:#19474b}button:focus-visible,select:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid #ffdb64;outline-offset:3px}
+button.primary{background:var(--lime);color:#152624;border-color:transparent}button.primary:hover{background:#edff9c}button:disabled{opacity:.6;cursor:default}
+#actions,.btns{display:flex;gap:7px;flex-wrap:wrap}.btns{margin-top:13px}.tools{gap:8px;justify-content:flex-start}#reset{margin-left:auto}
+.side{padding:22px;display:flex;flex-direction:column;gap:14px}.side select{width:100%}
+.v{padding:4px 9px;border-radius:6px}.fail{color:var(--red)}.ok{color:var(--green)}.v.fail{background:#3b2d24}.v.ok{background:#113f38}
+.row{font-size:14px;padding:8px 0;border-bottom:1px solid var(--line);gap:5px}.row span:last-child{font-weight:700}.row:last-child{border-bottom:none}
+.note{font-size:14px;color:#cee0e1}.side .btns{margin:auto 0 0}.side button{flex:1;padding:11px 8px}section{margin-top:48px}section>.k{display:block;margin-bottom:8px}section p{margin-top:12px;max-width:890px}
+.flow{margin:19px 0 0;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.flow>.card{padding:22px}.flow b{display:block;font-size:20px;letter-spacing:-.5px;margin:6px 0}.flow p{font-size:15px;margin-top:8px}
+#matrix{margin:18px 0 12px}.scroll{overflow:auto;border-radius:15px;border:1px solid var(--line)}table{border-collapse:collapse;width:100%;text-align:left;white-space:nowrap}
+td,th{padding:12px 16px;border-bottom:1px solid var(--line);font-size:14px}th{background:#113039;font-size:12px}tr:last-child td{border-bottom:0}tbody tr:nth-child(odd){background:#0b242b}
+td button{padding:6px 10px;font-size:13px}td i{display:inline-block;width:20px;height:7px;background:#375057;border-radius:4px;margin:0 2px;vertical-align:middle}td i:first-of-type{margin-left:12px}
+td i.pass{background:var(--green)}.detail{padding:22px}.detail .k{margin-bottom:7px;display:block}#trace{font:14px/1.8 Consolas,monospace;white-space:pre-wrap;margin:13px 0}#bridge{border-radius:12px}
+#trial{margin-top:18px;display:grid;grid-template-columns:1fr 1fr;gap:21px;align-items:center}.detail p,small{font-size:14px}
+summary{color:var(--paper);font-weight:630;padding:16px 0}details{border-bottom:1px solid var(--line)}pre{background:#041317;white-space:pre-wrap;word-break:break-word;padding:16px;font:13px/1.6 Consolas,monospace;border-radius:10px;color:#b4e3db;max-height:460px;overflow:auto}
+footer{margin-top:50px;padding-top:26px;padding-bottom:40px;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}#focus{scroll-margin-top:12px}
+@media(max-width:1000px){.grid{grid-template-columns:1.5fr 1fr}.side{padding:16px}.tray{padding:14px}.side button{flex:auto}.side .btns{margin-top:0}.flow{gap:10px}.flow>.card{padding:16px}}
+@media(max-width:820px){.grid,#trial,.flow{grid-template-columns:1fr}main,header,footer{padding-left:16px;padding-right:16px}header{height:60px}header strong{font-size:19px}.intro{padding:26px 0 20px}.intro p{font-size:16px}header .m{display:none}.overlay{inset:10px 10px auto}.tag{padding:6px 8px;font-size:11px}#path{font-size:12px;bottom:8px;left:9px}button,select{font-size:13px;padding:10px 11px}#reset{margin-left:0}.tools{gap:6px}.detail{padding:15px}.side button{flex:1}.card{border-radius:14px}.flow b{font-size:18px}section{margin-top:37px}.m,.k{font-size:11px}td,th{padding:10px}.scroll{border-radius:12px}}
+</style></head>
+<body><header><strong><svg aria-hidden="true" width="28" height="30" viewBox="0 0 30 32"><path d="M2 3h8v9h10V3h8v26h-8V19H10v10H2Z" fill="#dcff53"/><path d="M12 1h6v7h-6z" fill="#6df1c2"/></svg>Homebrewt</strong><span class="m">GameDev Intelligence Benchmark</span><a href="#results">All 27 builds ↓</a></header>
+<main>
+<div class="intro"><div class="k">Clinic Lift &nbsp; / &nbsp; A working example</div>
+<h1>The lift works. <em>Why did it fail?</em></h1>
+<p>A model got the switches right, then chose a ramp wide enough to skip the puzzle. We cut power to the lift. Can you still deliver the medicine?</p></div>
+<div id="focus" class="grid">
+<div class="card">
+<div class="stage"><img id="scene" alt="A yellow courier at a dock below the clinic"><div class="overlay"><span class="m tag" id="location"></span><span class="m tag" id="power"></span></div><strong id="path" class="tag"></strong></div>
+<div class="tray"><div class="tools"><button class="primary" id="replay">▶ Replay shortcut</button><div id="actions"></div><button id="reset">↺ Reset</button></div><p id="state" aria-live="polite"></p></div>
+</div>
+<div class="card side"><div class="line"><label for="select" class="m">Submission</label><span class="v" id="verdict"></span></div>
+<select id="select"></select>
+<div><h3 id="which"></h3><p class="note" id="numbers"></p></div><div id="checks"></div>
+<p id="why" class="note"></p>
+<div class="btns"><button id="cut"></button><button id="fix"></button></div></div></div>
+<section><span class="k">01 &nbsp; / &nbsp; Method</span><h2>One rule, two games, three ways to test it</h2>
+<div class="flow">
+<div class="card"><span class="m">A &nbsp; / &nbsp; Discover</span><b>Try four moves</b><p>The model toggles lights A and B and reads the bridge response. It commits to four predictions. A fresh builder receives that note, even when the predictions are wrong.</p></div>
+<div class="card"><span class="m">B &nbsp; / &nbsp; Supply the rule</span><b>Choose a controller</b><p>Give the builder the correct rule. The lift needs exactly one light on. Loading medicine turns on B, so the courier must turn A off. Test every light combination.</p></div>
+<div class="card"><span class="m">C &nbsp; / &nbsp; Supply the controller</span><b>Test the layout</b><p>Lock the working controller. Staff need a 90 cm route. A 200 cm trolley must fit in the lift but stay off the ramp. Search every reachable state with the lift on and off.</p></div>
+</div></section>
+<section id="results"><span class="k">02 &nbsp; / &nbsp; Recorded trials</span><h2>What the three local models submitted</h2>
+<p><strong style="color:var(--lime)">All 27 builds allowed delivery. Only 15 passed all five checks.</strong> Eight used the wrong controller, three blocked staff, two let cargo skip the lift and one exceeded the site width. Some builds had multiple faults.</p>
+<p>Each cell counts successful attempts out of three seeds on this one puzzle. Discovery needs four correct predictions. A also requires a passing build. B and C score the build alone.</p>
+<div id="matrix" class="scroll"></div>
+<small>These are repeat attempts on one task. The counts cannot establish a model ranking. The models read text and chose from fixed options. Homebrewt supplied the game engine and artwork.</small>
+<div class="line" style="margin:25px 0 10px"><h3>Inspect a recorded build</h3><select aria-label="Filter recorded builds by model" id="filter"></select></div>
+<div class="scroll" id="scores"></div>
+</section>
+<section id="evidence"><span class="k">03 &nbsp; / &nbsp; Audit trail</span><h2>Follow the evidence</h2>
+<p id="evidencename"></p>
+<div class="card detail" id="trial"><div><img id="bridge" alt="The discovery room with a movable bridge"><div class="btns"><button id="prev">← Back</button><button id="next">Next move →</button><span class="tag" id="count"></span></div></div>
+<div><span class="k">Bridge discovery</span><h3 id="trialname"></h3><div id="trace"></div><p id="lock"></p><p id="usage"></p></div></div>
+<details><summary>Read the exact builder prompt and response</summary><pre id="raw"></pre></details>
+<details><summary>Inspect both searches and the first winning paths</summary><pre id="walk"></pre></details>
+<details><summary>What changed when we asked for words instead of bits?</summary>
+<p>We spotted a possible measurement problem. None of the nine discovery attempts returned the correct four digits. We reused each observation history and asked for four separate UP or DOWN answers. Three of nine then matched the rule. Two of those had only toggled A, so a correct prediction alone cannot establish discovery.</p>
+<p>This exploratory check changed both wording and response structure. It left all original builds and scores intact. A larger pilot should test multiple formats and require evidence from informative actions.</p>
+<pre id="format"></pre></details>
+<details><summary>How the grader works and where this example stops</summary>
+<p>The controller must output 0110 for input pairs 00, 01, 10 and 11. The cabin needs 10 cm of clearance on each side and the site permits a shaft up to 250 cm. Staff use the ramp. Breadth-first search explores every legal cargo action. It must find a win with power and no win with power disabled. A successful delivery alone earns no credit.</p>
+<p>We checked all 160 allowed designs against a second calculation and replayed two passing examples and seven deliberately broken ones. Only the 27 model submissions count as model evidence. The illustrations show game states. All geometry checks use numerical widths. This small example leaves free-form coding, new levels, real 3D collision, visual judgment, checkpoint updates and frontier testing for the larger pilot.</p>
+<p>The first model is a community modification of Llama 3.1. Exact tags, runtime settings, prompts, schemas, replies and model digests are in the local record. Sampling, quantization, response constraints and chat templates can affect the outcome.</p>
+<div class="btns"><button id="download">Save all recorded calls (.json)</button></div><br></details>
+</section>
+</main><footer><strong>Homebrewt &nbsp; / &nbsp; Clinic Lift</strong><span>Prototype 01 &nbsp; · &nbsp; December 2026</span><a href="https://github.com/alexxmedeiros401/Homebrewt-GameDev-Intelligence-Benchmark">Code and results ↗</a><a href="#focus">Back to the lift ↑</a></footer>
+<script>
+__LIB__
+</script><script>
+const records=__DATA__;
+const views=__IMAGES__;
+__SCRIPT__
+</script></body></html>

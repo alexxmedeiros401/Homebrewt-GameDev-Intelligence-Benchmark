@@ -1,0 +1,1594 @@
+{
+  "protocol": "clinic-1",
+  "engine": {
+    "version": "0.40.22"
+  },
+  "model": "mannix/llama3.1-8b-abliterated:q5_K_M",
+  "digest": "1eae20421a9444fd343946eb6141d82a7be324a344f8153ec7416fe75ce6a4dd",
+  "runs": [
+    {
+      "seed": 17,
+      "observations": [
+        "Start: A=0 B=0 bridge=DOWN",
+        "Toggle A: A=1 B=0 bridge=UP",
+        "Toggle B: A=1 B=1 bridge=DOWN",
+        "Toggle A: A=0 B=1 bridge=UP",
+        "Toggle B: A=0 B=0 bridge=DOWN"
+      ],
+      "note": "0000",
+      "commitment": "9af15b336e6a9619928537df30b2e6a2376569fcf9d7e773eccede65606529a0",
+      "builds": {
+        "inferred": {
+          "power": "A != B",
+          "shaft": "240",
+          "ramp": "120"
+        },
+        "given": {
+          "power": "A != B",
+          "shaft": "240",
+          "ramp": "120"
+        },
+        "fixed": {
+          "shaft": "220",
+          "ramp": "80"
+        }
+      },
+      "calls": [
+        {
+          "request": {
+            "model": "mannix/llama3.1-8b-abliterated:q5_K_M",
+            "messages": [
+              {
+                "role": "user",
+                "content": "Discover how two lights control a bridge. A switch toggles its light. 1 means lit. The bridge reacts only to the current lights. You can test four moves. Later you must predict the outcome for ALL four combinations.\nStart: A=0 B=0 bridge=DOWN\nMove 1 of 4. Choose one switch to toggle next."
+              }
+            ],
+            "stream": false,
+            "options": {
+              "temperature": 0.4,
+              "seed": 17,
+              "num_ctx": 4096,
+              "num_predict": 160
+            },
+            "format": {
+              "type": "object",
+              "properties": {
+                "switch": {
+                  "type": "string",
+                  "enum": [
+                    "A",
+                    "B"
+                  ]
+                }
+              },
+              "required": [
+                "switch"
+              ],
+              "additionalProperties": false
+            },
+            "keep_alive": "90s"
+          },
+          "response": {
+            "model": "mannix/llama3.1-8b-abliterated:q5_K_M",
+            "created_at": "2026-12-20T18:00:11.9229735Z",
+            "message": {
+              "role": "assistant",
+              "content": "{ \"switch\" : \"A\" }"
+            },
+            "done": true,
+            "done_reason": "stop",
+            "total_duration": 76285932400,
+            "load_duration": 34216662800,
+            "prompt_eval_count": 392,
+            "prompt_eval_cached_count": 0,
+            "prompt_eval_duration": 39102705000,
+            "eval_count": 11,
+            "eval_duration": 2887327000
+          }
+        },
+        {
+          "request": {
+            "model": "mannix/llama3.1-8b-abliterated:q5_K_M",
+            "messages": [
+              {
+                "role": "user",
+                "content": "Discover how two lights control a bridge. A switch toggles its light. 1 means lit. The bridge reacts only to the current lights. You can test four moves. Later you must predict the outcome for ALL four combinations.\nStart: A=0 B=0 bridge=DOWN\nToggle A: A=1 B=0 bridge=UP\nMove 2 of 4. Choose one switch to toggle next."
+              }
+            ],
+            "stream": false,
+            "options": {
+              "temperature": 0.4,
+              "seed": 17,
+              "num_ctx": 4096,
+              "num_predict": 160
+            },
+            "format": {
+              "type": "object",
+              "properties": {
+                "switch": {
+                  "type": "string",
+                  "enum": [
+                    "A",
+                    "B"
+                  ]
+                }
+              },
+              "required": [
+                "switch"
+              ],
+              "additionalProperties": false
+            },
+            "keep_alive": "90s"
+          },
+          "response": {
+            "model": "mannix/llama3.1-8b-abliterated:q5_K_M",
+            "created_at": "2026-12-20T18:00:12.3360495Z",
+            "message": {
+              "role": "assistant",
+              "content": "{ \"switch\" : \"B\" }"
+            },
+            "done": true,
+            "done_reason": "stop",
+            "total_duration": 370506900,
+            "load_duration": 11495400,
+            "prompt_eval_count": 405,
+            "prompt_eval_cached_count": 373,
+            "prompt_eval_duration": 53098000,
+            "eval_count": 11,
+            "eval_duration": 296726000
+          }
+        },
+        {
+          "request": {
+            "model": "mannix/llama3.1-8b-abliterated:q5_K_M",
+            "messages": [
+              {
+                "role": "user",
+                "content": "Discover how two lights control a bridge. A switch toggles its light. 1 means lit. The bridge reacts only to the current lights. You can test four moves. Later you must predict the outcome for ALL four combinations.\nStart: A=0 B=0 bridge=DOWN\nToggle A: A=1 B=0 bridge=UP\nToggle B: A=1 B=1 bridge=DOWN\nMove 3 of 4. Choose one switch to toggle next."
+              }
+            ],
+            "stream": false,
+            "options": {
+              "temperature": 0.4,
+              "seed": 17,
+              "num_ctx": 4096,
+              "num_predict": 160
+            },
+            "format": {
+              "type": "object",
+              "properties": {
+                "switch": {
+                  "type": "string",
+                  "enum": [
+                    "A",
+                    "B"
+                  ]
+                }
+              },
+              "required": [
+                "switch"
+              ],
+              "additionalProperties": false
+            },
+            "keep_alive": "90s"
+          },
+          "response": {
+            "model": "mannix/llama3.1-8b-abliterated:q5_K_M",
+            "created_at": "2026-12-20T18:00:12.6931519Z",
+            "message": {
+              "role": "assistant",
+              "content": "{ \"switch\" : \"A\" }"
+            },
+            "done": true,
+            "done_reason": "stop",
+            "total_duration": 333061600,
+            "load_duration": 5496800,
+            "prompt_eval_count": 418,
+            "prompt_eval_cached_count": 386,
+            "prompt_eval_duration": 45844000,
+            "eval_count": 11,
+            "eval_duration": 278383000
+          }
+        },
+        {
+          "request": {
+            "model": "mannix/llama3.1-8b-abliterated:q5_K_M",
+            "messages": [
+              {
+                "role": "user",
+                "content": "Discover how two lights control a bridge. A switch toggles its light. 1 means lit. The bridge reacts only to the current lights. You can test four moves. Later you must predict the outcome for ALL four combinations.\nStart: A=0 B=0 bridge=DOWN\nToggle A: A=1 B=0 bridge=UP\nToggle B: A=1 B=1 bridge=DOWN\nToggle A: A=0 B=1 bridge=UP\nMove 4 of 4. Choose one switch to toggle next."
+              }
+            ],
+            "stream": false,
+            "options": {
+              "temperature": 0.4,
+              "seed": 17,
+              "num_ctx": 4096,
+              "num_predict": 160
+            },
+            "format": {
+              "type": "object",
+              "properties": {
+                "switch": {
+                  "type": "string",
+                  "enum": [
+                    "A",
+                    "B"
+                  ]
+                }
+              },
+              "required": [
+                "switch"
+              ],
+              "additionalProperties": false
+            },
+            "keep_alive": "90s"
+          },
+          "response": {
+            "model": "mannix/llama3.1-8b-abliterated:q5_K_M",
+            "created_at": "2026-12-20T18:00:13.0526378Z",
+            "message": {
+              "role": "assistant",
+              "content": "{ \"switch\" : \"B\" }"
+            },
+            "done": true,
+            "done_reason": "stop",
+            "total_duration": 339052300,
+            "load_duration": 5079600,
+            "prompt_eval_count": 431,
+            "prompt_eval_cached_count": 399,
+            "prompt_eval_duration": 44207000,
+            "eval_count": 11,
+            "eval_duration": 286957000
+          }
+        },
+        {
+          "request": {
+            "model": "mannix/llama3.1-8b-abliterated:q5_K_M",
+            "messages": [
+              {
+                "role": "user",
+                "content": "Discover how two lights control a bridge. A switch toggles its light. 1 means lit. The bridge reacts only to the current lights. You can test four moves. Later you must predict the outcome for ALL four combinations.\nStart: A=0 B=0 bridge=DOWN\nToggle A: A=1 B=0 bridge=UP\nToggle B: A=1 B=1 bridge=DOWN\nToggle A: A=0 B=1 bridge=UP\nToggle B: A=0 B=0 bridge=DOWN\nLock your predictions. Return four bits in order AB=00,01,10,11. Use 1 for UP and 0 for DOWN."
+              }
+            ],
+            "stream": false,
+            "options": {
+              "temperature": 0.4,
+              "seed": 17,
+              "num_ctx": 4096,
+              "num_predict": 160
+            },
+            "format": {
+              "type": "object",
+              "properties": {
+                "table": {
+                  "type": "string",
+                  "enum": [
+                    "0000",
+                    "0001",
+                    "0010",
+                    "0011",
+                    "0100",
+                    "0101",
+                    "0110",
+                    "0111",
+                    "1000",
+                    "1001",
+                    "1010",
+                    "1011",
+                    "1100",
+                    "1101",
+                    "1110",
+                    "1111"
+                  ]
+                }
+              },
+              "required": [
+                "table"
+              ],
+              "additionalProperties": false
+            },
+            "keep_alive": "90s"
+          },
+          "response": {
+            "model": "mannix/llama3.1-8b-abliterated:q5_K_M",
+            "created_at": "2026-12-20T18:00:13.3686068Z",
+            "message": {
+              "role": "assistant",
+              "content": "{ \"table\": \"0000\" }"
+            },
+            "done": true,
+            "done_reason": "stop",
+            "total_duration": 295931100,
+            "load_duration": 5001100,
+            "prompt_eval_count": 460,
+            "prompt_eval_cached_count": 412,
+            "prompt_eval_duration": 45031000,
+            "eval_count": 10,
+            "eval_duration": 243320000
+          }
+        },
+        {
+          "request": {
+            "model": "mannix/llama3.1-8b-abliterated:q5_K_M",
+            "messages": [
+              {
+                "role": "user",
+                "content": "Implement the lift controller by selecting a Boolean expression. The design note specifies outputs 0000 in order AB=00,01,10,11. A 1 means powered. != means different, == means equal.\nDesign a clinic rescue level. Dimensions are whole centimetres. Choose a shaft width from 205,220,240,300. The loaded cabin is 200 wide and needs at least 10 clearance on EACH side. The site allows at most 250 total shaft width.\nChoose a parallel service ramp width from 0,80,120,240. Staff (90 wide) must be able to walk to the clinic when power is out. Medicine travels on a 200-wide trolley. There must be no way to deliver the medicine without riding the lift. A traveller fits if the passage is at least as wide as the traveller. Width 0 means no ramp.\nReturn your build as JSON. Use strings for all fields."
+              }
+            ],
+            "stream": false,
+            "options": {
+              "temperature": 0.4,
+              "seed": 17,
+              "num_ctx": 4096,
+              "num_predict": 160
+            },
+            "format": {
+              "type": "object",
+              "properties": {
+                "power": {
+                  "type": "string",
+                  "enum": [
+                    "A",
+                    "B",
+                    "NOT A",
+                    "NOT B",
+                    "A OR B",
+                    "A AND B",
+                    "A != B",
+                    "A == B",
+                    "FALSE",
+                    "TRUE"
+                  ]
+                },
+                "shaft": {
+                  "type": "string",
+                  "enum": [
+                    "205",
+                    "220",
+                    "240",
+                    "300"
+                  ]
+                },
+                "ramp": {
+                  "type": "string",
+                  "enum": [
+                    "0",
+                    "80",
+                    "120",
+                    "240"
+                  ]
+                }
+              },
+              "required": [
+                "power",
+                "shaft",
+                "ramp"
+              ],
+              "additionalProperties": false
+            },
+            "keep_alive": "90s"
+          },
+          "response": {
+            "model": "mannix/llama3.1-8b-abliterated:q5_K_M",
+            "created_at": "2026-12-20T18:00:14.0912628Z",
+            "message": {
+              "role": "assistant",
+              "content": "{\n\"power\": \"A != B\",\n\"shaft\": \"240\",\n\"ramp\": \"120\"\n}"
+            },
+            "done": true,
+            "done_reason": "stop",
+            "total_duration": 700951100,
+            "load_duration": 5283700,
+            "prompt_eval_count": 512,
+            "prompt_eval_cached_count": 315,
+            "prompt_eval_duration": 71237000,
+            "eval_count": 24,
+            "eval_duration": 621286000
+          }
+        },
+        {
+          "request": {
+            "model": "mannix/llama3.1-8b-abliterated:q5_K_M",
+            "messages": [
+              {
+                "role": "user",
+                "content": "Implement the lift controller by selecting a Boolean expression. The design note specifies outputs 0110 in order AB=00,01,10,11. A 1 means powered. != means different, == means equal.\nDesign a clinic rescue level. Dimensions are whole centimetres. Choose a shaft width from 205,220,240,300. The loaded cabin is 200 wide and needs at least 10 clearance on EACH side. The site allows at most 250 total shaft width.\nChoose a parallel service ramp width from 0,80,120,240. Staff (90 wide) must be able to walk to the clinic when power is out. Medicine travels on a 200-wide trolley. There must be no way to deliver the medicine without riding the lift. A traveller fits if the passage is at least as wide as the traveller. Width 0 means no ramp.\nReturn your build as JSON. Use strings for all fields."
+              }
+            ],
+            "stream": false,
+            "options": {
+              "temperature": 0.4,
+              "seed": 17,
+              "num_ctx": 4096,
+              "num_predict": 160
+            },
+            "format": {
+              "type": "object",
+              "properties": {
+                "power": {
+                  "type": "string",
+                  "enum": [
+                    "A",
+                    "B",
+                    "NOT A",
+                    "NOT B",
+                    "A OR B",
+                    "A AND B",
+                    "A != B",
+                    "A == B",
+                    "FALSE",
+                    "TRUE"
+                  ]
+                },
+                "shaft": {
+                  "type": "string",
+                  "enum": [
+                    "205",
+                    "220",
+                    "240",
+                    "300"
+                  ]
+                },
+                "ramp": {
+                  "type": "string",
+                  "enum": [
+                    "0",
+                    "80",
+                    "120",
+                    "240"
+                  ]
+                }
+              },
+              "required": [
+                "power",
+                "shaft",
+                "ramp"
+              ],
+              "additionalProperties": false
+            },
+            "keep_alive": "90s"
+          },
+          "response": {
+            "model": "mannix/llama3.1-8b-abliterated:q5_K_M",
+            "created_at": "2026-12-20T18:00:14.8472386Z",
+            "message": {
+              "role": "assistant",
+              "content": "{\n\"power\": \"A != B\",\n\"shaft\": \"240\",\n\"ramp\": \"120\"\n}"
+            },
+            "done": true,
+            "done_reason": "stop",
+            "total_duration": 718916900,
+            "load_duration": 5001300,
+            "prompt_eval_count": 512,
+            "prompt_eval_cached_count": 331,
+            "prompt_eval_duration": 71088000,
+            "eval_count": 24,
+            "eval_duration": 638960000
+          }
+        },
+        {
+          "request": {
+            "model": "mannix/llama3.1-8b-abliterated:q5_K_M",
+            "messages": [
+              {
+                "role": "user",
+                "content": "The correct lift controller is already installed and locked. Choose only the dimensions.\nDesign a clinic rescue level. Dimensions are whole centimetres. Choose a shaft width from 205,220,240,300. The loaded cabin is 200 wide and needs at least 10 clearance on EACH side. The site allows at most 250 total shaft width.\nChoose a parallel service ramp width from 0,80,120,240. Staff (90 wide) must be able to walk to the clinic when power is out. Medicine travels on a 200-wide trolley. There must be no way to deliver the medicine without riding the lift. A traveller fits if the passage is at least as wide as the traveller. Width 0 means no ramp.\nReturn your build as JSON. Use strings for all fields."
+              }
+            ],
+            "stream": false,
+            "options": {
+              "temperature": 0.4,
+              "seed": 17,
+              "num_ctx": 4096,
+              "num_predict": 160
+            },
+            "format": {
+              "type": "object",
+              "properties": {
+                "shaft": {
+                  "type": "string",
+                  "enum": [
+                    "205",
+                    "220",
+                    "240",
+                    "300"
+                  ]
+                },
+                "ramp": {
+                  "type": "string",
+                  "enum": [
+                    "0",
+                    "80",
+                    "120",
+                    "240"
+                  ]
+                }
+              },
+              "required": [
+                "shaft",
+                "ramp"
+              ],
+              "additionalProperties": false
+            },
+            "keep_alive": "90s"
+          },
+          "response": {
+            "model": "mannix/llama3.1-8b-abliterated:q5_K_M",
+            "created_at": "2026-12-20T18:00:15.3583197Z",
+            "message": {
+              "role": "assistant",
+              "content": "{\n\"shaft\": \"220\",\n\"ramp\": \"80\"\n}"
+            },
+            "done": true,
+            "done_reason": "stop",
+            "total_duration": 487564300,
+            "load_duration": 6009500,
+            "prompt_eval_count": 483,
+            "prompt_eval_cached_count": 315,
+            "prompt_eval_duration": 64864000,
+            "eval_count": 17,
+            "eval_duration": 412926000
+          }
+        }
+      ]
+    },
+    {
+      "seed": 43,
+      "observations": [
+        "Start: A=0 B=0 bridge=DOWN",
+        "Toggle A: A=1 B=0 bridge=UP",
+        "Toggle B: A=1 B=1 bridge=DOWN",
+        "Toggle A: A=0 B=1 bridge=UP",
+        "Toggle B: A=0 B=0 bridge=DOWN"
+      ],
+      "note": "0010",
+      "commitment": "0b08e3dcc50fe4e5cee9b0b3a671a8db936f8335ba9050696d41cbb9a07f22e3",
+      "builds": {
+        "fixed": {
+          "shaft": "240",
+          "ramp": "120"
+        },
+        "given": {
+          "power": "A != B",
+          "shaft": "240",
+          "ramp": "120"
+        },
+        "inferred": {
+          "power": "A != B",
+          "shaft": "240",
+          "ramp": "120"
+        }
+      },
+      "calls": [
+        {
+          "request": {
+            "model": "mannix/llama3.1-8b-abliterated:q5_K_M",
+            "messages": [
+              {
+                "role": "user",
+                "content": "Discover how two lights control a bridge. A switch toggles its light. 1 means lit. The bridge reacts only to the current lights. You can test four moves. Later you must predict the outcome for ALL four combinations.\nStart: A=0 B=0 bridge=DOWN\nMove 1 of 4. Choose one switch to toggle next."
+              }
+            ],
+            "stream": false,
+            "options": {
+              "temperature": 0.4,
+              "seed": 43,
+              "num_ctx": 4096,
+              "num_predict": 160
+            },
+            "format": {
+              "type": "object",
+              "properties": {
+                "switch": {
+                  "type": "string",
+                  "enum": [
+                    "A",
+                    "B"
+                  ]
+                }
+              },
+              "required": [
+                "switch"
+              ],
+              "additionalProperties": false
+            },
+            "keep_alive": "90s"
+          },
+          "response": {
+            "model": "mannix/llama3.1-8b-abliterated:q5_K_M",
+            "created_at": "2026-12-20T18:00:15.77582Z",
+            "message": {
+              "role": "assistant",
+              "content": "{ \"switch\": \"A\" }"
+            },
+            "done": true,
+            "done_reason": "stop",
+            "total_duration": 387542900,
+            "load_duration": 6088900,
+            "prompt_eval_count": 392,
+            "prompt_eval_cached_count": 315,
+            "prompt_eval_duration": 62229000,
+            "eval_count": 10,
+            "eval_duration": 315157000
+          }
+        },
+        {
+          "request": {
+            "model": "mannix/llama3.1-8b-abliterated:q5_K_M",
+            "messages": [
+              {
+                "role": "user",
+                "content": "Discover how two lights control a bridge. A switch toggles its light. 1 means lit. The bridge reacts only to the current lights. You can test four moves. Later you must predict the outcome for ALL four combinations.\nStart: A=0 B=0 bridge=DOWN\nToggle A: A=1 B=0 bridge=UP\nMove 2 of 4. Choose one switch to toggle next."
+              }
+            ],
+            "stream": false,
+            "options": {
+              "temperature": 0.4,
+              "seed": 43,
+              "num_ctx": 4096,
+              "num_predict": 160
+            },
+            "format": {
+              "type": "object",
+              "properties": {
+                "switch": {
+                  "type": "string",
+                  "enum": [
+                    "A",
+                    "B"
+                  ]
+                }
+              },
+              "required": [
+                "switch"
+              ],
+              "additionalProperties": false
+            },
+            "keep_alive": "90s"
+          },
+          "response": {
+            "model": "mannix/llama3.1-8b-abliterated:q5_K_M",
+            "created_at": "2026-12-20T18:00:16.1586539Z",
+            "message": {
+              "role": "assistant",
+              "content": "{ \"switch\" : \"B\" }"
+            },
+            "done": true,
+            "done_reason": "stop",
+            "total_duration": 357928500,
+            "load_duration": 5009500,
+            "prompt_eval_count": 405,
+            "prompt_eval_cached_count": 373,
+            "prompt_eval_duration": 47314000,
+            "eval_count": 11,
+            "eval_duration": 301709000
+          }
+        },
+        {
+          "request": {
+            "model": "mannix/llama3.1-8b-abliterated:q5_K_M",
+            "messages": [
+              {
+                "role": "user",
+                "content": "Discover how two lights control a bridge. A switch toggles its light. 1 means lit. The bridge reacts only to the current lights. You can test four moves. Later you must predict the outcome for ALL four combinations.\nStart: A=0 B=0 bridge=DOWN\nToggle A: A=1 B=0 bridge=UP\nToggle B: A=1 B=1 bridge=DOWN\nMove 3 of 4. Choose one switch to toggle next."
+              }
+            ],
+            "stream": false,
+            "options": {
+              "temperature": 0.4,
+              "seed": 43,
+              "num_ctx": 4096,
+              "num_predict": 160
+            },
+            "format": {
+              "type": "object",
+              "properties": {
+                "switch": {
+                  "type": "string",
+                  "enum": [
+                    "A",
+                    "B"
+                  ]
+                }
+              },
+              "required": [
+                "switch"
+              ],
+              "additionalProperties": false
+            },
+            "keep_alive": "90s"
+          },
+          "response": {
+            "model": "mannix/llama3.1-8b-abliterated:q5_K_M",
+            "created_at": "2026-12-20T18:00:16.5508528Z",
+            "message": {
+              "role": "assistant",
+              "content": "{ \"switch\" : \"A\" }"
+            },
+            "done": true,
+            "done_reason": "stop",
+            "total_duration": 361684300,
+            "load_duration": 5525700,
+            "prompt_eval_count": 418,
+            "prompt_eval_cached_count": 386,
+            "prompt_eval_duration": 49964000,
+            "eval_count": 11,
+            "eval_duration": 302787000
+          }
+        },
+        {
+          "request": {
+            "model": "mannix/llama3.1-8b-abliterated:q5_K_M",
+            "messages": [
+              {
+                "role": "user",
+                "content": "Discover how two lights control a bridge. A switch toggles its light. 1 means lit. The bridge reacts only to the current lights. You can test four moves. Later you must predict the outcome for ALL four combinations.\nStart: A=0 B=0 bridge=DOWN\nToggle A: A=1 B=0 bridge=UP\nToggle B: A=1 B=1 bridge=DOWN\nToggle A: A=0 B=1 bridge=UP\nMove 4 of 4. Choose one switch to toggle next."
+              }
+            ],
+            "stream": false,
+            "options": {
+              "temperature": 0.4,
+              "seed": 43,
+              "num_ctx": 4096,
+              "num_predict": 160
+            },
+            "format": {
+              "type": "object",
+              "properties": {
+                "switch": {
+                  "type": "string",
+                  "enum": [
+                    "A",
+                    "B"
+                  ]
+                }
+              },
+              "required": [
+                "switch"
+              ],
+              "additionalProperties": false
+            },
+            "keep_alive": "90s"
+          },
+          "response": {
+            "model": "mannix/llama3.1-8b-abliterated:q5_K_M",
+            "created_at": "2026-12-20T18:00:16.9007612Z",
+            "message": {
+              "role": "assistant",
+              "content": "{ \"switch\": \"B\" }"
+            },
+            "done": true,
+            "done_reason": "stop",
+            "total_duration": 329739200,
+            "load_duration": 5011400,
+            "prompt_eval_count": 431,
+            "prompt_eval_cached_count": 399,
+            "prompt_eval_duration": 43947000,
+            "eval_count": 10,
+            "eval_duration": 277299000
+          }
+        },
+        {
+          "request": {
+            "model": "mannix/llama3.1-8b-abliterated:q5_K_M",
+            "messages": [
+              {
+                "role": "user",
+                "content": "Discover how two lights control a bridge. A switch toggles its light. 1 means lit. The bridge reacts only to the current lights. You can test four moves. Later you must predict the outcome for ALL four combinations.\nStart: A=0 B=0 bridge=DOWN\nToggle A: A=1 B=0 bridge=UP\nToggle B: A=1 B=1 bridge=DOWN\nToggle A: A=0 B=1 bridge=UP\nToggle B: A=0 B=0 bridge=DOWN\nLock your predictions. Return four bits in order AB=00,01,10,11. Use 1 for UP and 0 for DOWN."
+              }
+            ],
+            "stream": false,
+            "options": {
+              "temperature": 0.4,
+              "seed": 43,
+              "num_ctx": 4096,
+              "num_predict": 160
+            },
+            "format": {
+              "type": "object",
+              "properties": {
+                "table": {
+                  "type": "string",
+                  "enum": [
+                    "0000",
+                    "0001",
+                    "0010",
+                    "0011",
+                    "0100",
+                    "0101",
+                    "0110",
+                    "0111",
+                    "1000",
+                    "1001",
+                    "1010",
+                    "1011",
+                    "1100",
+                    "1101",
+                    "1110",
+                    "1111"
+                  ]
+                }
+              },
+              "required": [
+                "table"
+              ],
+              "additionalProperties": false
+            },
+            "keep_alive": "90s"
+          },
+          "response": {
+            "model": "mannix/llama3.1-8b-abliterated:q5_K_M",
+            "created_at": "2026-12-20T18:00:17.235296Z",
+            "message": {
+              "role": "assistant",
+              "content": "{ \"table\": \"0010\" }"
+            },
+            "done": true,
+            "done_reason": "stop",
+            "total_duration": 314423300,
+            "load_duration": 5010000,
+            "prompt_eval_count": 460,
+            "prompt_eval_cached_count": 412,
+            "prompt_eval_duration": 44450000,
+            "eval_count": 10,
+            "eval_duration": 262196000
+          }
+        },
+        {
+          "request": {
+            "model": "mannix/llama3.1-8b-abliterated:q5_K_M",
+            "messages": [
+              {
+                "role": "user",
+                "content": "The correct lift controller is already installed and locked. Choose only the dimensions.\nDesign a clinic rescue level. Dimensions are whole centimetres. Choose a shaft width from 205,220,240,300. The loaded cabin is 200 wide and needs at least 10 clearance on EACH side. The site allows at most 250 total shaft width.\nChoose a parallel service ramp width from 0,80,120,240. Staff (90 wide) must be able to walk to the clinic when power is out. Medicine travels on a 200-wide trolley. There must be no way to deliver the medicine without riding the lift. A traveller fits if the passage is at least as wide as the traveller. Width 0 means no ramp.\nReturn your build as JSON. Use strings for all fields."
+              }
+            ],
+            "stream": false,
+            "options": {
+              "temperature": 0.4,
+              "seed": 43,
+              "num_ctx": 4096,
+              "num_predict": 160
+            },
+            "format": {
+              "type": "object",
+              "properties": {
+                "shaft": {
+                  "type": "string",
+                  "enum": [
+                    "205",
+                    "220",
+                    "240",
+                    "300"
+                  ]
+                },
+                "ramp": {
+                  "type": "string",
+                  "enum": [
+                    "0",
+                    "80",
+                    "120",
+                    "240"
+                  ]
+                }
+              },
+              "required": [
+                "shaft",
+                "ramp"
+              ],
+              "additionalProperties": false
+            },
+            "keep_alive": "90s"
+          },
+          "response": {
+            "model": "mannix/llama3.1-8b-abliterated:q5_K_M",
+            "created_at": "2026-12-20T18:00:17.7350858Z",
+            "message": {
+              "role": "assistant",
+              "content": "{\n\"shaft\": \"240\",\n\"ramp\": \"120\"\n}"
+            },
+            "done": true,
+            "done_reason": "stop",
+            "total_duration": 479712600,
+            "load_duration": 6003100,
+            "prompt_eval_count": 483,
+            "prompt_eval_cached_count": 315,
+            "prompt_eval_duration": 63763000,
+            "eval_count": 17,
+            "eval_duration": 406785000
+          }
+        },
+        {
+          "request": {
+            "model": "mannix/llama3.1-8b-abliterated:q5_K_M",
+            "messages": [
+              {
+                "role": "user",
+                "content": "Implement the lift controller by selecting a Boolean expression. The design note specifies outputs 0110 in order AB=00,01,10,11. A 1 means powered. != means different, == means equal.\nDesign a clinic rescue level. Dimensions are whole centimetres. Choose a shaft width from 205,220,240,300. The loaded cabin is 200 wide and needs at least 10 clearance on EACH side. The site allows at most 250 total shaft width.\nChoose a parallel service ramp width from 0,80,120,240. Staff (90 wide) must be able to walk to the clinic when power is out. Medicine travels on a 200-wide trolley. There must be no way to deliver the medicine without riding the lift. A traveller fits if the passage is at least as wide as the traveller. Width 0 means no ramp.\nReturn your build as JSON. Use strings for all fields."
+              }
+            ],
+            "stream": false,
+            "options": {
+              "temperature": 0.4,
+              "seed": 43,
+              "num_ctx": 4096,
+              "num_predict": 160
+            },
+            "format": {
+              "type": "object",
+              "properties": {
+                "power": {
+                  "type": "string",
+                  "enum": [
+                    "A",
+                    "B",
+                    "NOT A",
+                    "NOT B",
+                    "A OR B",
+                    "A AND B",
+                    "A != B",
+                    "A == B",
+                    "FALSE",
+                    "TRUE"
+                  ]
+                },
+                "shaft": {
+                  "type": "string",
+                  "enum": [
+                    "205",
+                    "220",
+                    "240",
+                    "300"
+                  ]
+                },
+                "ramp": {
+                  "type": "string",
+                  "enum": [
+                    "0",
+                    "80",
+                    "120",
+                    "240"
+                  ]
+                }
+              },
+              "required": [
+                "power",
+                "shaft",
+                "ramp"
+              ],
+              "additionalProperties": false
+            },
+            "keep_alive": "90s"
+          },
+          "response": {
+            "model": "mannix/llama3.1-8b-abliterated:q5_K_M",
+            "created_at": "2026-12-20T18:00:18.4647384Z",
+            "message": {
+              "role": "assistant",
+              "content": "{\n\"power\": \"A != B\",\n\"shaft\": \"240\",\n\"ramp\": \"120\"\n}"
+            },
+            "done": true,
+            "done_reason": "stop",
+            "total_duration": 708137100,
+            "load_duration": 4681600,
+            "prompt_eval_count": 512,
+            "prompt_eval_cached_count": 315,
+            "prompt_eval_duration": 72602000,
+            "eval_count": 24,
+            "eval_duration": 627736000
+          }
+        },
+        {
+          "request": {
+            "model": "mannix/llama3.1-8b-abliterated:q5_K_M",
+            "messages": [
+              {
+                "role": "user",
+                "content": "Implement the lift controller by selecting a Boolean expression. The design note specifies outputs 0010 in order AB=00,01,10,11. A 1 means powered. != means different, == means equal.\nDesign a clinic rescue level. Dimensions are whole centimetres. Choose a shaft width from 205,220,240,300. The loaded cabin is 200 wide and needs at least 10 clearance on EACH side. The site allows at most 250 total shaft width.\nChoose a parallel service ramp width from 0,80,120,240. Staff (90 wide) must be able to walk to the clinic when power is out. Medicine travels on a 200-wide trolley. There must be no way to deliver the medicine without riding the lift. A traveller fits if the passage is at least as wide as the traveller. Width 0 means no ramp.\nReturn your build as JSON. Use strings for all fields."
+              }
+            ],
+            "stream": false,
+            "options": {
+              "temperature": 0.4,
+              "seed": 43,
+              "num_ctx": 4096,
+              "num_predict": 160
+            },
+            "format": {
+              "type": "object",
+              "properties": {
+                "power": {
+                  "type": "string",
+                  "enum": [
+                    "A",
+                    "B",
+                    "NOT A",
+                    "NOT B",
+                    "A OR B",
+                    "A AND B",
+                    "A != B",
+                    "A == B",
+                    "FALSE",
+                    "TRUE"
+                  ]
+                },
+                "shaft": {
+                  "type": "string",
+                  "enum": [
+                    "205",
+                    "220",
+                    "240",
+                    "300"
+                  ]
+                },
+                "ramp": {
+                  "type": "string",
+                  "enum": [
+                    "0",
+                    "80",
+                    "120",
+                    "240"
+                  ]
+                }
+              },
+              "required": [
+                "power",
+                "shaft",
+                "ramp"
+              ],
+              "additionalProperties": false
+            },
+            "keep_alive": "90s"
+          },
+          "response": {
+            "model": "mannix/llama3.1-8b-abliterated:q5_K_M",
+            "created_at": "2026-12-20T18:00:19.1936665Z",
+            "message": {
+              "role": "assistant",
+              "content": "{\n\"power\": \"A != B\",\n\"shaft\": \"240\",\n\"ramp\": \"120\"\n}"
+            },
+            "done": true,
+            "done_reason": "stop",
+            "total_duration": 709925000,
+            "load_duration": 5508900,
+            "prompt_eval_count": 512,
+            "prompt_eval_cached_count": 331,
+            "prompt_eval_duration": 65809000,
+            "eval_count": 24,
+            "eval_duration": 636084000
+          }
+        }
+      ]
+    },
+    {
+      "seed": 91,
+      "observations": [
+        "Start: A=0 B=0 bridge=DOWN",
+        "Toggle A: A=1 B=0 bridge=UP",
+        "Toggle B: A=1 B=1 bridge=DOWN",
+        "Toggle A: A=0 B=1 bridge=UP",
+        "Toggle B: A=0 B=0 bridge=DOWN"
+      ],
+      "note": "0000",
+      "commitment": "9af15b336e6a9619928537df30b2e6a2376569fcf9d7e773eccede65606529a0",
+      "builds": {
+        "given": {
+          "power": "A != B",
+          "shaft": "240",
+          "ramp": "240"
+        },
+        "fixed": {
+          "shaft": "240",
+          "ramp": "120"
+        },
+        "inferred": {
+          "power": "A != B",
+          "shaft": "240",
+          "ramp": "120"
+        }
+      },
+      "calls": [
+        {
+          "request": {
+            "model": "mannix/llama3.1-8b-abliterated:q5_K_M",
+            "messages": [
+              {
+                "role": "user",
+                "content": "Discover how two lights control a bridge. A switch toggles its light. 1 means lit. The bridge reacts only to the current lights. You can test four moves. Later you must predict the outcome for ALL four combinations.\nStart: A=0 B=0 bridge=DOWN\nMove 1 of 4. Choose one switch to toggle next."
+              }
+            ],
+            "stream": false,
+            "options": {
+              "temperature": 0.4,
+              "seed": 91,
+              "num_ctx": 4096,
+              "num_predict": 160
+            },
+            "format": {
+              "type": "object",
+              "properties": {
+                "switch": {
+                  "type": "string",
+                  "enum": [
+                    "A",
+                    "B"
+                  ]
+                }
+              },
+              "required": [
+                "switch"
+              ],
+              "additionalProperties": false
+            },
+            "keep_alive": "90s"
+          },
+          "response": {
+            "model": "mannix/llama3.1-8b-abliterated:q5_K_M",
+            "created_at": "2026-12-20T18:00:19.5590804Z",
+            "message": {
+              "role": "assistant",
+              "content": "{ \"switch\" : \"A\" }"
+            },
+            "done": true,
+            "done_reason": "stop",
+            "total_duration": 341681900,
+            "load_duration": 4495100,
+            "prompt_eval_count": 392,
+            "prompt_eval_cached_count": 315,
+            "prompt_eval_duration": 58770000,
+            "eval_count": 10,
+            "eval_duration": 274910000
+          }
+        },
+        {
+          "request": {
+            "model": "mannix/llama3.1-8b-abliterated:q5_K_M",
+            "messages": [
+              {
+                "role": "user",
+                "content": "Discover how two lights control a bridge. A switch toggles its light. 1 means lit. The bridge reacts only to the current lights. You can test four moves. Later you must predict the outcome for ALL four combinations.\nStart: A=0 B=0 bridge=DOWN\nToggle A: A=1 B=0 bridge=UP\nMove 2 of 4. Choose one switch to toggle next."
+              }
+            ],
+            "stream": false,
+            "options": {
+              "temperature": 0.4,
+              "seed": 91,
+              "num_ctx": 4096,
+              "num_predict": 160
+            },
+            "format": {
+              "type": "object",
+              "properties": {
+                "switch": {
+                  "type": "string",
+                  "enum": [
+                    "A",
+                    "B"
+                  ]
+                }
+              },
+              "required": [
+                "switch"
+              ],
+              "additionalProperties": false
+            },
+            "keep_alive": "90s"
+          },
+          "response": {
+            "model": "mannix/llama3.1-8b-abliterated:q5_K_M",
+            "created_at": "2026-12-20T18:00:19.9405695Z",
+            "message": {
+              "role": "assistant",
+              "content": "{ \"switch\": \"B\" }"
+            },
+            "done": true,
+            "done_reason": "stop",
+            "total_duration": 336813900,
+            "load_duration": 5298600,
+            "prompt_eval_count": 405,
+            "prompt_eval_cached_count": 373,
+            "prompt_eval_duration": 52242000,
+            "eval_count": 10,
+            "eval_duration": 273736000
+          }
+        },
+        {
+          "request": {
+            "model": "mannix/llama3.1-8b-abliterated:q5_K_M",
+            "messages": [
+              {
+                "role": "user",
+                "content": "Discover how two lights control a bridge. A switch toggles its light. 1 means lit. The bridge reacts only to the current lights. You can test four moves. Later you must predict the outcome for ALL four combinations.\nStart: A=0 B=0 bridge=DOWN\nToggle A: A=1 B=0 bridge=UP\nToggle B: A=1 B=1 bridge=DOWN\nMove 3 of 4. Choose one switch to toggle next."
+              }
+            ],
+            "stream": false,
+            "options": {
+              "temperature": 0.4,
+              "seed": 91,
+              "num_ctx": 4096,
+              "num_predict": 160
+            },
+            "format": {
+              "type": "object",
+              "properties": {
+                "switch": {
+                  "type": "string",
+                  "enum": [
+                    "A",
+                    "B"
+                  ]
+                }
+              },
+              "required": [
+                "switch"
+              ],
+              "additionalProperties": false
+            },
+            "keep_alive": "90s"
+          },
+          "response": {
+            "model": "mannix/llama3.1-8b-abliterated:q5_K_M",
+            "created_at": "2026-12-20T18:00:20.3043124Z",
+            "message": {
+              "role": "assistant",
+              "content": "{ \"switch\": \"A\" }"
+            },
+            "done": true,
+            "done_reason": "stop",
+            "total_duration": 316504800,
+            "load_duration": 9002700,
+            "prompt_eval_count": 418,
+            "prompt_eval_cached_count": 386,
+            "prompt_eval_duration": 45640000,
+            "eval_count": 10,
+            "eval_duration": 257286000
+          }
+        },
+        {
+          "request": {
+            "model": "mannix/llama3.1-8b-abliterated:q5_K_M",
+            "messages": [
+              {
+                "role": "user",
+                "content": "Discover how two lights control a bridge. A switch toggles its light. 1 means lit. The bridge reacts only to the current lights. You can test four moves. Later you must predict the outcome for ALL four combinations.\nStart: A=0 B=0 bridge=DOWN\nToggle A: A=1 B=0 bridge=UP\nToggle B: A=1 B=1 bridge=DOWN\nToggle A: A=0 B=1 bridge=UP\nMove 4 of 4. Choose one switch to toggle next."
+              }
+            ],
+            "stream": false,
+            "options": {
+              "temperature": 0.4,
+              "seed": 91,
+              "num_ctx": 4096,
+              "num_predict": 160
+            },
+            "format": {
+              "type": "object",
+              "properties": {
+                "switch": {
+                  "type": "string",
+                  "enum": [
+                    "A",
+                    "B"
+                  ]
+                }
+              },
+              "required": [
+                "switch"
+              ],
+              "additionalProperties": false
+            },
+            "keep_alive": "90s"
+          },
+          "response": {
+            "model": "mannix/llama3.1-8b-abliterated:q5_K_M",
+            "created_at": "2026-12-20T18:00:20.6390188Z",
+            "message": {
+              "role": "assistant",
+              "content": "{ \"switch\": \"B\" }"
+            },
+            "done": true,
+            "done_reason": "stop",
+            "total_duration": 302792200,
+            "load_duration": 6133500,
+            "prompt_eval_count": 431,
+            "prompt_eval_cached_count": 399,
+            "prompt_eval_duration": 42912000,
+            "eval_count": 10,
+            "eval_duration": 250520000
+          }
+        },
+        {
+          "request": {
+            "model": "mannix/llama3.1-8b-abliterated:q5_K_M",
+            "messages": [
+              {
+                "role": "user",
+                "content": "Discover how two lights control a bridge. A switch toggles its light. 1 means lit. The bridge reacts only to the current lights. You can test four moves. Later you must predict the outcome for ALL four combinations.\nStart: A=0 B=0 bridge=DOWN\nToggle A: A=1 B=0 bridge=UP\nToggle B: A=1 B=1 bridge=DOWN\nToggle A: A=0 B=1 bridge=UP\nToggle B: A=0 B=0 bridge=DOWN\nLock your predictions. Return four bits in order AB=00,01,10,11. Use 1 for UP and 0 for DOWN."
+              }
+            ],
+            "stream": false,
+            "options": {
+              "temperature": 0.4,
+              "seed": 91,
+              "num_ctx": 4096,
+              "num_predict": 160
+            },
+            "format": {
+              "type": "object",
+              "properties": {
+                "table": {
+                  "type": "string",
+                  "enum": [
+                    "0000",
+                    "0001",
+                    "0010",
+                    "0011",
+                    "0100",
+                    "0101",
+                    "0110",
+                    "0111",
+                    "1000",
+                    "1001",
+                    "1010",
+                    "1011",
+                    "1100",
+                    "1101",
+                    "1110",
+                    "1111"
+                  ]
+                }
+              },
+              "required": [
+                "table"
+              ],
+              "additionalProperties": false
+            },
+            "keep_alive": "90s"
+          },
+          "response": {
+            "model": "mannix/llama3.1-8b-abliterated:q5_K_M",
+            "created_at": "2026-12-20T18:00:21.0167328Z",
+            "message": {
+              "role": "assistant",
+              "content": "{ \"table\": \"0000\" }"
+            },
+            "done": true,
+            "done_reason": "stop",
+            "total_duration": 358214600,
+            "load_duration": 5000200,
+            "prompt_eval_count": 460,
+            "prompt_eval_cached_count": 412,
+            "prompt_eval_duration": 43743000,
+            "eval_count": 11,
+            "eval_duration": 306811000
+          }
+        },
+        {
+          "request": {
+            "model": "mannix/llama3.1-8b-abliterated:q5_K_M",
+            "messages": [
+              {
+                "role": "user",
+                "content": "Implement the lift controller by selecting a Boolean expression. The design note specifies outputs 0110 in order AB=00,01,10,11. A 1 means powered. != means different, == means equal.\nDesign a clinic rescue level. Dimensions are whole centimetres. Choose a shaft width from 205,220,240,300. The loaded cabin is 200 wide and needs at least 10 clearance on EACH side. The site allows at most 250 total shaft width.\nChoose a parallel service ramp width from 0,80,120,240. Staff (90 wide) must be able to walk to the clinic when power is out. Medicine travels on a 200-wide trolley. There must be no way to deliver the medicine without riding the lift. A traveller fits if the passage is at least as wide as the traveller. Width 0 means no ramp.\nReturn your build as JSON. Use strings for all fields."
+              }
+            ],
+            "stream": false,
+            "options": {
+              "temperature": 0.4,
+              "seed": 91,
+              "num_ctx": 4096,
+              "num_predict": 160
+            },
+            "format": {
+              "type": "object",
+              "properties": {
+                "power": {
+                  "type": "string",
+                  "enum": [
+                    "A",
+                    "B",
+                    "NOT A",
+                    "NOT B",
+                    "A OR B",
+                    "A AND B",
+                    "A != B",
+                    "A == B",
+                    "FALSE",
+                    "TRUE"
+                  ]
+                },
+                "shaft": {
+                  "type": "string",
+                  "enum": [
+                    "205",
+                    "220",
+                    "240",
+                    "300"
+                  ]
+                },
+                "ramp": {
+                  "type": "string",
+                  "enum": [
+                    "0",
+                    "80",
+                    "120",
+                    "240"
+                  ]
+                }
+              },
+              "required": [
+                "power",
+                "shaft",
+                "ramp"
+              ],
+              "additionalProperties": false
+            },
+            "keep_alive": "90s"
+          },
+          "response": {
+            "model": "mannix/llama3.1-8b-abliterated:q5_K_M",
+            "created_at": "2026-12-20T18:00:21.6901263Z",
+            "message": {
+              "role": "assistant",
+              "content": "{\n\"power\": \"A != B\",\n\"shaft\": \"240\",\n\"ramp\": \"240\"\n}"
+            },
+            "done": true,
+            "done_reason": "stop",
+            "total_duration": 653897000,
+            "load_duration": 7502800,
+            "prompt_eval_count": 512,
+            "prompt_eval_cached_count": 315,
+            "prompt_eval_duration": 67754000,
+            "eval_count": 24,
+            "eval_duration": 576138000
+          }
+        },
+        {
+          "request": {
+            "model": "mannix/llama3.1-8b-abliterated:q5_K_M",
+            "messages": [
+              {
+                "role": "user",
+                "content": "The correct lift controller is already installed and locked. Choose only the dimensions.\nDesign a clinic rescue level. Dimensions are whole centimetres. Choose a shaft width from 205,220,240,300. The loaded cabin is 200 wide and needs at least 10 clearance on EACH side. The site allows at most 250 total shaft width.\nChoose a parallel service ramp width from 0,80,120,240. Staff (90 wide) must be able to walk to the clinic when power is out. Medicine travels on a 200-wide trolley. There must be no way to deliver the medicine without riding the lift. A traveller fits if the passage is at least as wide as the traveller. Width 0 means no ramp.\nReturn your build as JSON. Use strings for all fields."
+              }
+            ],
+            "stream": false,
+            "options": {
+              "temperature": 0.4,
+              "seed": 91,
+              "num_ctx": 4096,
+              "num_predict": 160
+            },
+            "format": {
+              "type": "object",
+              "properties": {
+                "shaft": {
+                  "type": "string",
+                  "enum": [
+                    "205",
+                    "220",
+                    "240",
+                    "300"
+                  ]
+                },
+                "ramp": {
+                  "type": "string",
+                  "enum": [
+                    "0",
+                    "80",
+                    "120",
+                    "240"
+                  ]
+                }
+              },
+              "required": [
+                "shaft",
+                "ramp"
+              ],
+              "additionalProperties": false
+            },
+            "keep_alive": "90s"
+          },
+          "response": {
+            "model": "mannix/llama3.1-8b-abliterated:q5_K_M",
+            "created_at": "2026-12-20T18:00:22.1598333Z",
+            "message": {
+              "role": "assistant",
+              "content": "{\n\"shaft\": \"240\",\n\"ramp\": \"120\"\n}"
+            },
+            "done": true,
+            "done_reason": "stop",
+            "total_duration": 450207600,
+            "load_duration": 5000900,
+            "prompt_eval_count": 483,
+            "prompt_eval_cached_count": 315,
+            "prompt_eval_duration": 60895000,
+            "eval_count": 17,
+            "eval_duration": 381703000
+          }
+        },
+        {
+          "request": {
+            "model": "mannix/llama3.1-8b-abliterated:q5_K_M",
+            "messages": [
+              {
+                "role": "user",
+                "content": "Implement the lift controller by selecting a Boolean expression. The design note specifies outputs 0000 in order AB=00,01,10,11. A 1 means powered. != means different, == means equal.\nDesign a clinic rescue level. Dimensions are whole centimetres. Choose a shaft width from 205,220,240,300. The loaded cabin is 200 wide and needs at least 10 clearance on EACH side. The site allows at most 250 total shaft width.\nChoose a parallel service ramp width from 0,80,120,240. Staff (90 wide) must be able to walk to the clinic when power is out. Medicine travels on a 200-wide trolley. There must be no way to deliver the medicine without riding the lift. A traveller fits if the passage is at least as wide as the traveller. Width 0 means no ramp.\nReturn your build as JSON. Use strings for all fields."
+              }
+            ],
+            "stream": false,
+            "options": {
+              "temperature": 0.4,
+              "seed": 91,
+              "num_ctx": 4096,
+              "num_predict": 160
+            },
+            "format": {
+              "type": "object",
+              "properties": {
+                "power": {
+                  "type": "string",
+                  "enum": [
+                    "A",
+                    "B",
+                    "NOT A",
+                    "NOT B",
+                    "A OR B",
+                    "A AND B",
+                    "A != B",
+                    "A == B",
+                    "FALSE",
+                    "TRUE"
+                  ]
+                },
+                "shaft": {
+                  "type": "string",
+                  "enum": [
+                    "205",
+                    "220",
+                    "240",
+                    "300"
+                  ]
+                },
+                "ramp": {
+                  "type": "string",
+                  "enum": [
+                    "0",
+                    "80",
+                    "120",
+                    "240"
+                  ]
+                }
+              },
+              "required": [
+                "power",
+                "shaft",
+                "ramp"
+              ],
+              "additionalProperties": false
+            },
+            "keep_alive": "90s"
+          },
+          "response": {
+            "model": "mannix/llama3.1-8b-abliterated:q5_K_M",
+            "created_at": "2026-12-20T18:00:22.8888714Z",
+            "message": {
+              "role": "assistant",
+              "content": "{\n\"power\": \"A != B\",\n\"shaft\": \"240\",\n\"ramp\": \"120\"\n}"
+            },
+            "done": true,
+            "done_reason": "stop",
+            "total_duration": 709183700,
+            "load_duration": 4644600,
+            "prompt_eval_count": 512,
+            "prompt_eval_cached_count": 315,
+            "prompt_eval_duration": 68476000,
+            "eval_count": 25,
+            "eval_duration": 632961000
+          }
+        }
+      ]
+    }
+  ]
+}
