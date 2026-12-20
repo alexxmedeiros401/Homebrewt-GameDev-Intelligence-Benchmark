@@ -8,7 +8,13 @@
 
 Homebrewt tests whether AI systems can learn unfamiliar game rules, implement them in a different game and change the level without breaking what worked. We publish the model's answers, executable rules, controls, grading corrections and failures.
 
-## A one-minute review
+## Start with a 20-move proof
+
+**[Watch the win the agent missed](https://alexxmedeiros401.github.io/Homebrewt-GameDev-Intelligence-Benchmark/yard/readback/)**. GPT-6.3 Astra in Codex read every terrain tile and both actors correctly from a 3D frame. It said the position was unwinnable. Press **Watch 20 moves** and check its [unaltered answer](yard/readback/records/kit3-BDF.json).
+
+The same six game states, presented five ways, scored exactly **5/6 in every format**. One answer missed a real win. Three omitted walls. One contained a space in an otherwise winning route. [Regrade the matched study](yard/readback/) or [try the two-input movement check](https://alexxmedeiros401.github.io/Homebrewt-GameDev-Intelligence-Benchmark/yard/readback/?case=D&style=flat&shown=1#trace). These were six selected positions in one game, with tools available and no human ratings.
+
+## A guided review
 
 1. **Watch the missed regression.** [Frostline](https://alexxmedeiros401.github.io/Homebrewt-GameDev-Intelligence-Benchmark/frostline/) opens on patch 08. Compare a new game to a returning save. Move one fence and every eligible save works. GPT-6.3 Astra chose the good patch both times, but [direct review](frostline/records/direct-8-193.json) missed 08. [With computation](frostline/records/compute-8-193.json) it flagged the defect.
 2. **Change the experiment.** In [Relay Lab](https://alexxmedeiros401.github.io/Homebrewt-GameDev-Intelligence-Benchmark/relay/), select **Let it adapt**. The best three visits fixed in advance distinguish 544 of 576 possible machines. Three submitted adaptive policies each distinguish all 576. [Two exhaustive calculations](relay/) establish the fixed limit for this game.
@@ -46,6 +52,9 @@ node yard/demo-check.cjs
 node yard/cold-check.cjs
 node frostline/screen/verify.cjs
 node yard/spatial/verify.cjs
+node yard/readback/verify.cjs
+node yard/readback/movement.cjs
+python yard/readback/confirm.py
 ~~~
 
 The [Frostline](frostline/protocol.md) and [Relay Lab](relay/protocol.md) study protocols were committed before collecting the corresponding responses. The fixed-script bound and render tests came later. The [matched protocol](relay/matched/protocol.md) was committed after collecting the programs and before replaying them on the constructed levels.
@@ -59,7 +68,7 @@ The [Frostline](frostline/protocol.md) and [Relay Lab](relay/protocol.md) study 
 | [Three Harbor packages](harbor/) | Local reference and no-op controls gave 1 and 0 for each. Frostline and Relay Match also replayed reviewed model programs. The inference happened outside Harbor. |
 | [Audit and correction](audit/) | A missed valid route and an incomplete controller menu are documented. No historical verdict changed. |
 
-These public examples and close derivatives are excluded from any future private test. The same model family contributed to task design and evaluation. The screenshot experiment supplied images. Other inputs were text and code. Homebrewt supplied the game kits and 3D renderers. Signal Yard includes model-written 2D drawing code and three model-designed 3D art kits. The studies show what the verifiers can detect and where one model configuration already reaches the ceiling. They give no general model ranking, independent human validation or Kaggle-hosted score.
+These public examples and close derivatives are excluded from any future private test. The same model family contributed to task design and evaluation. The Frostline and Signal Yard screenshot experiments supplied images. Other inputs were text and code. Homebrewt supplied the game kits and 3D renderers. Signal Yard includes model-written 2D drawing code and three model-designed 3D art kits. The studies show what the verifiers can detect and where one model configuration already reaches the ceiling. They give no general model ranking, independent human validation or Kaggle-hosted score.
 
 ## First three model tests
 

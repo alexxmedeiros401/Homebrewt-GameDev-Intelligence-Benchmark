@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Can this player still finish? · Homebrewt</title>
+<meta name="description" content="One freight puzzle, five ways to see it. Compare the decisions of a coding agent on exact text, 2D and 3D game art.">
+<link rel="canonical" href="https://alexxmedeiros401.github.io/Homebrewt-GameDev-Intelligence-Benchmark/yard/readback/"><link rel="icon" href="data:,">
+<link rel="stylesheet" href="../spatial/yard.css"><link rel="stylesheet" href="see.css">
+</head>
+<body>
+<header><a class="brand" href="../../"><i></i>HOMEBREWT</a><nav><a href="../spatial/">Play in 3D</a><a href="../">2D game</a><a href="https://github.com/alexxmedeiros401/Homebrewt-GameDev-Intelligence-Benchmark/tree/main/yard/readback">Evidence ↗</a></nav></header>
+<main>
+<div class="head"><div><div class="tag">SIGNAL YARD &nbsp; / &nbsp; GPT-6.3 ASTRA IN CODEX</div><h1>Can this player still finish?</h1></div><p>Every format scored 5 out of 6. One answer missed a win. Others missed walls. One extra space broke a route. Choose another position to try the test yourself.</p></div>
+<div class="layout">
+<section class="board">
+<div class="pick"><span>Position</span><div id="cases"></div></div>
+<div id="playback" hidden><button id="watch">Watch the win</button><button id="again">Restore input</button><span id="count"></span></div>
+<div class="stage" id="scene">
+<img id="pic" alt="Test position" width="720" height="640">
+<pre id="exact" hidden></pre>
+<canvas id="win" width="720" height="640" hidden aria-label="Live game replay of the verified winning route"></canvas>
+<div id="screen-status" hidden></div>
+</div>
+<div id="styles" aria-label="Presentation"></div>
+</section>
+<aside>
+<div class="card">
+<div class="tag" id="which"></div><h2 id="challenge">Is there a route to the bay?</h2>
+<p id="instructions">Step on yellow to collect the stamp. Push the orange crate onto pink. Exactly one lit switch opens the gate. Only the worker can toggle a switch by entering it.</p>
+<div id="guess" class="samples"><button id="yes">Yes, still playable</button><button id="no">No, stuck</button></div>
+<p id="feedback" aria-live="polite">Your guess stays on this device. You can also reveal the answer without guessing.</p>
+<button id="reveal">Reveal the answer</button>
+</div>
+<div class="card" id="more" hidden>
+<div class="tag">WHAT THE AGENT SAID</div>
+<div id="outcome" aria-live="polite"></div>
+<p id="why"></p>
+<p id="path"></p>
+<button id="shortcut">See the wall mismatch ↓</button>
+<div class="evidence"><a id="record">Raw answer ↗</a><a id="play">Open in 3D ↗</a></div>
+</div>
+<div class="card" id="legend">
+<div class="tag">WHAT TO LOOK FOR</div>
+<p>The small blue worker and the crate can each cover another object. A gate may close around a crate. A stamp can be under your feet when you load an old save. Leave and reenter to collect it.</p>
+<p>Green means open. Red means closed. Lime switches are on and violet switches are off. If there is no stamp, you have collected it.</p>
+<div class="evidence"><a href="#results">See all results ↓</a><a href="../spatial/">Play the game ↗</a></div>
+</div>
+</aside>
+</div>
+<section id="trace" hidden><div class="tag">FOLLOW-UP &nbsp; / &nbsp; SAME INPUTS, DIFFERENT FLOOR PLAN</div><h2>Where do the movements disagree?</h2>
+<p>We looked for the shortest sequence of player inputs that produces different positions. Both boards run the same rules. Only the description of the scene changes. This is our follow-up check, separate from the model’s submitted route.</p>
+<div class="twins"><figure><figcaption>Recorded board <span id="lpos"></span></figcaption><canvas width="576" height="448"></canvas></figure><figure><figcaption>Model’s reading <span id="rpos"></span></figcaption><canvas width="576" height="448"></canvas></figure></div>
+<div class="samples"><button id="begin">Reset</button><button id="step">Next input</button><strong id="actions"></strong></div>
+<p id="explain" aria-live="polite"></p></section>
+<section id="results"><div class="tag">PAIRED TEST &nbsp; / &nbsp; GPT-6.3 ASTRA IN CODEX</div><h2>Five identical scores. Three different mistakes.</h2>
+<p>Each row uses the same six selected positions. The model received two sets of three per format and could use calculations and inspect pixels. The text version supplies the correct board. A successful answer must recover every tile and both actors, judge whether the player can win, and supply a working route when possible.</p>
+<div class="scroll"><table><thead><tr><th>Input</th><th>Board</th><th>Verdict</th><th>Advice</th><th>All</th></tr></thead><tbody id="summary"></tbody></table></div>
+<p>Counts are out of six. An accurate verdict can come from a misread map. Advice also requires a valid route to a reachable goal. A dead end is a state with no winning route under these rules. No claim is made that an update caused these dead ends.</p>
+<p>In 3D kit 3, the model read position B exactly but declared it impossible. We observed image views and no shell commands in that answer. In 2D it omitted three walls in D. In kits 1 and 2 it missed the same wall in F. Those three responses used calculations. In text B a space invalidated a route which works after removing the space. We kept the original scoring rule.</p>
+<p>These are selected overlapping objects from a public game. We have no human ratings. The model family also contributed to designing the task. The results cannot establish a population accuracy or a ranking of art styles.</p>
+</section>
+<footer>HOMEBREWT &nbsp; / &nbsp; PUBLIC DEVELOPMENT CASE <a href="https://github.com/alexxmedeiros401/Homebrewt-GameDev-Intelligence-Benchmark/tree/main/yard/readback">Protocol, scores and every answer ↗</a></footer>
+</main>
+<script src="../../frostline/assets/three.js"></script><script src="../levels.js"></script><script src="../engine.js"></script><script src="../test-plan.js"></script><script src="../submitted.js"></script>
+<script src="../spatial/rules.js"></script><script src="../spatial/art.js"></script><script src="../spatial/render.js"></script>
+<script src="data.js"></script><script src="movement.js"></script><script src="see.js"></script>
+</body>
+</html>

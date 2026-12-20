@@ -43,7 +43,7 @@
    const open=state.lights===1||state.lights===2
    const status=locked?['Delivered.','The accepted goal state has the crate in the bay and the stamp collected. Reset to try again or choose another depot.']:
     mode==='inspect'&&!history.length?['Recorded test position',basis]:
-    onGate&&!open?['Closed around a crate','The red gate must stay visible without drawing a bar through the orange crate. Light exactly one switch to open the gate and push the crate.']:
+    onGate&&!open?['Closed around a crate',path===null?'Even if you open the gate, there is no way to finish from this position. Compare it with the Closed gate sample.':'The red gate must stay visible without drawing a bar through the orange crate. Light exactly one switch to open the gate and push the crate.']:
     path===null?['No route remains','This position cannot reach the delivery bay under the game rules. Undo a move or start again.']:
     onGate?['The gate is open','One switch is lit. The crate can pass if you push it into a free tile. Both lights on would close the gate.']:
     !state.badge?['Collect the stamp','Step onto yellow before delivery. Violet switches toggle when you enter them. Light exactly one to open the gate.']:
@@ -67,6 +67,9 @@
  function load(kind,index=level){
    halt();mode=kind;history=[];level=index;side=0
    if(kind==='closed'){level=0;state=closed()}
+   else if(kind==='sample'&&sample){
+     level=sample.level-1;state=Yard.decode(sample.key,2);side=sample.view
+   }
    else if(kind==='inspect'){
      const r=current(),x=Object.values(r.visual.firsts)[0]
      if(x){
@@ -137,8 +140,10 @@
    if(arrow[e.key]){e.preventDefault();input(arrow[e.key])}
  })
  const params=new URLSearchParams(location.search)
+ const sample=typeof STUDY==='object'&&STUDY.cases.find(q=>q.label===params.get('case'))
  if(choices.includes(params.get('kit')))id=params.get('kit')
  load('closed');select(id)
  if(params.has('inspect')&&!$('inspect').hidden)load('inspect')
  if(params.has('fresh'))load('fresh')
+ if(sample)load('sample')
 })()

@@ -55,3 +55,8 @@ jobs:
         run: node frostline/screen/verify.cjs
       - name: Check all 3D art submissions, geometry and saved visibility passes
         run: node yard/spatial/verify.cjs
+      - name: Regrade the matched visual decisions and verify movement disagreements twice
+        run: |
+          node yard/readback/verify.cjs
+          node yard/readback/movement.cjs
+          python3 yard/readback/confirm.py

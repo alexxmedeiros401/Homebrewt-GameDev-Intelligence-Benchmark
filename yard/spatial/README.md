@@ -12,6 +12,8 @@ Switch kits, then choose **Show cue test**. This runs a fresh measurement of the
 
 ## What the model did
 
+**Could the model use these signals?** We tested that separately in a [matched comparison of six game positions](../readback/). [Watch a legal win](https://alexxmedeiros401.github.io/Homebrewt-GameDev-Intelligence-Benchmark/yard/readback/) the agent called impossible after reading the 3D board accurately.
+
 We issued the same [text brief](brief.cjs) three times to GPT-6.3 Astra in Codex, requesting fresh context. Each response had to supply all twelve 3D object designs in a constrained JSON format. No files, pictures, preview, tools, feedback, edits or retries were used. We supply the boards, choose objects from state, and render the box geometry, materials, camera, lighting and floor. The game logic was a separate earlier coding assignment. Every kit is shown as received.
 
 | Kit and recorded answer | Shape rules | Non-intersecting positions | Views with all cues | Smallest visible cue |
