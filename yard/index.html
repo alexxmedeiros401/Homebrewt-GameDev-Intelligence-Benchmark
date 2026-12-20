@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; connect-src 'none'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<title>Signal Yard | Homebrewt GameDev Intelligence Benchmark</title>
+<meta name="description" content="Play two releases of a game written by a coding model. See what happened to old saves.">
+<meta property="og:image" content="https://raw.githubusercontent.com/alexxmedeiros401/Homebrewt-GameDev-Intelligence-Benchmark/main/yard/proof.png">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../relay/lab.css"><link rel="stylesheet" href="game.css">
+</head>
+<body>
+<header><nav><a class="brand" href="https://github.com/alexxmedeiros401/Homebrewt-GameDev-Intelligence-Benchmark"><b>H</b> Homebrewt</a><span>GameDev Intelligence Benchmark</span><a href="../frostline/">Frostline</a><a href="#evidence">Results</a></nav></header>
+<main>
+<div class="top"><div><div class="k">Signal Yard &nbsp; / &nbsp; Two-release coding test</div>
+<h1>Will your save survive?</h1></div><div class="choose"><label>Depot <select id="depot"><option value="0">01 &nbsp; / &nbsp; Example</option><option value="1">02</option><option value="2">03</option><option value="3">04</option><option value="4">05</option></select></label><button id="help">How to play</button></div></div>
+<section class="console">
+ <div class="deck">
+  <div class="headrow"><strong id="version">Release 1</strong><span id="movement">00 MOVES</span><button id="again">Restart</button></div>
+  <div class="arena" id="arena" tabindex="0" aria-label="Freight depot. Move with arrow keys or WASD. Push the crate onto the delivery bay."><canvas id="board" width="576" height="448" aria-label="Artwork rendered by the submitted game code"></canvas></div>
+  <div class="keys" role="group" aria-label="Movement controls">
+   <button data-move="L" aria-label="Move left">←</button><button data-move="U" aria-label="Move up">↑</button><button data-move="D" aria-label="Move down">↓</button><button data-move="R" aria-label="Move right">→</button><button id="undo">Undo</button>
+  </div>
+ </div>
+ <div class="rail">
+  <div class="k" id="headline">01 &nbsp; / &nbsp; Launch</div>
+  <h2 id="job">Deliver the crate.</h2>
+  <p id="desc">Step on a button to flip it. Exactly one light must be on to open the gate. Push the orange crate to the pink bay.</p>
+  <div class="bulbs"><span id="a">A · off</span><span id="b">B · off</span><span id="gate">Gate closed</span><span id="stamp" hidden>Stamp needed</span></div>
+  <div id="response" aria-live="polite"></div>
+  <button class="primary" id="watch">Watch delivery</button>
+  <button id="checkpoint">Load an old save</button>
+  <button id="upgrade">Install update on this save</button>
+  <button id="launch" hidden>Return to release 1</button>
+  <button id="contrast">Try a bad stamp location</button>
+  <p class="caption" id="note"></p>
+ </div>
+</section>
+<div class="under"><span>Game logic and Canvas art by GPT-6.3 Astra in Codex.</span><span>Homebrewt supplied the boards, controls, test runner and this interface.</span></div>
+<section id="evidence">
+ <div class="k">Recorded evidence &nbsp; / &nbsp; 01 model · 02 responses</div><h2>What changed in the update?</h2>
+ <p>We locked the first submission before asking the model to add an inspection stamp. It had to find a location that made the fastest delivery at least four moves longer while keeping every previously winnable save playable.</p>
+ <div id="outcome"></div>
+ <p id="compare">Try the alternative on depot 01. The submitted program chose tile 10. The fastest delivery now takes 22 moves and all 1,419 saves still work. We moved just the stamp to tile 47. A new player still wins in 20 moves, but 208 saved runs have no path to delivery. The swap is a deliberate test fault.</p>
+ <div class="table"><table><thead><tr><th>Depot</th><th>Shortest delivery</th><th>Old saves kept winnable</th><th>Moves correct</th><th>Frames passing</th></tr></thead><tbody id="graded"></tbody></table></div>
+ <p class="caption">The table shows the new release. “Moves” counts each reference state with each direction, including blocked actions and completed games. A visual check requires the specified cue colors on the correct tiles, including under overlapping objects.</p>
+ <div id="example" hidden><div><div class="k">First visual mismatch</div><h3 id="focus"></h3><p id="fault"></p></div><canvas width="576" height="448" id="mismatch" aria-label="First recorded failing visual state"></canvas></div>
+ <div class="cols">
+ <div><h3>The model’s contribution</h3><p>The shipped functions determine motion, paint the scene and migrate saves. The second submission also computes the stamp location from ten choices on each board. Both prompts were text only.</p></div>
+ <div><h3>What we checked</h3><p>Two rule implementations compared every reference action and lost save. The visual test checks presence and placement of colored cues. A missed cue does not prove a player was confused.</p></div>
+ <div><h3>What remains open</h3><p>One board appeared in the briefs, four did not. The boards share a mechanic. The same model family helped design this public test. No independent playtest or private ranking is claimed.</p></div>
+ </div>
+ <div class="links"><a href="https://github.com/alexxmedeiros401/Homebrewt-GameDev-Intelligence-Benchmark/tree/main/yard">Protocol and evidence ↗</a><a href="https://github.com/alexxmedeiros401/Homebrewt-GameDev-Intelligence-Benchmark/tree/main/yard/records">Both submissions ↗</a><a href="results.csv">Scores ↓</a><a href="../relay/">Discover a rule →</a></div>
+</section>
+</main>
+<dialog id="rules"><form method="dialog"><button>Close</button></form><h2>Freight guide</h2><p>Use the arrow keys, WASD or the four movement buttons. Walk into the crate to push it one tile. You can’t pull. Undo and Restart are player aids supplied by this page. Grading allows neither.</p><p>Step on A or B to toggle that light. The gate is open with exactly one light on. The goal is the magenta bay. In release 2, the worker must first collect the pale yellow inspection stamp. A crate can cover the stamp without collecting it.</p><p>Try loading a save and installing the update. Compare the same positions in both releases. The watch button follows a winning path calculated by the reference engine. Saves last until you reload the page.</p></dialog>
+<script src="engine.js"></script><script src="levels.js"></script><script src="submitted.js"></script><script src="show.js"></script>
+</body></html>

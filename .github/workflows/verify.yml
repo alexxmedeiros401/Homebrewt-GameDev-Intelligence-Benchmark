@@ -43,3 +43,10 @@ jobs:
           node relay/check-ceiling.cjs
       - name: Regrade the matched level replays and intentional swaps
         run: node relay/matched/verify.cjs
+      - name: Regrade Signal Yard and check the playable save example
+        env:
+          PYTHON: python3
+        run: |
+          node yard/verify.cjs
+          node yard/bundle.cjs
+          node yard/demo-check.cjs

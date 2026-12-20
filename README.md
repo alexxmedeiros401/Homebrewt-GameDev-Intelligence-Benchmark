@@ -2,7 +2,7 @@
 
 **A new player can win. A returning player is trapped. Can an AI tell the difference before it ships the update?**
 
-[**Play Frostline**](https://alexxmedeiros401.github.io/Homebrewt-GameDev-Intelligence-Benchmark/frostline/) &nbsp; · &nbsp; [**Try Relay Lab**](https://alexxmedeiros401.github.io/Homebrewt-GameDev-Intelligence-Benchmark/relay/) &nbsp; · &nbsp; [**Break the renderer**](https://alexxmedeiros401.github.io/Homebrewt-GameDev-Intelligence-Benchmark/frostline/optics/) &nbsp; · &nbsp; [**Harbor tasks**](harbor/) &nbsp; · &nbsp; [**Verification runs**](https://github.com/alexxmedeiros401/Homebrewt-GameDev-Intelligence-Benchmark/actions/workflows/verify.yml)
+[**Play Frostline**](https://alexxmedeiros401.github.io/Homebrewt-GameDev-Intelligence-Benchmark/frostline/) · [**Play Signal Yard**](https://alexxmedeiros401.github.io/Homebrewt-GameDev-Intelligence-Benchmark/yard/) · [**Try Relay Lab**](https://alexxmedeiros401.github.io/Homebrewt-GameDev-Intelligence-Benchmark/relay/) · [**Break the renderer**](https://alexxmedeiros401.github.io/Homebrewt-GameDev-Intelligence-Benchmark/frostline/optics/) · [**Harbor tasks**](harbor/) · [**Verification runs**](https://github.com/alexxmedeiros401/Homebrewt-GameDev-Intelligence-Benchmark/actions/workflows/verify.yml)
 
 [![Frostline. A returning player can only move between two squares after the update.](frostline/assets/proof.png)](https://alexxmedeiros401.github.io/Homebrewt-GameDev-Intelligence-Benchmark/frostline/)
 
@@ -13,11 +13,13 @@ Homebrewt tests whether AI systems can learn unfamiliar game rules, implement th
 1. **Watch the missed regression.** [Frostline](https://alexxmedeiros401.github.io/Homebrewt-GameDev-Intelligence-Benchmark/frostline/) opens on patch 08. Compare a new game to a returning save. Move one fence and every eligible save works. GPT-6.3 Astra chose the good patch both times, but [direct review](frostline/records/direct-8-193.json) missed 08. [With computation](frostline/records/compute-8-193.json) it flagged the defect.
 2. **Change the experiment.** In [Relay Lab](https://alexxmedeiros401.github.io/Homebrewt-GameDev-Intelligence-Benchmark/relay/), select **Let it adapt**. The best three visits fixed in advance distinguish 544 of 576 possible machines. Three submitted adaptive policies each distinguish all 576. [Two exhaustive calculations](relay/) establish the fixed limit for this game.
 3. **Swap the fences.** In [the matched test](https://alexxmedeiros401.github.io/Homebrewt-GameDev-Intelligence-Benchmark/relay/#target), both machine settings use the same level. Each needs a different patch. Exchange the submitted fences. A new player can still finish, but a returning save breaks. This is a deliberate verifier test.
+4. **Play code the model wrote.** [Signal Yard](https://alexxmedeiros401.github.io/Homebrewt-GameDev-Intelligence-Benchmark/yard/) runs both submitted releases, including the Canvas art. Load an old save, install the update, then try a bad stamp location. Moving the stamp can strand 208 of the first board's 1,419 eligible saves.
 
 ## What the data show
 
 | Question | Result and evidence |
 |---|---|
+| Can the agent implement two playable releases? | [One two-part Astra assignment](yard/) passed five boards, including four absent from the prompts. All 4,694 eligible saves remained winnable. The grader compared 115,912 state transitions and checked cue placement on 1,142 frames. |
 | How often does a fresh win hide damage in our generated levels? | [156 of 744 fresh-winning edits](frostline/patches.csv) broke an eligible old save. We checked 3,240 edits on 72 levels. These counts describe generated choices, not model or real-world failure rates. |
 | Did a frontier configuration catch every defect? | [GPT-6.3 Astra in Codex](frostline/) selected safe updates on all 12 review maps in both settings. It got 9 exact reviews directly and 12 with computation allowed. Three local comparison configurations made 12 unsafe selections in 36 attempts. Tools and output formats differed. |
 | Is the layout decision sensitive to what was learned? | [Our first design allowed a shortcut](relay/matched/). We replaced it in a separate test with 32 matched levels. Each recorded program pair passed all 64 variants. Swapping their layouts preserved 64 fresh wins but zero fully compatible updates. This negative control was chosen by construction. |
@@ -25,7 +27,7 @@ Homebrewt tests whether AI systems can learn unfamiliar game rules, implement th
 
 ### Run locally
 
-Use Node.js 22 or newer in the repository root. These checks use final answers as data and need no model access. The render audit reads saved measurements. Open the [WebGL checker](https://alexxmedeiros401.github.io/Homebrewt-GameDev-Intelligence-Benchmark/frostline/optics/) for fresh pixel measurements.
+Use Node.js 22 or newer in the repository root. Signal Yard also uses standard Python 3.10+ (set PYTHON to python3 if needed). These checks use final answers as data and need no model access. The render audits read saved measurements. Open the [WebGL checker](https://alexxmedeiros401.github.io/Homebrewt-GameDev-Intelligence-Benchmark/frostline/optics/) for fresh pixel measurements.
 
 ~~~sh
 node frostline/evidence.cjs
@@ -35,6 +37,9 @@ node relay/verify.cjs
 node relay/ceiling.cjs
 node relay/check-ceiling.cjs
 node relay/matched/verify.cjs
+node yard/verify.cjs
+node yard/bundle.cjs
+node yard/demo-check.cjs
 ~~~
 
 The [Frostline](frostline/protocol.md) and [Relay Lab](relay/protocol.md) study protocols were committed before collecting the corresponding responses. The fixed-script bound and render tests came later. The [matched protocol](relay/matched/protocol.md) was committed after collecting the programs and before replaying them on the constructed levels.
@@ -48,7 +53,7 @@ The [Frostline](frostline/protocol.md) and [Relay Lab](relay/protocol.md) study 
 | [Three Harbor packages](harbor/) | Local reference and no-op controls gave 1 and 0 for each. Frostline and Relay Match also replayed reviewed model programs. The inference happened outside Harbor. |
 | [Audit and correction](audit/) | A missed valid route and an incomplete controller menu are documented. No historical verdict changed. |
 
-These public examples and close derivatives are excluded from any future private test. The same model family contributed to task design and evaluation. Inputs were text and code. Homebrewt supplied the game kits and renderers. The studies show what the verifiers can detect and where one model configuration already reaches the ceiling. They give no general model ranking, independent human validation or Kaggle-hosted score.
+These public examples and close derivatives are excluded from any future private test. The same model family contributed to task design and evaluation. Inputs were text and code. Homebrewt supplied the game kits and, except in Signal Yard, the renderers. The studies show what the verifiers can detect and where one model configuration already reaches the ceiling. They give no general model ranking, independent human validation or Kaggle-hosted score.
 
 ## First three model tests
 
