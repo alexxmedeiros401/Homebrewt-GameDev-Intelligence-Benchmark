@@ -1,5 +1,24 @@
 # Homebrewt GameDev Intelligence Benchmark
 
+## Three new model tests
+
+[Explore the results and recorded answers](https://alexxmedeiros401.github.io/Homebrewt-GameDev-Intelligence-Benchmark/challenge/) · [Method and limitations](challenge/README.md) · [Results CSV](challenge/results.csv)
+
+We tested four configurations on the same three interactive, coding and spatial tasks. GPT-6.3 Astra in Codex passed all three on the first attempt. The most informative result came from the Llama variant. It identified all four hidden switch effects but failed to predict a complete sequence in any of the three rewired rooms.
+
+| Model | Exact rooms | Code v1 | Code v2 | Quarry | Tasks passed |
+|---|---:|---:|---:|---|---:|
+| GPT-6.3 Astra | 3/3 | 88/88 | 696/696 | Pass | 3/3 |
+| Mannix Llama 3.1 8B | 0/3 | 59/88 | 263/696 | Invalid submission | 0/3 |
+| Phi-4 Mini 3.8B | 0/3 | 24/88 | 51/696 | Invalid submission | 0/3 |
+| Qwen2.5-Coder 7B | 0/3 | 83/88 | 528/696 | Invalid submission | 0/3 |
+
+There was one attempt per task per configuration. Both code releases count as one task. An invalid layout fails the task before geometry is measured. The same model family helped author the tasks and supplied one of the evaluated configurations. These exploratory results do not establish a general ranking. The [pre-run fingerprints](https://github.com/alexxmedeiros401/Homebrewt-GameDev-Intelligence-Benchmark/commit/75c5a127cbb25475d1b78dca20de9a79f1fb0946) and [all 24 replies](challenge/records) are available for review.
+
+Run `node challenge/verify.cjs` to reproduce the scores from the recorded artifacts.
+
+## Clinic Lift
+
 **Clinic Lift · Working example 01** &nbsp; [Try the interactive replay](https://alexxmedeiros401.github.io/Homebrewt-GameDev-Intelligence-Benchmark/) · [Inspect all 27 submissions](results.csv) · [Read the verifier](lab.js)
 
 A courier needs to bring medicine to a hilltop clinic. Staff must be able to walk up a service ramp during a power cut, but the medicine trolley must need the lift. An AI chose a working controller and a ramp wide enough to skip the puzzle entirely.

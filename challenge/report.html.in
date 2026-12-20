@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Three game tasks · Homebrewt</title>
+<style>
+:root{--ink:#061b20;--fg:#eff9f7;--muted:#aec8c9;--lime:#dfff5c;--edge:#29454a;--green:#70efc4;--orange:#ffbc8f}
+*{box-sizing:border-box}body{background:radial-gradient(ellipse at 72% -30%,#114249,transparent 60%),var(--ink);color:var(--fg);margin:0;font:16px/1.5 'Segoe UI',system-ui,sans-serif}
+main{width:min(1120px,94%);margin:auto;padding:0 12px 60px}header,.line,footer,.buttons{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+header,footer{padding:21px 0;border-bottom:1px solid var(--edge)}header b{font-size:23px;letter-spacing:-.8px}header b:before{content:"H";margin-right:10px;color:var(--lime);font-size:25px;font-weight:950}a{color:var(--lime);font-weight:600;text-underline-offset:4px}header a,footer{font-size:14px}
+p{margin:9px 0 14px;color:var(--muted);max-width:820px}h1,h2,h3{letter-spacing:-.04em;line-height:1.1;margin:12px 0}h1{font-size:clamp(38px,5vw,64px)}h2{font-size:clamp(27px,3.5vw,40px)}h3{font-size:22px}
+section{margin:38px 0 48px}em{font-style:normal;color:var(--lime)}.label,th{font:600 12px/1.45 Consolas,monospace;text-transform:uppercase;color:var(--green);letter-spacing:1.5px}.label:before{content:'■';padding-right:9px}
+.box,.scroller{border:1px solid var(--edge);border-radius:18px;background:#0b282f;overflow:auto}
+table{width:100%;white-space:nowrap;border-collapse:collapse;text-align:left}td,th{padding:14px 17px;border-bottom:1px solid var(--edge)}th{background:#14383b;color:#bddbdc;letter-spacing:1px}tr:last-child td{border-bottom:none}
+td span.fail{color:var(--orange)}td strong{font-size:18px;color:var(--lime)}.bar{height:5px;background:#315258;border-radius:4px;margin:5px 0;width:104px;overflow:hidden}.bar i{background:var(--green);display:block;height:100%}
+button,select{background:#173b40;color:var(--fg);border:1px solid #3e6768;padding:10px 14px;border-radius:9px;cursor:pointer;font:600 14px 'Segoe UI',system-ui;max-width:100%}button:hover,select:hover{border-color:var(--green)}button:disabled{opacity:.45}button.active,button.primary{background:var(--lime);border-color:var(--lime);color:var(--ink)}
+small{color:var(--muted);display:block;font-size:14px;line-height:1.55;margin:12px 0}.grid{display:grid;grid-template-columns:1.45fr 1fr;gap:24px;align-items:center}.buttons{justify-content:flex-start}
+.box{padding:21px 24px}svg{display:block;width:100%;height:auto}#stage{background:linear-gradient(155deg,#0e343b,#0a222a);padding:12px 18px 17px}.buttons input{accent-color:var(--lime);width:110px}
+#trail{font:16px/1.6 Consolas,monospace;color:var(--green)}.data{padding:20px 0 0}pre{background:#04181d;white-space:pre-wrap;overflow-wrap:anywhere;padding:14px 17px;line-height:1.6;font-size:13px;color:#d3eeeb;border-radius:10px;max-height:420px;overflow:auto}summary{cursor:pointer;padding:12px 0;font-weight:650}
+details{border-top:1px solid var(--edge)}.small{font:14px Consolas,monospace;color:var(--muted)}:focus-visible{outline:3px solid #ffce74;outline-offset:4px}
+@media(max-width:760px){main{width:100%;padding:0 16px 40px}header b{font-size:20px}.grid{grid-template-columns:1fr;gap:10px}.box{padding:15px}td,th{padding:10px}section{margin:26px 0 36px}header{padding:14px 0}.buttons input{width:80px}#stage{padding:10px}.bar{width:80px}td{font-size:14px}#trail{font-size:13px}footer{gap:16px}}
+@media(max-width:680px){table,tbody{display:block}thead{display:none}tr{display:grid;grid-template-columns:1fr 1fr;position:relative;padding:10px 4px;border-bottom:1px solid var(--edge)}td{border:0!important;font-size:13px;padding:6px 9px}td:first-child{grid-column:1/-1;font-size:16px;font-weight:700}td:last-child{position:absolute;right:6px;top:4px}td:nth-child(4){grid-column:2;grid-row:3}td:nth-child(3){grid-column:1;grid-row:3}td:before{display:block;color:var(--muted);font-size:12px}td:nth-child(2):before{content:"Signal Garden"}td:nth-child(3):before{content:"Depot v1"}td:nth-child(4):before{content:"Depot v2"}td:nth-child(5):before{content:"Beacon Quarry"}.bar{width:95%}}
+</style></head>
+<body><main>
+<header><b>Homebrewt</b><a href="../">Play Clinic Lift ↗</a></header>
+<section><div class="label">GameDev Intelligence Benchmark &nbsp; / &nbsp; December 20, 2026</div>
+<h1>Three games. <em>One attempt each.</em></h1>
+<p>Can a model work out an unfamiliar rule, update game code without losing progress, and design a route that requires a gate? We gave four model configurations the same three tasks. GPT-6.3 Astra passed all three.</p>
+<div class="scroller"><table><thead><tr><th>Model</th><th>Signal Garden</th><th>Depot v1</th><th>Depot v2</th><th>Beacon Quarry</th><th>Tasks</th></tr></thead><tbody id="rows"></tbody></table></div>
+<small>Garden requires the correct map and all three rooms. The two Depot releases count as one task and require every check to pass. “Invalid” means the proposed layout could not be graded as submitted. These single attempts cannot establish a general ranking.</small></section>
+<section class="grid"><div id="stage" class="box">
+<svg viewBox="0 0 580 304" id="map" role="img" aria-label="Isometric view of the submitted quarry layout"></svg>
+<div class="line"><div class="buttons"><button class="primary" id="play">Play route</button><input id="step" aria-label="Move" type="range" min="0" max="10" value="0"></div><button id="cut">Remove gate</button></div>
+<p id="position" aria-live="polite"></p></div>
+<div><div class="label">Beacon Quarry &nbsp; / &nbsp; Spatial design</div>
+<h2>Can the player skip the gate?</h2>
+<p>GPT-6.3 Astra placed four new platforms, shown in mint. Its route touches switch P before crossing gate G. Remove the gate and the exit becomes unreachable.</p>
+<div id="trail"></div>
+<p>Two of the 1,365 platform selections support a valid solution. The grader checks beam clearance, a beacon sightline, the submitted route and every reachable state with the gate removed.</p>
+<small>This diagram illustrates the accepted submission. The grader uses numerical 3D coordinates. The models received text only.</small></div></section>
+<section><div class="label">Evidence &nbsp; / &nbsp; All 24 replies</div>
+<h2>Inspect the first attempt</h2>
+<p>Each task started in a fresh context. No hints or retries. The second release was requested only after the first answer was recorded.</p>
+<div class="box"><div class="line"><select id="choose" aria-label="Choose model"></select><div class="buttons" id="tasks"></div></div>
+<div class="data"><h3 id="status"></h3><p id="explain"></p><div id="replies"></div></div></div>
+</section>
+<section><div class="label">Reproducibility</div><h2>What the test can tell us</h2>
+<p>All four probe histories uniquely identified the lamp rule. The Llama variant named every key correctly but missed all three rooms. Identifying a rule and applying it to new controls are separately observable skills.</p>
+<p>The test author and one participant used the same model family. Separate contexts limited answer exposure. This pilot lacks independent authorship, repeated trials and equal compute budgets. Our three public tasks are excluded from future holdouts.</p>
+<div class="buttons"><a href="https://github.com/alexxmedeiros401/Homebrewt-GameDev-Intelligence-Benchmark/tree/main/challenge">Read the protocol and code ↗</a> &nbsp; <a href="results.csv" download>Download CSV ↓</a></div></section>
+<footer><span>Homebrewt &nbsp; · &nbsp; Public example 02</span><a href="../">Original Clinic Lift study</a></footer></main>
+<script>
+/* TRIALS */
+const $=id=>document.getElementById(id);
+const names=['GPT-6.3 Astra','Mannix Llama 3.1 8B','Phi-4 Mini 3.8B','Qwen2.5-Coder 7B'];
+const tasks={garden:'Signal Garden',depot:'Tide Depot',quarry:'Beacon Quarry'};
+const bar=(v,n)=>v+' / '+n+'<div class="bar"><i style="width:'+100*v/n+'%"></i></div>';
+scores.forEach((x,i)=>{
+ $('choose').add(new Option(names[i],i));
+ const [a,b]=x.depot.releases;
+ $('rows').insertAdjacentHTML('beforeend','<tr><td>'+names[i]+'</td><td>'+x.garden.rooms.filter(r=>r.match).length+'/3 rooms · '+(x.garden.exact?'map correct':'map missed')+'</td><td>'+bar(a.passed,a.checks)+'</td><td>'+bar(b.passed,b.checks)+'</td><td>'+(x.quarry.pass?'Pass':'<span class="fail">Invalid</span>')+'</td><td><strong>'+x.total+'/3</strong></td></tr>');
+});
+let task='garden';
+for(const key in tasks){const b=document.createElement('button');b.textContent=tasks[key];b.id=key;b.onclick=()=>{task=key;draw()};$('tasks').append(b)}
+function block(summary,body,open=false){
+ const d=document.createElement('details'),s=document.createElement('summary'),p=document.createElement('pre');
+ s.textContent=summary;p.textContent=body;d.open=open;d.append(s,p);$('replies').append(d);
+}
+function draw(){
+ for(const k in tasks){$(k).className=k===task?'active':'';$(k).setAttribute('aria-pressed',String(k===task))}
+ const x=scores[+$('choose').value],t=x[task],log=logs[x.id],turns=log.records[task];
+ $('status').textContent=tasks[task]+' · '+(t.pass?'Pass':t.error?'Invalid submission':'Fail');
+ $('explain').textContent=task==='garden'?(t.exact?'The four effects were correct. ':'The effect map was wrong. ')+t.rooms.filter(r=>r.match).length+' of 3 remapped rooms matched every state.':task==='depot'?'The update passed '+t.releases[1].legacyPassed+' of 88 legacy-save transitions. Both releases must pass in full.':t.pass?'The shortest winning route takes ten moves. No bypass exists.':'The submission must contain four distinct platform IDs in one lowercase string and a route string. Geometry was not scored.';
+ $('replies').replaceChildren();
+ block('Grader output',JSON.stringify(t,null,2));
+ turns.forEach((v,i)=>{
+  const label=task==='garden'?['Experiment 1','Experiment 2','Final prediction'][i]:task==='depot'?'Release '+(i+1):'Layout';
+  block(label+' · prompt',v.prompt);
+  block(label+' · response',v.answer,i===turns.length-1);
+ });
+ block('Run settings',JSON.stringify({model:log.model,backend:log.backend,options:log.options},null,2));
+}
+$('choose').onchange=draw;draw();
+const coords={S:[0,0,0],R:[1,0,0],P:[2,2,1],T:[3,2,1],G:[4,2,2],U:[5,1,2],V:[3,0,1],W:[4,0,2],E:[6,0,2],a:[2,0,1],k:[2,1,1],l:[5,2,2],j:[6,1,2]};
+const route=JSON.parse(logs.astra.records.quarry[0].answer).path;
+let cut=false,timer;
+function pos(k){const [x,z,h]=coords[k];return [176+57*(x-z),42+31*(x+z)-20*h]}
+function scene(){
+ let svg='',i=+$('step').value;
+ const polygon=(a,c)=>'<polygon points="'+a.join(' ')+'" fill="'+c+'" stroke="#09262b" stroke-width="2"/>';
+ const keys=Object.keys(coords).sort((a,b)=>coords[a][0]+coords[a][1]-coords[b][0]-coords[b][1]);
+ for(const k of keys){
+  const [x,y]=pos(k),h=19+coords[k][2]*18;
+  const color=k==='G'?(cut?'#234047':'#ffba79'):k==='P'?'#ffda6a':k===route[i]?'#dcff58':k.toLowerCase()===k?'#70efc4':'#b5d5dd';
+  const top=[[x-46,y],[x,y-22],[x+46,y],[x,y+22]];
+  if(!(k==='G'&&cut)){
+   svg+=polygon([top[0],top[3],[x,y+22+h],[x-46,y+h]],'#33535f')+polygon([top[2],top[3],[x,y+22+h],[x+46,y+h]],'#1b3f46');
+  }
+  svg+=polygon(top,color)+'<text x="'+x+'" y="'+(y+6)+'" font-family="monospace" fill="'+(k==='G'&&cut?'#ffbc8f':'#062027')+'" font-weight="bold" font-size="18" text-anchor="middle">'+(k==='G'&&cut?'×':k)+'</text>';
+ }
+ const [x,y]=pos(route[i]);svg+='<circle cx="'+x+'" cy="'+y+'" r="16" stroke="#07212b" stroke-width="3" fill="#ddff57"/><text x="'+x+'" y="'+(y+6)+'" text-anchor="middle" font-size="17" font-weight="bold" fill="#062027">'+route[i]+'</text>';
+ $('map').innerHTML=svg;
+ $('position').textContent=cut?'Gate removed. No route reaches E.':'Move '+i+' / 10 · '+route[i]+' · '+(i===10?'Delivered':i<4?'Gate locked':'Gate powered');
+ $('trail').textContent=[...route].join(' → ');
+}
+function stop(){clearInterval(timer);timer=null;$('play').textContent='Play route'}
+$('play').onclick=()=>{if(timer){stop();return}if(+$('step').value===10)$('step').value=0;scene();$('play').textContent='Pause';timer=setInterval(()=>{$('step').stepUp();scene();if(+$('step').value===10)stop()},520)};
+$('step').oninput=()=>{stop();scene()};$('cut').onclick=()=>{stop();cut=!cut;$('play').disabled=$('step').disabled=cut;$('cut').textContent=cut?'Restore gate':'Remove gate';$('step').value=0;scene()};scene();
+</script></body></html>

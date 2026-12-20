@@ -1,0 +1,5 @@
+model,signal_garden,rule_map,rooms_exact,depot_v1_of_88,depot_v2_of_696,legacy_of_88,tide_depot,quarry_input,beacon_quarry,tasks_passed_of_3
+gpt-6.3-astra,true,true,3,88,696,88,true,accepted,true,3
+mannix/llama3.1-8b-abliterated:q5_K_M,false,true,0,59,263,0,false,invalid,false,0
+phi4-mini:3.8b,false,false,0,24,51,21,false,invalid,false,0
+qwen2.5-coder:7b,false,false,0,83,528,0,false,invalid,false,0

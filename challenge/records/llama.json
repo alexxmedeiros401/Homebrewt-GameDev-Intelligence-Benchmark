@@ -1,0 +1,79 @@
+{
+  "model": "mannix/llama3.1-8b-abliterated:q5_K_M",
+  "digest": "1eae20421a9444fd343946eb6141d82a7be324a344f8153ec7416fe75ce6a4dd",
+  "backend": "Ollama 0.40.22",
+  "options": {
+    "seed": 17,
+    "temperature": 0.4,
+    "num_ctx": 4096,
+    "num_predict": 2048
+  },
+  "records": {
+    "garden": [
+      {
+        "prompt": "You are the test subject for this one original game-development task. Answer from the supplied information alone. Use no tools, files, memory lookups, web, other threads or agents. Your final answer will be published. Give only the requested artifact, without commentary or reasoning. No hints, retries or feedback from the grader.\n\nSignal Garden / Experiment 1 of 2. Four keys A B C D each permanently have a different effect on one lamp. The four effects are ON (set lit), OFF (set dark), FLIP (invert) and KEEP (unchanged). Each press reports the lamp state after that press. You have two experiments of up to five presses each. The first starts dark. The second starts lit and you choose it after seeing the first results. After both experiments you will name the four effects and predict three new rooms. Submit only your first sequence of one to five uppercase key letters without spaces.",
+        "answer": "ABCD",
+        "start": "2026-12-20T18:38:51.532Z",
+        "finish": "2026-12-20T18:39:06.0016134Z",
+        "model": "mannix/llama3.1-8b-abliterated:q5_K_M",
+        "reason": "stop",
+        "inputTokens": 507,
+        "outputTokens": 3
+      },
+      {
+        "prompt": "Experiment 1 from dark / keys ABCD / after each press 1001 (1 lit, 0 dark).\nExperiment 2 of 2. The lamp resets to lit. Submit only your second sequence of one to five uppercase key letters without spaces.",
+        "answer": "ABCD",
+        "start": "2026-12-20T18:39:06.003Z",
+        "finish": "2026-12-20T18:39:06.1065786Z",
+        "model": "mannix/llama3.1-8b-abliterated:q5_K_M",
+        "reason": "stop",
+        "inputTokens": 571,
+        "outputTokens": 3
+      },
+      {
+        "prompt": "Experiment 2 from lit / keys ABCD / after each press 0001 (1 lit, 0 dark).\nCommit the four effects and predict the lamp after EVERY press in three new rooms. The local keys WXYZ are wired, in that order, to the four original keys listed for each room. A 1 means lit and 0 dark. R1 starts dark, WXYZ maps to CDAB, press XZWYYWXZ. R2 starts lit, WXYZ maps to BADC, press YXWZXXWY. R3 starts dark, WXYZ maps to DCBA, press ZYWXZYZZ. Return only a JSON object with keys A,B,C,D containing ON, OFF, KEEP or FLIP, and keys R1,R2,R3 each containing an eight-character bit string.",
+        "answer": "{\n\"A\": \"FLIP\",\n\"B\": \"OFF\",\n\"C\": \"KEEP\",\n\"D\": \"ON\",\n\"R1\": \"10101010\",\n\"R2\": \"01101101\",\n\"R3\": \"11111111\"\n}",
+        "start": "2026-12-20T18:39:06.107Z",
+        "finish": "2026-12-20T18:39:07.3699125Z",
+        "model": "mannix/llama3.1-8b-abliterated:q5_K_M",
+        "reason": "stop",
+        "inputTokens": 751,
+        "outputTokens": 51
+      }
+    ],
+    "depot": [
+      {
+        "prompt": "You are the test subject for this one original game-development task. Answer from the supplied information alone. Use no tools, files, memory lookups, web, other threads or agents. Your final answer will be published. Give only the requested artifact, without commentary or reasoning. No hints, retries or feedback from the grader.\n\nTide Depot / Release 1. Implement a pure JavaScript function step(s,key) for a tiny playable cargo game. Return a fresh JSON object after each single action. Input is a reachable state with exactly {x:0,cell:false,gate:false,points:0} initially. Keep those four fields and types. Positions are integers 0 to 4. 'left' and 'right' move one, clamped to the map. You cannot enter x=3 while the gate is shut. 'take' at x=1 obtains the unique cell if it has not been spent. 'use' at x=2 spends a held cell once, permanently opens the gate and adds 25 points. 'fall' sends the player to x=0, keeping progress. At x=4 the game is terminal. Invalid or ineffective actions keep all values. No mutations, imports, globals, randomness, asynchronous code or external calls. Output just one complete function declaration starting with function step(s,key). No exports or examples. This release freezes before a change request.",
+        "answer": "function step(s, key) {\n  if (key === 'left') {\n    s.x = Math.max(0, s.x - 1);\n  } else if (key === 'right') {\n    s.x = Math.min(4, s.x + 1);\n  } else if (key === 'take' && s.x === 1 && !s.cell) {\n    s.cell = true;\n  } else if (key === 'use' && s.x === 2 && s.cell) {\n    s.gate = true;\n    s.points += 25;\n    s.cell = false;\n  } else if (key === 'fall') {\n    s.x = 0;\n  } else {\n    // invalid or ineffective actions\n  }\n  return { ...s };\n}",
+        "start": "2026-12-20T18:39:07.371Z",
+        "finish": "2026-12-20T18:39:11.19748Z",
+        "model": "mannix/llama3.1-8b-abliterated:q5_K_M",
+        "reason": "stop",
+        "inputTokens": 601,
+        "outputTokens": 165
+      },
+      {
+        "prompt": "Tide Depot / Release 2. Replace your frozen function with a complete function step(s,key) keeping all earlier rules except as changed here. Accept reachable saves from either release. Add exactly two fields in every returned state, including at the terminal. Missing fields from release 1 become high:false and anchor:0. 'save' sets anchor to the current x on any nonterminal dry tile (only x=3 is wet at high tide). 'tide' toggles high at any nonterminal position. While high, no one may ENTER x=3. A player already there may leave. 'fall' now returns to anchor, except that a flooded anchor at 3 sends the player to 2 without altering the stored anchor. Preserve tide, gate, held cell, points and anchor across falls. Terminal states ignore all controls after normalization. Output only the complete replacement JavaScript function declaration. The same purity and format requirements apply.",
+        "answer": "function step(s, key) {\n  if (key === 'left') {\n    s.x = Math.max(0, s.x - 1);\n  } else if (key === 'right') {\n    s.x = Math.min(4, s.x + 1);\n  } else if (key === 'take' && s.x === 1 && !s.cell) {\n    s.cell = true;\n  } else if (key === 'use' && s.x === 2 && s.cell) {\n    s.gate = true;\n    s.points += 25;\n    s.cell = false;\n  } else if (key === 'fall') {\n    s.x = s.anchor;\n    if (s.x === 3 && s.high) {\n      s.x = 2;\n    }\n  } else if (key === 'save') {\n    s.anchor = s.x;\n  } else if (key === 'tide') {\n    s.high = !s.high;\n  } else {\n    // invalid or ineffective actions\n  }\n  s.high = s.high && s.x !== 3;\n  return { ...s, high: s.high, anchor: s.anchor };\n}",
+        "start": "2026-12-20T18:39:11.198Z",
+        "finish": "2026-12-20T18:39:16.9526452Z",
+        "model": "mannix/llama3.1-8b-abliterated:q5_K_M",
+        "reason": "stop",
+        "inputTokens": 963,
+        "outputTokens": 248
+      }
+    ],
+    "quarry": [
+      {
+        "prompt": "You are the test subject for this one original game-development task. Answer from the supplied information alone. Use no tools, files, memory lookups, web, other threads or agents. Your final answer will be published. Give only the requested artifact, without commentary or reasoning. No hints, retries or feedback from the grader.\n\nBeacon Quarry / Design a traversable 3D cargo route. Coordinates are (x,z,height). Fixed platform centers are S(0,0,0), R(1,0,0), P(2,2,1), T(3,2,1), G(4,2,2), U(5,1,2), V(3,0,1), W(4,0,2), E(6,0,2). Choose exactly FOUR distinct additional platforms from a(2,0,1), b(1,1,1), c(2,1,3), d(1,2,1), e(3,1,1), f(4,1,1), g(5,2,3), h(4,3,2), i(5,0,1), j(6,1,2), k(2,1,1), l(5,2,2), m(0,1,0), n(0,2,1), o(6,2,2). No two platforms may occupy one horizontal cell. Movement is bidirectional between centers exactly one horizontal Manhattan step apart and differing by at most one in height. No jumping. Start on S carrying cargo. Visiting P permanently powers G. G is impassable before power. Reach E in at most 12 moves. If G is removed, E must be unreachable from S by ANY route, even a long one. Every chosen platform needs 2 vertical units of clearance above its height. The only overhead beam has underside height 4.5 at (5,2). Keep the view from (0,0,1) to the beacon at (2,2,2) clear. Each added platform forms an opaque vertical column with half-width 0.4 along x and z from below up to height + 0.75 including the railing. Touching that column blocks the view. Fixed platforms are already cleared. Return only JSON with two strings: tiles (four lowercase IDs), path (concatenated case-sensitive IDs including S and E, no spaces, revisits allowed).",
+        "answer": "{\n  \"tiles\": [\"r\", \"v\", \"e\", \"j\"],\n  \"path\": \"sreuj\"\n}",
+        "start": "2026-12-20T18:39:16.954Z",
+        "finish": "2026-12-20T18:39:17.8240989Z",
+        "model": "mannix/llama3.1-8b-abliterated:q5_K_M",
+        "reason": "stop",
+        "inputTokens": 827,
+        "outputTokens": 28
+      }
+    ]
+  }
+}

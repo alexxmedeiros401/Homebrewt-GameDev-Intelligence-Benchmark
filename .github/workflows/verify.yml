@@ -17,3 +17,5 @@ jobs:
         run: node check.cjs
       - name: Check the interactive replay and CSV against the records
         run: node build.cjs --check
+      - name: Regrade all four challenge records and verify the frozen protocol
+        run: node challenge/verify.cjs

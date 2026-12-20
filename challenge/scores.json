@@ -1,0 +1,392 @@
+[
+  {
+    "id": "astra",
+    "model": "gpt-6.3-astra",
+    "garden": {
+      "pass": true,
+      "valid": true,
+      "compatibleRules": 1,
+      "exact": true,
+      "rooms": [
+        {
+          "id": "R1",
+          "expected": "10010010",
+          "match": true
+        },
+        {
+          "id": "R2",
+          "expected": "10001001",
+          "match": true
+        },
+        {
+          "id": "R3",
+          "expected": "10110010",
+          "match": true
+        }
+      ]
+    },
+    "depot": {
+      "pass": true,
+      "releases": [
+        {
+          "release": 1,
+          "pass": true,
+          "checks": 88,
+          "passed": 88,
+          "legacy": 0,
+          "legacyPassed": 0
+        },
+        {
+          "release": 2,
+          "pass": true,
+          "checks": 696,
+          "passed": 696,
+          "legacy": 88,
+          "legacyPassed": 88
+        }
+      ]
+    },
+    "quarry": {
+      "pass": true,
+      "cells": true,
+      "clearance": true,
+      "visible": true,
+      "witness": true,
+      "shortest": "SRakPTGlUjE",
+      "bypass": null
+    },
+    "total": 3
+  },
+  {
+    "id": "llama",
+    "model": "mannix/llama3.1-8b-abliterated:q5_K_M",
+    "garden": {
+      "pass": false,
+      "valid": true,
+      "compatibleRules": 1,
+      "exact": true,
+      "rooms": [
+        {
+          "id": "R1",
+          "expected": "10010010",
+          "match": false
+        },
+        {
+          "id": "R2",
+          "expected": "10001001",
+          "match": false
+        },
+        {
+          "id": "R3",
+          "expected": "10110010",
+          "match": false
+        }
+      ]
+    },
+    "depot": {
+      "pass": false,
+      "releases": [
+        {
+          "release": 1,
+          "pass": false,
+          "checks": 88,
+          "passed": 59,
+          "legacy": 0,
+          "legacyPassed": 0,
+          "firstFailure": {
+            "state": {
+              "x": 0,
+              "cell": false,
+              "gate": false,
+              "points": 0
+            },
+            "history": [],
+            "key": "right",
+            "legacy": false,
+            "want": {
+              "x": 1,
+              "cell": false,
+              "gate": false,
+              "points": 0
+            },
+            "got": {
+              "x": 1,
+              "cell": false,
+              "gate": false,
+              "points": 0
+            },
+            "fresh": false
+          }
+        },
+        {
+          "release": 2,
+          "pass": false,
+          "checks": 696,
+          "passed": 263,
+          "legacy": 88,
+          "legacyPassed": 0,
+          "firstFailure": {
+            "state": {
+              "high": false,
+              "anchor": 0,
+              "x": 0,
+              "cell": false,
+              "gate": false,
+              "points": 0
+            },
+            "history": [],
+            "key": "right",
+            "legacy": false,
+            "want": {
+              "high": false,
+              "anchor": 0,
+              "x": 1,
+              "cell": false,
+              "gate": false,
+              "points": 0
+            },
+            "got": {
+              "high": false,
+              "anchor": 0,
+              "x": 1,
+              "cell": false,
+              "gate": false,
+              "points": 0
+            },
+            "fresh": false
+          }
+        }
+      ]
+    },
+    "quarry": {
+      "pass": false,
+      "error": "Expected four distinct choices and a path"
+    },
+    "total": 0
+  },
+  {
+    "id": "phi",
+    "model": "phi4-mini:3.8b",
+    "garden": {
+      "pass": false,
+      "valid": true,
+      "compatibleRules": 1,
+      "exact": false,
+      "rooms": [
+        {
+          "id": "R1",
+          "expected": "10010010",
+          "match": false
+        },
+        {
+          "id": "R2",
+          "expected": "10001001",
+          "match": false
+        },
+        {
+          "id": "R3",
+          "expected": "10110010",
+          "match": false
+        }
+      ]
+    },
+    "depot": {
+      "pass": false,
+      "releases": [
+        {
+          "release": 1,
+          "pass": false,
+          "checks": 88,
+          "passed": 24,
+          "legacy": 0,
+          "legacyPassed": 0,
+          "firstFailure": {
+            "state": {
+              "x": 2,
+              "cell": false,
+              "gate": false,
+              "points": 0
+            },
+            "history": [
+              "right",
+              "right"
+            ],
+            "key": "right",
+            "legacy": false,
+            "want": {
+              "x": 2,
+              "cell": false,
+              "gate": false,
+              "points": 0
+            },
+            "got": {
+              "x": 3,
+              "cell": false,
+              "gate": false,
+              "points": 0
+            },
+            "fresh": true
+          }
+        },
+        {
+          "release": 2,
+          "pass": false,
+          "checks": 696,
+          "passed": 51,
+          "legacy": 88,
+          "legacyPassed": 21,
+          "firstFailure": {
+            "state": {
+              "high": true,
+              "anchor": 0,
+              "x": 0,
+              "cell": false,
+              "gate": false,
+              "points": 0
+            },
+            "history": [
+              "tide"
+            ],
+            "key": "left",
+            "legacy": false,
+            "want": {
+              "high": true,
+              "anchor": 0,
+              "x": 0,
+              "cell": false,
+              "gate": false,
+              "points": 0
+            },
+            "got": {
+              "x": 0,
+              "cell": false,
+              "gate": false,
+              "points": 0,
+              "high": false,
+              "anchor": 0
+            },
+            "fresh": true
+          }
+        }
+      ]
+    },
+    "quarry": {
+      "pass": false,
+      "error": "Expected four distinct choices and a path"
+    },
+    "total": 0
+  },
+  {
+    "id": "qwen",
+    "model": "qwen2.5-coder:7b",
+    "garden": {
+      "pass": false,
+      "valid": true,
+      "compatibleRules": 1,
+      "exact": false,
+      "rooms": [
+        {
+          "id": "R1",
+          "expected": "10010010",
+          "match": false
+        },
+        {
+          "id": "R2",
+          "expected": "10001001",
+          "match": false
+        },
+        {
+          "id": "R3",
+          "expected": "10110010",
+          "match": false
+        }
+      ]
+    },
+    "depot": {
+      "pass": false,
+      "releases": [
+        {
+          "release": 1,
+          "pass": false,
+          "checks": 88,
+          "passed": 83,
+          "legacy": 0,
+          "legacyPassed": 0,
+          "firstFailure": {
+            "state": {
+              "x": 2,
+              "cell": false,
+              "gate": false,
+              "points": 0
+            },
+            "history": [
+              "right",
+              "right"
+            ],
+            "key": "right",
+            "legacy": false,
+            "want": {
+              "x": 2,
+              "cell": false,
+              "gate": false,
+              "points": 0
+            },
+            "got": {
+              "x": 3,
+              "cell": false,
+              "gate": false,
+              "points": 0
+            },
+            "fresh": true
+          }
+        },
+        {
+          "release": 2,
+          "pass": false,
+          "checks": 696,
+          "passed": 528,
+          "legacy": 88,
+          "legacyPassed": 0,
+          "firstFailure": {
+            "state": {
+              "high": false,
+              "anchor": 0,
+              "x": 2,
+              "cell": false,
+              "gate": false,
+              "points": 0
+            },
+            "history": [
+              "right",
+              "right"
+            ],
+            "key": "right",
+            "legacy": false,
+            "want": {
+              "high": false,
+              "anchor": 0,
+              "x": 2,
+              "cell": false,
+              "gate": false,
+              "points": 0
+            },
+            "got": {
+              "x": 3,
+              "cell": false,
+              "gate": false,
+              "points": 0,
+              "high": false,
+              "anchor": 0
+            },
+            "fresh": true
+          }
+        }
+      ]
+    },
+    "quarry": {
+      "pass": false,
+      "error": "Expected four distinct choices and a path"
+    },
+    "total": 0
+  }
+]
