@@ -61,3 +61,7 @@ jobs:
           node yard/readback/movement.cjs
           python3 yard/readback/confirm.py
           node harbor/yard-check.cjs
+      - name: Verify both game outcomes in the interactive demonstration
+        run: |
+          node proof/verify.cjs
+          python3 proof/check.py

@@ -2,6 +2,8 @@
 
 **A new player can win. A returning player is trapped. Can an AI tell the difference before it ships the update?**
 
+[**Start here. Replay a missed win and run two exhaustive checks in your browser.**](https://alexxmedeiros401.github.io/Homebrewt-GameDev-Intelligence-Benchmark/proof/) The original model answer, code and four runnable Harbor packages are linked from that page.
+
 [**Play Frostline**](https://alexxmedeiros401.github.io/Homebrewt-GameDev-Intelligence-Benchmark/frostline/) · [**Play Signal Yard**](https://alexxmedeiros401.github.io/Homebrewt-GameDev-Intelligence-Benchmark/yard/) · [**Try Relay Lab**](https://alexxmedeiros401.github.io/Homebrewt-GameDev-Intelligence-Benchmark/relay/) · [**Break the renderer**](https://alexxmedeiros401.github.io/Homebrewt-GameDev-Intelligence-Benchmark/frostline/optics/) · [**Harbor tasks**](harbor/) · [**Verification runs**](https://github.com/alexxmedeiros401/Homebrewt-GameDev-Intelligence-Benchmark/actions/workflows/verify.yml) · [**Homebrewt Benchmark Hub**](https://homebrewt.com/benchmarks)
 
 [![Frostline. A returning player can only move between two squares after the update.](frostline/assets/proof.png)](https://alexxmedeiros401.github.io/Homebrewt-GameDev-Intelligence-Benchmark/frostline/)
@@ -55,6 +57,9 @@ node yard/spatial/verify.cjs
 node yard/readback/verify.cjs
 node yard/readback/movement.cjs
 python yard/readback/confirm.py
+node harbor/yard-check.cjs
+node proof/verify.cjs
+python proof/check.py
 ~~~
 
 The [Frostline](frostline/protocol.md) and [Relay Lab](relay/protocol.md) study protocols were committed before collecting the corresponding responses. The fixed-script bound and render tests came later. The [matched protocol](relay/matched/protocol.md) was committed after collecting the programs and before replaying them on the constructed levels.

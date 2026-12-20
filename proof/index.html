@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>It read every tile. It missed the win. | Homebrewt GameDev Intelligence Benchmark</title>
+<meta name="description" content="Replay a frontier model's missed win. Try removing the key mechanic. Inspect the exact model answer, four Harbor packages and game update tests.">
+<link rel="canonical" href="https://alexxmedeiros401.github.io/Homebrewt-GameDev-Intelligence-Benchmark/proof/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Can an AI tell when a game is still winnable?">
+<meta property="og:image" content="https://alexxmedeiros401.github.io/Homebrewt-GameDev-Intelligence-Benchmark/yard/readback/images/kit3/B.png">
+<meta property="og:description" content="The model correctly read all 63 tiles. Watch the 20 moves it missed, then test the game with the gate locked.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="proof.css">
+</head>
+<body>
+<div class="night"><header class="wrap">
+<a class="brand" href="https://github.com/alexxmedeiros401/Homebrewt-GameDev-Intelligence-Benchmark"><b>H</b> Homebrewt</a>
+<nav aria-label="Evidence"><a href="#rule">Test the rule</a><a href="#studies">More tests</a><a href="https://github.com/alexxmedeiros401/Homebrewt-GameDev-Intelligence-Benchmark/tree/main/harbor">Harbor ↗</a></nav>
+</header></div>
+<main>
+<div class="night">
+<section class="wrap hero" aria-labelledby="lead">
+<div class="case">
+<div class="over">GameDev Intelligence Benchmark</div>
+<h1 id="lead">It read every tile.<br>It missed the<br><em>20-move win.</em></h1>
+<p>GPT-6.3 Astra in Codex mapped all 63 tiles, the worker and the crate correctly from this image. Then it said the player couldn’t finish.</p>
+<div class="actions"><button class="watch" id="watch" type="button" hidden>Watch 20 moves</button><a href="../yard/readback/">Explore all six positions ↗</a></div>
+<div class="answer"><span>Model answer</span><code>"win": false, "route": null</code><a href="https://github.com/alexxmedeiros401/Homebrewt-GameDev-Intelligence-Benchmark/blob/main/yard/readback/records/kit3-BDF.json" aria-label="Open the original response for position B">Original ↗</a></div>
+</div>
+<div class="stage">
+<div class="top"><span>Signal Yard &nbsp; / &nbsp; B</span><span id="mode">Original input</span></div>
+<div class="frame">
+<img id="input" src="../yard/readback/images/kit3/B.png" alt="The turquoise worker is standing on a switch beside the crate in the closed gate." width="720" height="640">
+<canvas id="game" width="720" height="640" hidden aria-label="Checker's route played in the model's game"></canvas>
+</div>
+<div class="controls" id="controls" hidden>
+<div class="desc"><output id="notice" for="timeline" aria-live="off">The worker starts on a switch.</output><span id="count">00 / 20</span></div>
+<div class="scrub"><button aria-label="Previous move" id="prev" type="button">←</button><input id="timeline" aria-label="Move in the winning route" type="range" min="0" max="20" value="0"><button aria-label="Next move" id="next" type="button">→</button></div>
+</div>
+<noscript><p>Enable JavaScript to replay, or <a href="https://github.com/alexxmedeiros401/Homebrewt-GameDev-Intelligence-Benchmark/tree/main/yard/readback">read the study</a>.</p></noscript>
+</div>
+</section>
+</div>
+<div class="wrap">
+<section id="rule">
+<div class="over">01 &nbsp; / &nbsp; Check the mechanic</div>
+<h2>Does the gate actually matter?</h2>
+<div class="pair">
+<div><p>The crate sits in a closed gate. Watch the worker step off the switch and back onto it. That opens the gate. After crossing, the worker needs the yellow stamp to make a delivery.</p>
+<p>The checker finds a shortest route. We replay it with the model’s own movement code from an earlier assignment and compare every step against the reference game.</p>
+<p><a href="../yard/spatial/?case=B&amp;kit=03">Play this exact position ↗</a> &nbsp; <a href="https://github.com/alexxmedeiros401/Homebrewt-GameDev-Intelligence-Benchmark/tree/main/proof">See the check ↗</a></p></div>
+<aside>
+<h3>Keep the gate shut.</h3>
+<p>Try every move from every reachable state with the gate working, then with it permanently locked. This is a new check of the rules. The model answered only for the original game.</p>
+<button id="test" type="button" hidden>Run both searches</button>
+<div id="results" role="status"></div>
+</aside>
+</div>
+</section>
+<section id="studies">
+<div class="over">02 &nbsp; / &nbsp; Other public tests</div>
+<h2>Can an AI ship the next release?</h2>
+<div class="cards">
+<a href="../frostline/"><img src="../frostline/assets/proof.png" fetchpriority="low" alt="Ice level and the save regression viewer" width="1360" height="930"><div><span>Frostline ↗</span><h3>Replay an old save.</h3><p>Patch 08 allows a fresh win and strands 4 of 21 eligible saves. Astra chose a safe patch but missed 08 in its direct review. With computation it caught both hazards.</p></div></a>
+<a href="../relay/#target"><img src="../relay/proof.png" fetchpriority="low" alt="Relay Lab and its test switches" width="1360" height="930"><div><span>Relay Lab ↗</span><h3>Swap two level edits.</h3><p>We constructed paired levels that need different fixes. Exchanging the layouts preserves a fresh win but strands a returning player. This is a deliberate check of the test.</p></div></a>
+<a href="../yard/"><img src="../yard/proof.png" fetchpriority="low" alt="Two releases of Signal Yard" width="1360" height="930"><div><span>Signal Yard ↗</span><h3>Play both releases.</h3><p>Astra wrote the rules and 2D art, then added a stamp. We supplied the host and replayed 4,694 synthetic saves across a browser restart. All remained winnable.</p></div></a>
+</div>
+</section>
+<section class="record">
+<div class="over">03 &nbsp; / &nbsp; Reproduction</div>
+<h2>What the evidence supports</h2>
+<div class="pair">
+<div><h3>One model family, six positions.</h3>
+<p>Five presentations of the same six selected states each scored 5/6. Different errors produced the same score. The response above viewed the images and ran no shell calculations. Its model family also helped design the tests.</p>
+<p><a href="https://github.com/alexxmedeiros401/Homebrewt-GameDev-Intelligence-Benchmark/tree/main/yard/readback">Prompts and answers ↗</a> &nbsp; <a href="https://github.com/alexxmedeiros401/Homebrewt-GameDev-Intelligence-Benchmark/tree/main/audit">Grader corrections ↗</a></p></div>
+<div><h3>Four local Harbor packages.</h3>
+<p>Each scored 1 with the reference answer and 0 on an empty submission. The original three-image answer scored 2/3. Changing only B’s verdict and route restored 3/3 in a diagnostic edit. Model calls happened outside Harbor.</p>
+<p><a href="https://github.com/alexxmedeiros401/Homebrewt-GameDev-Intelligence-Benchmark/tree/main/harbor#signal-yard">Replay the grade ↗</a> &nbsp; <a href="https://github.com/alexxmedeiros401/Homebrewt-GameDev-Intelligence-Benchmark/actions/workflows/verify.yml">Automated checks ↗</a></p></div>
+</div>
+</section>
+</div>
+</main>
+<footer><div class="wrap"><strong>Homebrewt</strong><span>Public demonstrations and close variants are excluded from future private testing.</span><a href="https://github.com/alexxmedeiros401/Homebrewt-GameDev-Intelligence-Benchmark">Repository ↗</a></div></footer>
+<script src="../yard/engine.js"></script>
+<script src="../yard/levels.js"></script>
+<script src="../yard/test-plan.js"></script>
+<script src="../yard/submitted.js"></script>
+<script src="../yard/spatial/rules.js"></script>
+<script src="../yard/readback/data.js"></script>
+<script src="../yard/spatial/art.js"></script>
+<script src="../frostline/assets/three.js"></script>
+<script src="../yard/spatial/render.js"></script>
+<script src="proof.js"></script>
+</body>
+</html>
