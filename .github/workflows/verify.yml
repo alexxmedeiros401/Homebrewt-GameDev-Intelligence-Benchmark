@@ -60,3 +60,4 @@ jobs:
           node yard/readback/verify.cjs
           node yard/readback/movement.cjs
           python3 yard/readback/confirm.py
+          node harbor/yard-check.cjs

@@ -1,14 +1,30 @@
-# Three public Harbor tasks
+# Four public Harbor tasks
 
 These runnable packages demonstrate local execution with separated grading. The entire repository is public. No entry in this directory is eligible for a private test.
 
 | Task | What the verifier checks | Oracle | Empty | Reviewed submissions |
 |---|---|---:|---:|---|
+| [Signal Yard](tasks/yard-readback/) | Recover three 3D game states, decide if each can finish and supply a route | 1 | 0 | [Original answer scored 2/3](yard-validation.json) |
 | [Relay Match](tasks/relay-match/) | One consistent playtesting policy over 576 wirings and 64 matching game updates | 1 | 0 | [All three pairs scored 1](../relay/matched/harbor-validation.json) |
 | [Frostline](tasks/frostline/) | Ship a safe edit and identify all dangerous choices on 72 maps | 1 | 0 | [All three programs scored 1](frostline-validation.json) |
 | [Tide Depot](tasks/tide-depot/) | Two linked controller releases and save migration | 1 | 0 | [Controls only](validation.json) |
 
-We used Harbor 0.30.0 with Docker Engine 29.9.3 locally. The [manifest](dataset.toml) pins task digests from trial locks. The model answered outside Harbor. For each replay the adapter checks reviewed program hashes and uploads the recorded code to the participant container. The separate verifier reads only the resulting submission data. There are no model credentials or live inference calls in the replays. No Kaggle-hosted trial is claimed.
+We used Harbor 0.30.0 with Docker Engine 29.9.3 locally. The [manifest](dataset.toml) pins task digests from trial locks. The model answered outside Harbor. Each replay adapter checks hashes and uploads reviewed code or answer data to the participant container. The separate verifier reads only submission data. Replays use no model credentials or live inference calls. No Kaggle-hosted trial is claimed.
+
+## Signal Yard
+
+[Watch the 20 moves](https://alexxmedeiros401.github.io/Homebrewt-GameDev-Intelligence-Benchmark/yard/readback/) or run <code>node harbor/yard-check.cjs</code> at the repository root. A model correctly identified all 63 tiles and both actors in screenshot B. It said the player could never finish. The verifier can show a 20-move win from that exact state.
+
+This package covers **one task with three positions** from the [original screenshot study](../yard/readback/). The three images and rules match the kit 3 B/D/F prompt. The only output is a JSON file in place of a chat reply. Each position earns one third for an exact reading, a correct winnability decision and a valid route or justified dead end. No route has to be optimal. A search enumerates the game states, and the verifier plays submitted routes.
+
+| Local execution | Correct positions | Interpretation |
+|---|---:|---|
+| Reference solution | 3/3 | A complete answer passes. |
+| Empty workspace answer | 0/3 | The starter file earns nothing. |
+| [Frozen answer](../yard/readback/records/kit3-BDF.json) | 2/3 | Byte-for-byte replay. Only B fails. |
+| Controlled edit | 3/3 | Keep all maps and actors. Substitute only B’s verdict and route from the [same board in kit 1](../yard/readback/records/kit1-BDF.json). |
+
+The edit isolates what would fix the grade. It is a diagnostic control and adds no model success. The [four reports](yard-validation.json) include the answer hashes and each component score. The [check](yard-check.cjs) compares the image bytes, rules, positions, original item scores and altered answers. The twelve-calculation allowance is a participant instruction. This replay does not enforce a live model tool budget.
 
 ## Run the new tasks
 
@@ -16,6 +32,10 @@ Run the following sequentially from this directory with Harbor and Docker instal
 
 ~~~sh
 export PYTHONPATH="$PWD"
+harbor run --path tasks/yard-readback --agent oracle
+harbor run --path tasks/yard-readback --agent nop
+harbor run --path tasks/yard-readback --agent yard_replay:Recorded
+harbor run --path tasks/yard-readback --agent yard_replay:RouteControl
 harbor run --path tasks/relay-match --agent oracle
 harbor run --path tasks/relay-match --agent nop
 harbor run --path tasks/relay-match --agent relay_replay:Pair1

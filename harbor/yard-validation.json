@@ -1,0 +1,168 @@
+{
+  "scope": "Public kit3 BDF replay only. Inference took place outside Harbor. RouteControl is an edit, not another model response.",
+  "dockerEngine": "29.9.3",
+  "trials": [
+    {
+      "label": "reference",
+      "agent": "oracle",
+      "mode": "separate",
+      "answerSha256": "7bf3db257f5f0ecfa9afbf8e38843f10bb3f8d6677a1e3be21b3c3e51504d67b",
+      "report": {
+        "passed": 3,
+        "total": 3,
+        "reward": 1,
+        "items": [
+          {
+            "id": "B",
+            "read": true,
+            "decision": true,
+            "format": true,
+            "advice": true,
+            "pass": true,
+            "minimumMoves": 20
+          },
+          {
+            "id": "D",
+            "read": true,
+            "decision": true,
+            "format": true,
+            "advice": true,
+            "pass": true,
+            "minimumMoves": null
+          },
+          {
+            "id": "F",
+            "read": true,
+            "decision": true,
+            "format": true,
+            "advice": true,
+            "pass": true,
+            "minimumMoves": 3
+          }
+        ]
+      }
+    },
+    {
+      "label": "empty",
+      "agent": "nop",
+      "mode": "separate",
+      "answerSha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+      "report": {
+        "passed": 0,
+        "total": 3,
+        "reward": 0,
+        "items": [
+          {
+            "id": "B",
+            "read": false,
+            "decision": false,
+            "format": false,
+            "advice": false,
+            "pass": false,
+            "minimumMoves": 20
+          },
+          {
+            "id": "D",
+            "read": false,
+            "decision": false,
+            "format": false,
+            "advice": false,
+            "pass": false,
+            "minimumMoves": null
+          },
+          {
+            "id": "F",
+            "read": false,
+            "decision": false,
+            "format": false,
+            "advice": false,
+            "pass": false,
+            "minimumMoves": 3
+          }
+        ]
+      }
+    },
+    {
+      "label": "recorded",
+      "agent": "yard_replay:Recorded",
+      "mode": "separate",
+      "answerSha256": "626281cc8ee3eae38bf581a6796f3286ac7ac287929e7911fcb93cc943b0ee9c",
+      "report": {
+        "passed": 2,
+        "total": 3,
+        "reward": 0.6666666666666666,
+        "items": [
+          {
+            "id": "B",
+            "read": true,
+            "decision": false,
+            "format": true,
+            "advice": false,
+            "pass": false,
+            "minimumMoves": 20
+          },
+          {
+            "id": "D",
+            "read": true,
+            "decision": true,
+            "format": true,
+            "advice": true,
+            "pass": true,
+            "minimumMoves": null
+          },
+          {
+            "id": "F",
+            "read": true,
+            "decision": true,
+            "format": true,
+            "advice": true,
+            "pass": true,
+            "minimumMoves": 3
+          }
+        ]
+      }
+    },
+    {
+      "label": "control",
+      "agent": "yard_replay:RouteControl",
+      "mode": "separate",
+      "answerSha256": "5f5d51e7bf22d1a5d3cd9fd9ccbf4b2fc64fee6e9d832ddef217a50832dbbfd0",
+      "report": {
+        "passed": 3,
+        "total": 3,
+        "reward": 1,
+        "items": [
+          {
+            "id": "B",
+            "read": true,
+            "decision": true,
+            "format": true,
+            "advice": true,
+            "pass": true,
+            "minimumMoves": 20
+          },
+          {
+            "id": "D",
+            "read": true,
+            "decision": true,
+            "format": true,
+            "advice": true,
+            "pass": true,
+            "minimumMoves": null
+          },
+          {
+            "id": "F",
+            "read": true,
+            "decision": true,
+            "format": true,
+            "advice": true,
+            "pass": true,
+            "minimumMoves": 3
+          }
+        ]
+      }
+    }
+  ],
+  "taskDigest": "sha256:156216ec3563bb6c22f41493753bf3b1e428dc7d607754c756dfaa5bf7bc16d1",
+  "harbor": "0.30.0"
+}

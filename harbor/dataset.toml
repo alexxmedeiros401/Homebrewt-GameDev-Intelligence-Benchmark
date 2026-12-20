@@ -1,6 +1,6 @@
 [dataset]
 name = "homebrewt/game-development"
-version = "0.2.0"
+version = "0.3.0"
 description = "Public two-release games and regression tests from the Homebrewt GameDev Intelligence Benchmark."
 keywords = ["game-development", "save-migration"]
 
@@ -18,3 +18,7 @@ digest = "sha256:70353195299a800ae8f180fd02860d2ba5448d275f5540c596a1451e0465849
 [[tasks]]
 name = "homebrewt/relay-match"
 digest = "sha256:041abdd2d61b4794cc5810febb8696a088745b9e7e0d37febc0c4fc52e9ba280"
+
+[[tasks]]
+name = "homebrewt/yard-readback"
+digest = "sha256:156216ec3563bb6c22f41493753bf3b1e428dc7d607754c756dfaa5bf7bc16d1"

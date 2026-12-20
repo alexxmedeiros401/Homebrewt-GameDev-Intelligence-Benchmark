@@ -46,7 +46,10 @@ Use Node 22+ and Python 3.10+ from the root of this repository. These commands u
 node yard/readback/verify.cjs
 node yard/readback/movement.cjs
 python yard/readback/confirm.py
+node harbor/yard-check.cjs
 ~~~
+
+The [local Harbor replay](../../harbor/#signal-yard) regrades the original kit 3 response for B, D and F. It contributes no new model responses. The verifier also accepts a different legal route and rejects altered state, incorrect advice and malformed answers.
 
 For optional fresh captures, use Chrome with WebGL and Playwright Core and supply a new output folder to `node yard/readback/capture.cjs`. Set YARD_PLAYWRIGHT to the module path if needed. GPU and browser differences can change individual pixels. The hashed PNGs are the original test input.
 
