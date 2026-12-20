@@ -53,3 +53,5 @@ jobs:
           node yard/cold-check.cjs
       - name: Regrade the screenshot and level data responses
         run: node frostline/screen/verify.cjs
+      - name: Check all 3D art submissions, geometry and saved visibility passes
+        run: node yard/spatial/verify.cjs

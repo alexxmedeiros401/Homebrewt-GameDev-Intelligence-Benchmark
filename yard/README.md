@@ -8,6 +8,8 @@ Can a coding agent change its own game and keep players' progress intact? We ran
 
 ## Try to break one save
 
+You can also [play the second release in 3D](https://alexxmedeiros401.github.io/Homebrewt-GameDev-Intelligence-Benchmark/yard/spatial/) and [inspect the three model-made art kits](spatial/). That follow-up is scored separately.
+
 Choose **Try a bad stamp location**. This loads a reachable old save. The crate blocks access to the stamp on tile 47. The player cannot pick it up and cannot finish. Restore the model's choice and select **Watch delivery**. The same position can now finish in 14 moves. The verifier finds the route. The submitted code executes each step and draws the scene.
 
 | Depot 01 | Shortest new game | Previously winnable saves still winnable |

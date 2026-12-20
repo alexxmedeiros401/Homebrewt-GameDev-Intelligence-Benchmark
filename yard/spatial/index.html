@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Signal Yard in 3D · Homebrewt</title>
+<link rel="canonical" href="https://alexxmedeiros401.github.io/Homebrewt-GameDev-Intelligence-Benchmark/yard/spatial/">
+<link rel="icon" href="data:,">
+<meta name="description" content="Play a model-written freight puzzle in three different 3D art kits. Inspect all three responses and the visibility and collision checks.">
+<link rel="stylesheet" href="yard.css">
+</head>
+<body>
+<header><a href="../../" class="brand"><i></i> HOMEBREWT</a><nav><a href="../">2D game</a><a href="../../frostline/">Frostline</a><a href="https://github.com/alexxmedeiros401/Homebrewt-GameDev-Intelligence-Benchmark/tree/main/yard/spatial">Study ↗</a></nav></header>
+<main>
+<div class="head"><div><div class="tag">SIGNAL YARD &nbsp; / &nbsp; 3D ART TEST</div><h1>Can you see the rule?</h1></div><p>Three answers to the same art brief. Switch kits without moving a piece. Each uses the model’s original boxes, colors and positions.</p></div>
+<div class="layout">
+<section class="board" aria-label="Playable game">
+<div class="hud"><div><span class="lamp" id="lamp"></span><b id="gate">Gate</b></div><span id="stamp">Stamp</span><span><b id="length">0</b> moves</span><button id="rotate" aria-label="Switch to opposite camera">View A ⇄</button></div>
+<div class="stage"><canvas width="720" height="640" aria-label="3D freight depot with turquoise worker, orange crate, pink delivery bay and yellow stamp"></canvas>
+<p id="unsupported" hidden>3D is unavailable in this browser. <a href="../">Play in 2D</a> or <a href="https://github.com/alexxmedeiros401/Homebrewt-GameDev-Intelligence-Benchmark/tree/main/yard/spatial">open the recorded results</a>.</p>
+<div class="pad" aria-label="Move the worker">
+<button data-m="U" aria-label="Up">↑</button><button data-m="L" aria-label="Left">←</button><button data-m="D" aria-label="Down">↓</button><button data-m="R" aria-label="Right">→</button>
+</div>
+<div class="legend"><span style="--c:#70e7ff">Worker</span><span style="--c:#ffa63c">Crate</span><span style="--c:#e769ff">Bay</span><span style="--c:#fff2a6">Stamp</span></div></div>
+<div class="tools"><button id="watch" class="hot">▶ Watch solution</button><button id="undo">Undo</button><button id="reset">Reset</button><select id="depot" aria-label="Choose depot"><option value="0">Depot 1</option><option value="1">Depot 2</option><option value="2">Depot 3</option><option value="3">Depot 4</option><option value="4">Depot 5</option></select></div>
+</section>
+<aside>
+<div class="card">
+<div class="tag">01 &nbsp; / &nbsp; WHAT TO LOOK FOR</div><h2 id="label">Closed around a crate</h2><p id="focus" aria-live="polite"></p>
+<div class="samples"><button id="closed">Closed gate</button><button id="fresh">New game</button><button id="mask" aria-pressed="false">Show cue test</button><button id="inspect" hidden>Inspect failure</button></div>
+<p id="reading" hidden></p>
+</div>
+<div class="card">
+<div class="tag">02 &nbsp; / &nbsp; SELECT A MODEL RESPONSE</div><div class="kits" id="kits"></div>
+<div id="detail" aria-live="polite"></div>
+<div class="evidence"><a id="raw" href="#">Raw answer ↗</a><a href="https://github.com/alexxmedeiros401/Homebrewt-GameDev-Intelligence-Benchmark/blob/main/yard/spatial/brief.cjs">Exact brief ↗</a></div>
+</div>
+</aside></div>
+<section class="notes">
+<div><h3>How to play</h3><p>Use the arrow keys or the on-screen pad. Step on a violet switch to light it, or a lime switch to turn it off. Exactly one lit switch opens the gate. Pick up the yellow stamp before pushing the orange crate onto the pink bay. The verifier supplies the winning moves.</p></div>
+<div><h3>Who built what?</h3><p>GPT-6.3 Astra in Codex designed all twelve 3D parts per kit from text. Another response wrote the movement and update logic. Homebrewt supplied the boards, renderer, rule-to-object mapping, camera, input and verifier. No one rated the artwork.</p></div>
+<div><h3>What counts as a pass?</h3><p>We check shape requirements and actor intersections across 19,251 states. We also test for 36 exposed pixels per cue on 786 sampled positions from two views. The pixel test counts surfaces tagged by object in a separate pass. It cannot tell us what a player understands.</p></div>
+</section>
+<footer>HOMEBREWT &nbsp; / &nbsp; PUBLIC DEVELOPMENT CASE <a href="https://github.com/alexxmedeiros401/Homebrewt-GameDev-Intelligence-Benchmark/tree/main/yard/spatial">Methods, controls and measurements ↗</a></footer>
+</main>
+<script src="../../frostline/assets/three.js"></script>
+<script src="../levels.js"></script><script src="../engine.js"></script><script src="../test-plan.js"></script><script src="../submitted.js"></script>
+<script src="rules.js"></script><script src="art.js"></script><script src="render.js"></script><script src="play.js"></script>
+</body></html>

@@ -14,11 +14,13 @@ Homebrewt tests whether AI systems can learn unfamiliar game rules, implement th
 2. **Change the experiment.** In [Relay Lab](https://alexxmedeiros401.github.io/Homebrewt-GameDev-Intelligence-Benchmark/relay/), select **Let it adapt**. The best three visits fixed in advance distinguish 544 of 576 possible machines. Three submitted adaptive policies each distinguish all 576. [Two exhaustive calculations](relay/) establish the fixed limit for this game.
 3. **Swap the fences.** In [the matched test](https://alexxmedeiros401.github.io/Homebrewt-GameDev-Intelligence-Benchmark/relay/#target), both machine settings use the same level. Each needs a different patch. Exchange the submitted fences. A new player can still finish, but a returning save breaks. This is a deliberate verifier test.
 4. **Play code the model wrote.** [Signal Yard](https://alexxmedeiros401.github.io/Homebrewt-GameDev-Intelligence-Benchmark/yard/) runs both submitted releases, including the Canvas art. Load an old save, install the update, then try a bad stamp location. Moving the stamp can strand 208 of the first board's 1,419 eligible saves.
+5. **See the pixels the verifier sees.** In [Signal Yard 3D](https://alexxmedeiros401.github.io/Homebrewt-GameDev-Intelligence-Benchmark/yard/spatial/), a gate has closed around a crate. Switch among the model’s three designs. Choose **Show cue test** to measure which signals are visible in the scene.
 
 ## What the data show
 
 | Question | Result and evidence |
 |---|---|
+| Can the model design 3D parts that work together? | [All three Astra kits](yard/spatial/) passed geometry checks across 19,251 reachable states and visibility checks on 1,572 views each. One text brief, twelve shapes per answer, a supplied renderer and no human ratings. |
 | Can a model review an update directly from a screenshot? | [Astra received 12 game images and, separately, 12 exact level descriptions](frostline/screen/). It reconstructed all boards, made all 12 decisions correctly in each condition and gave valid winning routes. The full board was visible and computation was allowed. |
 | Can the agent implement two playable releases? | [One two-part Astra assignment](yard/) passed five boards, including four absent from the prompts. All 4,694 eligible saves remained winnable. The grader compared 115,912 state transitions and checked cue placement on 1,142 frames. |
 | How often does a fresh win hide damage in our generated levels? | [156 of 744 fresh-winning edits](frostline/patches.csv) broke an eligible old save. We checked 3,240 edits on 72 levels. These counts describe generated choices, not model or real-world failure rates. |
@@ -43,6 +45,7 @@ node yard/bundle.cjs
 node yard/demo-check.cjs
 node yard/cold-check.cjs
 node frostline/screen/verify.cjs
+node yard/spatial/verify.cjs
 ~~~
 
 The [Frostline](frostline/protocol.md) and [Relay Lab](relay/protocol.md) study protocols were committed before collecting the corresponding responses. The fixed-script bound and render tests came later. The [matched protocol](relay/matched/protocol.md) was committed after collecting the programs and before replaying them on the constructed levels.
@@ -56,7 +59,7 @@ The [Frostline](frostline/protocol.md) and [Relay Lab](relay/protocol.md) study 
 | [Three Harbor packages](harbor/) | Local reference and no-op controls gave 1 and 0 for each. Frostline and Relay Match also replayed reviewed model programs. The inference happened outside Harbor. |
 | [Audit and correction](audit/) | A missed valid route and an incomplete controller menu are documented. No historical verdict changed. |
 
-These public examples and close derivatives are excluded from any future private test. The same model family contributed to task design and evaluation. The screenshot experiment supplied images. Other inputs were text and code. Homebrewt supplied the game kits and, except in Signal Yard, the renderers. The studies show what the verifiers can detect and where one model configuration already reaches the ceiling. They give no general model ranking, independent human validation or Kaggle-hosted score.
+These public examples and close derivatives are excluded from any future private test. The same model family contributed to task design and evaluation. The screenshot experiment supplied images. Other inputs were text and code. Homebrewt supplied the game kits and 3D renderers. Signal Yard includes model-written 2D drawing code and three model-designed 3D art kits. The studies show what the verifiers can detect and where one model configuration already reaches the ceiling. They give no general model ranking, independent human validation or Kaggle-hosted score.
 
 ## First three model tests
 

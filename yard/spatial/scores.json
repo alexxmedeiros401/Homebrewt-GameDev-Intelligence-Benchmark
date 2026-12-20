@@ -1,0 +1,269 @@
+{
+  "checks": {
+    "blocked": 480,
+    "stamp": 274
+  },
+  "durations": [
+    102955,
+    99774,
+    106047
+  ],
+  "controls": [
+    {
+      "name": "ring",
+      "geometry": {
+        "faults": [],
+        "tested": 19251,
+        "shutOnCrate": 480,
+        "shared": {
+          "worker+aOn": 391,
+          "worker+aOff": 391,
+          "worker+gateOpen": 390,
+          "crate+gateOpen": 480,
+          "crate+gateOccupied": 480,
+          "worker+bOn": 376,
+          "crate+aOff": 358,
+          "crate+aOn": 358,
+          "worker+bOff": 376,
+          "worker+bay": 636,
+          "worker+stamp": 184,
+          "crate+bOff": 388,
+          "crate+bOn": 388,
+          "crate+bay": 16,
+          "crate+stamp": 90
+        },
+        "colliding": 0,
+        "first": null,
+        "overlaps": [],
+        "pass": true
+      },
+      "visual": {
+        "views": 1572,
+        "observations": 66628,
+        "low": 660,
+        "badViews": 0,
+        "misses": {},
+        "firsts": {},
+        "pass": true
+      },
+      "chrome": "159.0.8154.108",
+      "pass": true
+    },
+    {
+      "name": "solid",
+      "geometry": {
+        "faults": [],
+        "tested": 19251,
+        "shutOnCrate": 480,
+        "shared": {
+          "worker+aOn": 391,
+          "worker+aOff": 391,
+          "worker+gateOpen": 390,
+          "crate+gateOpen": 480,
+          "crate+gateOccupied": 480,
+          "worker+bOn": 376,
+          "crate+aOff": 358,
+          "crate+aOn": 358,
+          "worker+bOff": 376,
+          "worker+bay": 636,
+          "worker+stamp": 184,
+          "crate+bOff": 388,
+          "crate+bOn": 388,
+          "crate+bay": 16,
+          "crate+stamp": 90
+        },
+        "colliding": 0,
+        "first": null,
+        "overlaps": [],
+        "pass": true
+      },
+      "visual": {
+        "views": 1572,
+        "observations": 66628,
+        "low": 592,
+        "badViews": 0,
+        "misses": {},
+        "firsts": {},
+        "pass": true
+      },
+      "chrome": "159.0.8154.108",
+      "pass": true
+    },
+    {
+      "name": "buried",
+      "geometry": {
+        "faults": [],
+        "tested": 19251,
+        "shutOnCrate": 480,
+        "shared": {
+          "worker+aOn": 391,
+          "worker+aOff": 391,
+          "worker+gateOpen": 390,
+          "crate+gateOpen": 480,
+          "crate+gateOccupied": 480,
+          "worker+bOn": 376,
+          "crate+aOff": 358,
+          "crate+aOn": 358,
+          "worker+bOff": 376,
+          "worker+bay": 636,
+          "worker+stamp": 184,
+          "crate+bOff": 388,
+          "crate+bOn": 388,
+          "crate+bay": 16,
+          "crate+stamp": 90
+        },
+        "colliding": 0,
+        "first": null,
+        "overlaps": [],
+        "pass": true
+      },
+      "visual": {
+        "views": 1572,
+        "observations": 66628,
+        "low": 0,
+        "badViews": 1572,
+        "misses": {
+          "worker": 1572
+        },
+        "firsts": {
+          "worker": {
+            "level": 1,
+            "id": 2029,
+            "view": 0,
+            "tile": 13,
+            "pixels": 0,
+            "partners": []
+          }
+        },
+        "pass": false
+      },
+      "chrome": "159.0.8154.108",
+      "pass": false
+    }
+  ],
+  "results": [
+    {
+      "name": "01",
+      "geometry": {
+        "faults": [],
+        "tested": 19251,
+        "shutOnCrate": 480,
+        "shared": {
+          "worker+aOn": 391,
+          "worker+aOff": 391,
+          "worker+gateOpen": 390,
+          "crate+gateOpen": 480,
+          "crate+gateOccupied": 480,
+          "worker+bOn": 376,
+          "crate+aOff": 358,
+          "crate+aOn": 358,
+          "worker+bOff": 376,
+          "worker+bay": 636,
+          "worker+stamp": 184,
+          "crate+bOff": 388,
+          "crate+bOn": 388,
+          "crate+bay": 16,
+          "crate+stamp": 90
+        },
+        "colliding": 0,
+        "first": null,
+        "overlaps": [],
+        "pass": true
+      },
+      "visual": {
+        "views": 1572,
+        "observations": 66628,
+        "low": 75,
+        "badViews": 0,
+        "misses": {},
+        "firsts": {},
+        "pass": true
+      },
+      "chrome": "159.0.8154.108",
+      "pass": true,
+      "protocol": true
+    },
+    {
+      "name": "02",
+      "geometry": {
+        "faults": [],
+        "tested": 19251,
+        "shutOnCrate": 480,
+        "shared": {
+          "worker+aOn": 391,
+          "worker+aOff": 391,
+          "worker+gateOpen": 390,
+          "crate+gateOpen": 480,
+          "crate+gateOccupied": 480,
+          "worker+bOn": 376,
+          "crate+aOff": 358,
+          "crate+aOn": 358,
+          "worker+bOff": 376,
+          "worker+bay": 636,
+          "worker+stamp": 184,
+          "crate+bOff": 388,
+          "crate+bOn": 388,
+          "crate+bay": 16,
+          "crate+stamp": 90
+        },
+        "colliding": 0,
+        "first": null,
+        "overlaps": [],
+        "pass": true
+      },
+      "visual": {
+        "views": 1572,
+        "observations": 66628,
+        "low": 142,
+        "badViews": 0,
+        "misses": {},
+        "firsts": {},
+        "pass": true
+      },
+      "chrome": "159.0.8154.108",
+      "pass": true,
+      "protocol": true
+    },
+    {
+      "name": "03",
+      "geometry": {
+        "faults": [],
+        "tested": 19251,
+        "shutOnCrate": 480,
+        "shared": {
+          "worker+aOn": 391,
+          "worker+aOff": 391,
+          "worker+gateOpen": 390,
+          "crate+gateOpen": 480,
+          "crate+gateOccupied": 480,
+          "worker+bOn": 376,
+          "crate+aOff": 358,
+          "crate+aOn": 358,
+          "worker+bOff": 376,
+          "worker+bay": 636,
+          "worker+stamp": 184,
+          "crate+bOff": 388,
+          "crate+bOn": 388,
+          "crate+bay": 16,
+          "crate+stamp": 90
+        },
+        "colliding": 0,
+        "first": null,
+        "overlaps": [],
+        "pass": true
+      },
+      "visual": {
+        "views": 1572,
+        "observations": 66628,
+        "low": 400,
+        "badViews": 0,
+        "misses": {},
+        "firsts": {},
+        "pass": true
+      },
+      "chrome": "159.0.8154.108",
+      "pass": true,
+      "protocol": true
+    }
+  ]
+}
