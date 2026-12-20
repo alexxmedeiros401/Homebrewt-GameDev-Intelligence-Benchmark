@@ -1,17 +1,54 @@
 # Homebrewt GameDev Intelligence Benchmark
 
-Can an AI discover a rule, implement it in a new game and design a level where a player actually needs it? These runnable prototypes test different parts of that question.
+**A new player can win. A returning player is trapped. Can an AI tell the difference before it ships the update?**
 
-**Start with [Night Ferry](https://alexxmedeiros401.github.io/Homebrewt-GameDev-Intelligence-Benchmark/ferry/).** Replay a crossing, disable the ferry and switch from cargo to staff. The player can walk under a beam that blocks a loaded trolley. The model supplied the controller logic and level configuration. Homebrewt supplied the game kit and renderer.
+[**Play Frostline**](https://alexxmedeiros401.github.io/Homebrewt-GameDev-Intelligence-Benchmark/frostline/) &nbsp; · &nbsp; [**Try Relay Lab**](https://alexxmedeiros401.github.io/Homebrewt-GameDev-Intelligence-Benchmark/relay/) &nbsp; · &nbsp; [**Break the renderer**](https://alexxmedeiros401.github.io/Homebrewt-GameDev-Intelligence-Benchmark/frostline/optics/) &nbsp; · &nbsp; [**Harbor tasks**](harbor/) &nbsp; · &nbsp; [**Verification runs**](https://github.com/alexxmedeiros401/Homebrewt-GameDev-Intelligence-Benchmark/actions/workflows/verify.yml)
+
+[![Frostline. A returning player can only move between two squares after the update.](frostline/assets/proof.png)](https://alexxmedeiros401.github.io/Homebrewt-GameDev-Intelligence-Benchmark/frostline/)
+
+Homebrewt tests whether AI systems can learn unfamiliar game rules, implement them in a different game and change the level without breaking what worked. We publish the model's answers, executable rules, controls, grading corrections and failures.
+
+## A one-minute review
+
+1. **Watch the missed regression.** [Frostline](https://alexxmedeiros401.github.io/Homebrewt-GameDev-Intelligence-Benchmark/frostline/) opens on patch 08. Compare a new game to a returning save. Move one fence and every eligible save works. GPT-6.3 Astra chose the good patch both times, but [direct review](frostline/records/direct-8-193.json) missed 08. [With computation](frostline/records/compute-8-193.json) it flagged the defect.
+2. **Change the experiment.** In [Relay Lab](https://alexxmedeiros401.github.io/Homebrewt-GameDev-Intelligence-Benchmark/relay/), select **Let it adapt**. The best three visits fixed in advance distinguish 544 of 576 possible machines. Three submitted adaptive policies each distinguish all 576. [Two exhaustive calculations](relay/) establish the fixed limit for this game.
+3. **Swap the fences.** In [the matched test](https://alexxmedeiros401.github.io/Homebrewt-GameDev-Intelligence-Benchmark/relay/#target), both machine settings use the same level. Each needs a different patch. Exchange the submitted fences. A new player can still finish, but a returning save breaks. This is a deliberate verifier test.
+
+## What the data show
+
+| Question | Result and evidence |
+|---|---|
+| How often does a fresh win hide damage in our generated levels? | [156 of 744 fresh-winning edits](frostline/patches.csv) broke an eligible old save. We checked 3,240 edits on 72 levels. These counts describe generated choices, not model or real-world failure rates. |
+| Did a frontier configuration catch every defect? | [GPT-6.3 Astra in Codex](frostline/) selected safe updates on all 12 review maps in both settings. It got 9 exact reviews directly and 12 with computation allowed. Three local comparison configurations made 12 unsafe selections in 36 attempts. Tools and output formats differed. |
+| Is the layout decision sensitive to what was learned? | [Our first design allowed a shortcut](relay/matched/). We replaced it in a separate test with 32 matched levels. Each recorded program pair passed all 64 variants. Swapping their layouts preserved 64 fresh wins but zero fully compatible updates. This negative control was chosen by construction. |
+| Can we catch mismatches between the picture and game rules? | [Rendered checks](frostline/optics/) passed 72 reference scenes and detected six seeded faults at each of two image sizes. They test pixels, geometry and collisions. They do not measure beauty or player comprehension. |
+
+### Run locally
+
+Use Node.js 22 or newer in the repository root. These checks use final answers as data and need no model access. The render audit reads saved measurements. Open the [WebGL checker](https://alexxmedeiros401.github.io/Homebrewt-GameDev-Intelligence-Benchmark/frostline/optics/) for fresh pixel measurements.
+
+~~~sh
+node frostline/evidence.cjs
+node frostline/harbor-check.cjs
+node frostline/optics/audit.cjs
+node relay/verify.cjs
+node relay/ceiling.cjs
+node relay/check-ceiling.cjs
+node relay/matched/verify.cjs
+~~~
+
+The [Frostline](frostline/protocol.md) and [Relay Lab](relay/protocol.md) study protocols were committed before collecting the corresponding responses. The fixed-script bound and render tests came later. The [matched protocol](relay/matched/protocol.md) was committed after collecting the programs and before replaying them on the constructed levels.
+
+## Earlier work and packaging
 
 | Evidence | What a reviewer can verify |
 |---|---|
 | [Night Ferry experiment](ferry/) | GPT-6.3 Astra passed the linked discovery, build and storm update across all three variants. All nine builds passed, so the assistance conditions showed no separation. |
 | [Dock Repair replay](https://alexxmedeiros401.github.io/Homebrewt-GameDev-Intelligence-Benchmark/repair/) | Astra made three correct repairs. Two responses met the exact replay contract. The last sent one command after delivery. [Pre-run record](https://github.com/alexxmedeiros401/Homebrewt-GameDev-Intelligence-Benchmark/commit/ba9481f1d802ccd060c5be727698cfcb700aabf7) · [Evidence](repair/) |
-| [Harbor task and validation](harbor/) | A two-release game-maintenance task ran in local Docker. Reference agent reward 1, no-op reward 0. The model trials below ran separately. |
+| [Three Harbor packages](harbor/) | Local reference and no-op controls gave 1 and 0 for each. Frostline and Relay Match also replayed reviewed model programs. The inference happened outside Harbor. |
 | [Audit and correction](audit/) | A missed valid route and an incomplete controller menu are documented. No historical verdict changed. |
 
-The current demonstrations are public examples only. All prompts, solutions, layouts and variants here are excluded from future private tests. The same model family contributed to task design and some runs. These results demonstrate a method and a difficulty ceiling. They cannot justify broad claims about production game development.
+These public examples and close derivatives are excluded from any future private test. The same model family contributed to task design and evaluation. Inputs were text and code. Homebrewt supplied the game kits and renderers. The studies show what the verifiers can detect and where one model configuration already reaches the ceiling. They give no general model ranking, independent human validation or Kaggle-hosted score.
 
 ## First three model tests
 

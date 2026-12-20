@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Relay Lab | Homebrewt GameDev Intelligence Benchmark</title>
+<meta name="description" content="Try a game experiment where feedback has a measurable value. Three visits, 576 possible machines, and an update that must preserve every winnable save.">
+<meta property="og:image" content="https://raw.githubusercontent.com/alexxmedeiros401/Homebrewt-GameDev-Intelligence-Benchmark/main/relay/proof.png">
+<link rel="icon" href="data:,"><link rel="stylesheet" href="lab.css">
+</head><body>
+<header><nav><a href="https://github.com/alexxmedeiros401/Homebrewt-GameDev-Intelligence-Benchmark" class="brand"><b>H</b> Homebrewt</a><span>GameDev Intelligence Benchmark</span><a href="../frostline/">Frostline</a><a href="#methods">Evidence</a></nav></header>
+<main>
+<section class="intro">
+ <div><div class="k">Relay Lab &nbsp; / &nbsp; Interactive rule discovery</div>
+ <h1>Can feedback beat a script?</h1>
+ <p>Two arcade machines have different rules. A tester gets three visits to each. Can it tell them apart if it chooses its next move after seeing what happens?</p></div>
+ <div class="summary">
+ <div><b>544</b><span>Best fixed script</span></div>
+ <div><b>576</b><span>Using feedback</span></div>
+ <small>Distinct readouts across 576 possible wirings</small>
+ </div>
+</section>
+<section class="experiment" aria-label="Compare machine readouts">
+ <div class="bar">
+  <div id="modes" class="modes" role="group" aria-label="Visit strategy"><button id="fixed" aria-pressed="true">Fixed script</button><button id="adaptive" aria-pressed="false">Use feedback</button></div>
+  <div class="actions"><label>Program <select id="attempt" aria-label="Submitted program"><option value="0">01</option><option value="1">02</option><option value="2">03</option></select></label><label>Pair <select id="pair" aria-label="Pair indistinguishable with the example script"></select></label><button id="next" aria-label="Next pair">→</button></div>
+ </div>
+ <div class="twins">
+  <article id="a"></article><article id="b"></article>
+ </div>
+ <div id="state" role="status"><div><strong id="verdict"></strong><p id="why"></p></div><button class="primary" id="swap">Let it adapt →</button></div>
+</section>
+<details><summary>How to read the machines</summary>
+ <p>Both switches begin on at each visit. <b>A</b> and <b>B</b> change the switches according to two unknown rules. <b>x</b> and <b>y</b> read one switch, then turn it off. A bright dot means on. A dark ring means off. Each visit allows up to seven actions, chosen together.</p>
+ <p>Each rule rearranges four possible states. There are 24 arrangements for A and 24 for B. We tried all 576 combinations. “Possible” counts the wirings still consistent with every reading so far. A tester with one possibility left can identify the hidden rule exactly.</p>
+ <p>The illustrated fixed script is one of the best possible. It leaves 32 pairs tied. Other fixed scripts can distinguish a given pair but leave ties elsewhere. The model wrote code that adapts between visits. You can inspect any of its three attempts. The program selector changes the adaptive strategy and the game patch below.</p>
+</details>
+<section class="target" id="target">
+  <div id="game"><canvas aria-label="Ice level with the submitted fences and controller installed"></canvas><span id="level"></span><span id="progress"></span></div>
+  <div class="explain">
+    <div class="k">02 &nbsp; / &nbsp; Transfer into Frostline</div>
+    <h2>Put the rule on ice.</h2>
+    <p>Same ice, different rules. A second program wires three towers and places two fences. Try swapping the fences while keeping the rule. A new player can still win. What happens to old saves?</p>
+    <div class="filters"><label>Wiring <select id="world" aria-label="Wiring from the adaptive program"></select></label><button id="twin">Other machine</button><button id="exchange" aria-pressed="false">Swap fences</button></div>
+    <dl id="facts"></dl>
+    <p id="effect" role="status"></p>
+    <div class="run"><button id="play" class="primary">Play win</button><button id="step">Step</button><button id="reset" aria-label="Reset level">Reset</button><button id="stuck" hidden>Load lost save</button></div>
+    <p class="sub" id="finish" aria-live="polite"></p>
+  </div>
+</section>
+<details><summary>What was submitted and what the verifier does</summary>
+ <p>Each attempt pairs two separately written programs. The learner submits the two rule tables. The builder translates them to the new game’s switch order, programs each tower and selects one of 45 fence layouts. The source rules apply to <em>ready</em> brakes. The new game stores <em>spent</em> brakes in the opposite order.</p>
+ <p>Tower A applies the second rule, B applies the first, and C applies the first followed by the second. This happens on every crossing. The update keeps the player’s location, activated towers and brake state. An old save counts only if the player could still win before the update.</p>
+ <p>The page uses the recorded controller and layout. The verifier supplies the animation’s winning path. It checks every eligible save separately for a route to victory. No model generated the graphics. The test used text and executable functions.</p>
+ <p>The matched levels were constructed after the first study. The submitted programs remain unchanged. Swaps are deliberately introduced test faults. The orange tiles show every square reachable from one stranded save. Choose the original set to see all 576 first-study cases.</p>
+</details>
+<section id="methods">
+ <div class="k">03 &nbsp; / &nbsp; Research notes</div>
+ <h2>One game family. A measurable reason to explore.</h2>
+ <div class="cols">
+  <div><h3>What the model did</h3><p>We collected six responses from GPT-6.3 Astra in Codex, one learner and one builder per pair. All three pairs solved all 576 configurations with three visits. Allowing a fourth did not improve the result. This public exercise reached its ceiling.</p></div>
+  <div><h3>What we found afterward</h3><p>Two exhaustive calculations gave the same upper bound. No fixed three-visit script can produce more than 544 different readouts. A fixed four-visit script reaches 576. The bound applies only to this game and its contact limit.</p></div>
+  <div><h3>Where the evidence ends</h3><p>The 576 wirings reuse 72 maps. The same model family helped design this test. No independent human review, private test or live Kaggle run has occurred. The experiment isolates a capability and gives no ranking of frontier models.</p></div>
+ </div>
+ <div class="links"><a href="https://github.com/alexxmedeiros401/Homebrewt-GameDev-Intelligence-Benchmark/tree/main/relay">Methods and proof ↗</a><a href="https://github.com/alexxmedeiros401/Homebrewt-GameDev-Intelligence-Benchmark/tree/main/relay/records">Model submissions ↗</a><a href="scores.csv">Original scores ↓</a><a href="matched/results.csv">Matched updates ↓</a><a href="../frostline/">Play Frostline →</a></div>
+</section>
+</main>
+<script src="../frostline/assets/three.js"></script><script src="../frostline/study.js"></script>
+<script src="polar.js"></script><script src="../frostline/scene.js"></script><script src="data.js"></script><script src="matched/levels.js"></script><script src="lab.js"></script>
+</body></html>

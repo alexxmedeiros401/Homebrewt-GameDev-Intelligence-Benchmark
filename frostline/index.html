@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#09232b">
+<title>Frostline • Homebrewt GameDev Intelligence Benchmark</title>
+<meta name="description" content="Play the same AI-selected update as a new player and a returning player. Verify every old save in the browser.">
+<meta property="og:title" content="Frostline • A fresh win can hide a broken save">
+<meta property="og:description" content="Replay a model decision, swap a fence, and verify the difference. Homebrewt GameDev Intelligence Benchmark.">
+<meta property="og:image" content="https://raw.githubusercontent.com/alexxmedeiros401/Homebrewt-GameDev-Intelligence-Benchmark/main/frostline/assets/proof.png">
+<link rel="stylesheet" href="site.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Crect x='0' y='0' width='36' height='36' rx='10' fill='%23cbff58'/%3E%3Cpath d='M10 8v20M26 8v20M10 18h16' stroke='%230b292f' stroke-width='6'/%3E%3C/svg%3E">
+</head>
+<body>
+<header><nav class="wrap"><a class="brand" href="https://github.com/alexxmedeiros401/Homebrewt-GameDev-Intelligence-Benchmark"><span>H</span> Homebrewt</a><span class="tag">GameDev Intelligence Benchmark</span><a class="push" href="#evidence">Results</a><a href="https://github.com/alexxmedeiros401/Homebrewt-GameDev-Intelligence-Benchmark/tree/main/frostline">Code ↗</a></nav></header>
+<main>
+<section class="wrap exhibit" id="play">
+  <div class="heading"><div><p class="eyebrow">Frostline &nbsp; / &nbsp; Playable model evaluation</p>
+  <h1>A fresh win can hide a broken save.</h1></div><div class="tools"><button id="sound" aria-pressed="false">Sound off</button><button id="help" aria-haspopup="dialog">How to play</button></div></div>
+  <div class="stage">
+    <div class="left">
+      <div id="view" tabindex="0" role="group" aria-label="Frostline game. Use arrow keys, W A S D, buttons, or swipe to slide."><canvas aria-label="Rover map"></canvas>
+        <div class="map-tag"><span id="level"></span><span id="pair"></span></div>
+        <div id="lights" aria-label="Beacon status"></div>
+        <div id="notice" role="status" hidden></div>
+        <div id="pad" hidden><button data-move="L" aria-label="Slide left">←</button><button data-move="U" aria-label="Slide up">↑</button><button data-move="D" aria-label="Slide down">↓</button><button data-move="R" aria-label="Slide right">→</button></div>
+      </div>
+      <div class="deck"><button id="toggle" aria-label="Play current chapter">▶</button><span id="time">Move 0</span>
+        <input type="range" aria-label="Replay move" value="0" min="0" max="14" id="scrub">
+        <button id="reset" title="Restart this chapter" aria-label="Restart this chapter">↺</button><button id="drive">Drive</button></div>
+    </div>
+    <div class="right">
+      <div class="case-top"><p id="caseKind" class="micro">RECORDED DECISION</p><button id="choose">Cases ↓</button></div>
+      <h2 id="storyTitle"></h2><p id="storyText"></p>
+      <div class="chapters" role="group" aria-label="Choose a chapter">
+        <button class="chapter" data-part="0"><b>1</b><span><strong>New player</strong><small id="a"></small></span><em>›</em></button>
+        <button class="chapter" data-part="1"><b>2</b><span><strong>Old save</strong><small id="b"></small></span><em>›</em></button>
+        <button class="chapter" data-part="2"><b>3</b><span><strong>Fixed patch</strong><small id="c"></small></span><em>›</em></button>
+      </div>
+      <div class="action"><button id="watch" class="primary">▶ &nbsp; Watch the proof</button><p id="detail" aria-live="polite"></p></div>
+    </div>
+  </div>
+  <div class="line"><p id="compare"></p><button id="swap">Load the model comparison</button></div>
+  <details id="inspector"><summary>Inspect the save and verify the routes</summary>
+    <div class="inspect"><div><h3>Exact checkpoint</h3><p id="checkpoint"></p><pre id="readout"></pre></div>
+    <div><h3>Replay the evidence</h3><p id="paths"></p><button id="oldWin">Play the original win</button> <button id="back">Load the patched save</button></div></div>
+  </details>
+</section>
+<section class="paper" id="evidence"><div class="wrap">
+ <p class="eyebrow">01 &nbsp; / &nbsp; The grader</p>
+ <h2>What would a clean run miss?</h2>
+ <p class="lead">We tested every two-fence choice on 72 generated maps. Of 744 patches a new player could finish, <strong>156 stranded at least one previously winnable save.</strong> Those are generated edits, not model attempts or estimates of player impact.</p>
+ <div class="data"><div class="bar-block"><div class="bucket"><span>All edits</span><b>3,240</b></div><div class="bar"><i style="width:22.963%"></i></div><div class="legend">744 win from a fresh start &nbsp; · &nbsp; 2,496 cannot</div>
+ <div class="bucket"><span>Fresh wins only</span><b>744</b></div><div class="bar split"><i style="width:79.032%"></i></div><div class="legend">588 preserve progress &nbsp; · &nbsp; <b>156 break a save</b></div></div>
+ <div><p>Every board has ten possible fence locations and 45 two-fence patches. We keep only maps with a solvable original, at least ten eligible saves, a necessary edit and at least one safe patch.</p>
+ <button id="verify">Recheck all 3,240 edits here</button><p id="verified" role="status"></p></div></div>
+ <hr>
+ <p class="eyebrow">02 &nbsp; / &nbsp; Recorded responses</p>
+ <h2>Picking one good patch is only half the job.</h2>
+ <p class="lead">We asked each model to select a patch and flag <em>every</em> unsafe candidate. All 124 candidates already passed a fresh playthrough. The 12 levels were deliberately selected to include nine with regressions and three without.</p>
+ <div class="tableclip"><table><thead><tr><th>Configuration</th><th>Safe pick</th><th>Exact list</th><th>Both</th><th>Unsafe missed</th><th>Safe rejected</th></tr></thead><tbody id="responses"></tbody></table></div>
+ <p id="interpret"></p><p>One attempt per setting and level. Codex ran GPT-6.3 Astra with and without permission to calculate locally. It used shell commands on 11 of 12 levels when allowed. Three smaller Ollama configurations used a constrained JSON format. Each missed patch is one of the 27 unsafe candidates. Each false alarm is one of the 97 safe ones. A list is exact if it has no errors on that level. These trials share one rule family. The same model family helped build the evaluation. <a href="results.csv">Download the decisions</a>.</p>
+ <hr>
+ <p class="eyebrow">03 &nbsp; / &nbsp; Explore the evidence</p>
+ <h2>Inspect the full patch space.</h2>
+ <p>Choose any map and inspect each two-fence edit. A patch with a fresh win and a broken save can be loaded into the replay above.</p>
+ <div class="filters"><label>Level <select id="maps"></select></label><label>Fence pair <select id="options"></select></label><button id="apply">Open replay ↑</button></div>
+ <p id="mapNote"></p><div id="matrix" aria-label="Patch status by pair"></div>
+ <p class="legend">✓ &nbsp; Safe &nbsp; &nbsp; × &nbsp; Lost save &nbsp; &nbsp; – &nbsp; No fresh win</p>
+ <div id="decisions"></div>
+ <hr>
+ <h3>How the check works</h3>
+ <p>We start at the base in the old game and enumerate every distinct resting position with its lights and brakes. We exclude the starting state, finished runs and states already unable to win. We then import each remaining state exactly, with the new beacon dark. Working backwards from every valid finish identifies every position that can still win, including through cycles.</p>
+ <p>A second implementation enumerates the state space independently and agrees on every affected save. The browser runs the primary checker. The repository rechecks both. This exercise tests spatial patch selection and review. The game, renderer, menu of actions and automated replays are supplied. Models received text. These public examples will never be used as private test items.</p>
+ <div class="refs"><a href="https://github.com/alexxmedeiros401/Homebrewt-GameDev-Intelligence-Benchmark/blob/main/frostline/protocol.md">Protocol ↗</a><a href="https://github.com/alexxmedeiros401/Homebrewt-GameDev-Intelligence-Benchmark/tree/main/frostline/records">Model replies ↗</a><a href="patches.csv">Every patch ↓</a><a href="https://github.com/alexxmedeiros401/Homebrewt-GameDev-Intelligence-Benchmark/tree/main/frostline">Run the checks ↗</a><a href="../relay/">Try Relay Lab ↗</a><a href="optics/">Test the 3D checks ↗</a><a href="../ferry/">Try Night Ferry ↗</a></div>
+</div></section>
+</main>
+<dialog id="rules"><form method="dialog"><button aria-label="Close instructions">×</button></form>
+<p class="eyebrow">Frostline</p><h2>Get back to base.</h2>
+<p>Use <b>Drive</b> to play. Swipe or press an arrow or WASD to slide. You stop at rocks, the outer edge, installed fences and home. Crossing a gold tower turns it green. Light all active towers and return to the H pad.</p>
+<p>Each purple brake marked X stops you once. Then it becomes ordinary ice. The original game needs A and B. The update adds C and two fences. Existing players keep their exact position, lights and spent brakes.</p>
+<p>Choose the returning player to load a real old save. A replay describes one possible route. The grader searches every route before declaring a save lost. Restarting would forfeit that run.</p></dialog>
+<script src="assets/three.js"></script><script src="ice.js"></script>
+<script src="study.js"></script><script src="scene.js"></script><script src="viewer.js"></script>
+</body></html>

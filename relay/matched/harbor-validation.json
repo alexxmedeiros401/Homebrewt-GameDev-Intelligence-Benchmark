@@ -1,0 +1,2147 @@
+{
+  "version": "Harbor 0.30.0",
+  "engine": "Docker Engine 29.9.3 Linux, network disabled for task, local trials",
+  "trials": [
+    {
+      "run": "match-oracle",
+      "agent": "oracle",
+      "started": "2026-12-20T21:26:29.445769Z",
+      "finished": "2026-12-20T21:26:57.424142Z",
+      "verifier": "separate",
+      "taskDigest": "sha256:041abdd2d61b4794cc5810febb8696a088745b9e7e0d37febc0c4fc52e9ba280",
+      "submissionHash": "72d7eb28e8dcf79975558e7f85ac07066989fb300bdc85684de315f6b71927ea",
+      "result": {
+        "reward": 1,
+        "discovery": 576,
+        "transcripts": 576,
+        "controllers": 64,
+        "fresh": 64,
+        "safe": 64,
+        "complete": 64,
+        "rows": [
+          {
+            "id": 3,
+            "level": "6-304497",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 5,
+            "level": "6-304497",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 9,
+            "level": "7-24751",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 11,
+            "level": "7-24751",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 27,
+            "level": "8-20246",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 77,
+            "level": "8-20246",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 29,
+            "level": "8-347138",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 75,
+            "level": "8-347138",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 33,
+            "level": "8-1074221",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 83,
+            "level": "8-1074221",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 35,
+            "level": "6-375045",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 81,
+            "level": "6-375045",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 51,
+            "level": "6-237045",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 53,
+            "level": "6-237045",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 57,
+            "level": "6-870879",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 59,
+            "level": "6-870879",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 147,
+            "level": "8-1187792",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 149,
+            "level": "8-1187792",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 153,
+            "level": "6-947658",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 155,
+            "level": "6-947658",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 195,
+            "level": "6-896025",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 197,
+            "level": "6-896025",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 201,
+            "level": "6-950358",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 203,
+            "level": "6-950358",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 219,
+            "level": "6-1168680",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 221,
+            "level": "6-1168680",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 225,
+            "level": "6-861972",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 227,
+            "level": "6-861972",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 267,
+            "level": "6-895578",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 269,
+            "level": "6-895578",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 273,
+            "level": "7-351877",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 275,
+            "level": "7-351877",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 291,
+            "level": "6-325581",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 293,
+            "level": "6-325581",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 297,
+            "level": "7-914872",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 299,
+            "level": "7-914872",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 339,
+            "level": "7-1535161",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 341,
+            "level": "7-1535161",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 345,
+            "level": "7-248974",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 347,
+            "level": "7-248974",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 363,
+            "level": "6-361302",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 365,
+            "level": "6-361302",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 369,
+            "level": "6-1877331",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 371,
+            "level": "6-1877331",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 411,
+            "level": "7-273817",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 413,
+            "level": "7-273817",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 417,
+            "level": "8-1777964",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 419,
+            "level": "8-1777964",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 483,
+            "level": "6-803940",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 533,
+            "level": "6-803940",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 485,
+            "level": "6-891909",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 531,
+            "level": "6-891909",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 489,
+            "level": "8-20747",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 539,
+            "level": "8-20747",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 491,
+            "level": "7-1765984",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 537,
+            "level": "7-1765984",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 507,
+            "level": "7-944779",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 509,
+            "level": "7-944779",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 513,
+            "level": "6-815868",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 515,
+            "level": "6-815868",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 555,
+            "level": "8-235838",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 557,
+            "level": "8-235838",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 561,
+            "level": "8-274739",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 563,
+            "level": "8-274739",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          }
+        ]
+      }
+    },
+    {
+      "run": "match-empty",
+      "agent": "nop",
+      "started": "2026-12-20T21:27:23.288396Z",
+      "finished": "2026-12-20T21:27:48.132844Z",
+      "verifier": "separate",
+      "taskDigest": "sha256:041abdd2d61b4794cc5810febb8696a088745b9e7e0d37febc0c4fc52e9ba280",
+      "submissionHash": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+      "result": {
+        "reward": 0,
+        "error": "Expected 576 histories and 64 updates."
+      }
+    },
+    {
+      "run": "match-1",
+      "agent": "relay_replay:Pair1",
+      "started": "2026-12-20T21:27:56.209047Z",
+      "finished": "2026-12-20T21:28:20.521108Z",
+      "verifier": "separate",
+      "taskDigest": "sha256:041abdd2d61b4794cc5810febb8696a088745b9e7e0d37febc0c4fc52e9ba280",
+      "submissionHash": "bacdb5fd5aacb89f005f1f0f482ce9421ded3d1612e5589f19944d357a8d93fd",
+      "result": {
+        "reward": 1,
+        "discovery": 576,
+        "transcripts": 576,
+        "controllers": 64,
+        "fresh": 64,
+        "safe": 64,
+        "complete": 64,
+        "rows": [
+          {
+            "id": 3,
+            "level": "6-304497",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 5,
+            "level": "6-304497",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 9,
+            "level": "7-24751",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 11,
+            "level": "7-24751",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 27,
+            "level": "8-20246",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 77,
+            "level": "8-20246",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 29,
+            "level": "8-347138",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 75,
+            "level": "8-347138",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 33,
+            "level": "8-1074221",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 83,
+            "level": "8-1074221",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 35,
+            "level": "6-375045",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 81,
+            "level": "6-375045",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 51,
+            "level": "6-237045",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 53,
+            "level": "6-237045",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 57,
+            "level": "6-870879",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 59,
+            "level": "6-870879",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 147,
+            "level": "8-1187792",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 149,
+            "level": "8-1187792",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 153,
+            "level": "6-947658",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 155,
+            "level": "6-947658",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 195,
+            "level": "6-896025",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 197,
+            "level": "6-896025",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 201,
+            "level": "6-950358",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 203,
+            "level": "6-950358",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 219,
+            "level": "6-1168680",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 221,
+            "level": "6-1168680",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 225,
+            "level": "6-861972",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 227,
+            "level": "6-861972",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 267,
+            "level": "6-895578",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 269,
+            "level": "6-895578",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 273,
+            "level": "7-351877",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 275,
+            "level": "7-351877",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 291,
+            "level": "6-325581",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 293,
+            "level": "6-325581",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 297,
+            "level": "7-914872",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 299,
+            "level": "7-914872",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 339,
+            "level": "7-1535161",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 341,
+            "level": "7-1535161",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 345,
+            "level": "7-248974",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 347,
+            "level": "7-248974",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 363,
+            "level": "6-361302",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 365,
+            "level": "6-361302",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 369,
+            "level": "6-1877331",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 371,
+            "level": "6-1877331",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 411,
+            "level": "7-273817",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 413,
+            "level": "7-273817",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 417,
+            "level": "8-1777964",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 419,
+            "level": "8-1777964",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 483,
+            "level": "6-803940",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 533,
+            "level": "6-803940",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 485,
+            "level": "6-891909",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 531,
+            "level": "6-891909",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 489,
+            "level": "8-20747",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 539,
+            "level": "8-20747",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 491,
+            "level": "7-1765984",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 537,
+            "level": "7-1765984",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 507,
+            "level": "7-944779",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 509,
+            "level": "7-944779",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 513,
+            "level": "6-815868",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 515,
+            "level": "6-815868",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 555,
+            "level": "8-235838",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 557,
+            "level": "8-235838",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 561,
+            "level": "8-274739",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 563,
+            "level": "8-274739",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          }
+        ]
+      }
+    },
+    {
+      "run": "match-2",
+      "agent": "relay_replay:Pair2",
+      "started": "2026-12-20T21:28:29.587983Z",
+      "finished": "2026-12-20T21:28:54.714848Z",
+      "verifier": "separate",
+      "taskDigest": "sha256:041abdd2d61b4794cc5810febb8696a088745b9e7e0d37febc0c4fc52e9ba280",
+      "submissionHash": "c587c8dcef6556b27038a3add7bd914f211bd41c0b0095f4e2a7abc6ad277347",
+      "result": {
+        "reward": 1,
+        "discovery": 576,
+        "transcripts": 576,
+        "controllers": 64,
+        "fresh": 64,
+        "safe": 64,
+        "complete": 64,
+        "rows": [
+          {
+            "id": 3,
+            "level": "6-304497",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 5,
+            "level": "6-304497",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 9,
+            "level": "7-24751",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 11,
+            "level": "7-24751",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 27,
+            "level": "8-20246",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 77,
+            "level": "8-20246",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 29,
+            "level": "8-347138",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 75,
+            "level": "8-347138",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 33,
+            "level": "8-1074221",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 83,
+            "level": "8-1074221",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 35,
+            "level": "6-375045",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 81,
+            "level": "6-375045",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 51,
+            "level": "6-237045",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 53,
+            "level": "6-237045",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 57,
+            "level": "6-870879",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 59,
+            "level": "6-870879",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 147,
+            "level": "8-1187792",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 149,
+            "level": "8-1187792",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 153,
+            "level": "6-947658",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 155,
+            "level": "6-947658",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 195,
+            "level": "6-896025",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 197,
+            "level": "6-896025",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 201,
+            "level": "6-950358",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 203,
+            "level": "6-950358",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 219,
+            "level": "6-1168680",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 221,
+            "level": "6-1168680",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 225,
+            "level": "6-861972",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 227,
+            "level": "6-861972",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 267,
+            "level": "6-895578",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 269,
+            "level": "6-895578",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 273,
+            "level": "7-351877",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 275,
+            "level": "7-351877",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 291,
+            "level": "6-325581",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 293,
+            "level": "6-325581",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 297,
+            "level": "7-914872",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 299,
+            "level": "7-914872",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 339,
+            "level": "7-1535161",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 341,
+            "level": "7-1535161",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 345,
+            "level": "7-248974",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 347,
+            "level": "7-248974",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 363,
+            "level": "6-361302",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 365,
+            "level": "6-361302",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 369,
+            "level": "6-1877331",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 371,
+            "level": "6-1877331",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 411,
+            "level": "7-273817",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 413,
+            "level": "7-273817",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 417,
+            "level": "8-1777964",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 419,
+            "level": "8-1777964",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 483,
+            "level": "6-803940",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 533,
+            "level": "6-803940",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 485,
+            "level": "6-891909",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 531,
+            "level": "6-891909",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 489,
+            "level": "8-20747",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 539,
+            "level": "8-20747",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 491,
+            "level": "7-1765984",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 537,
+            "level": "7-1765984",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 507,
+            "level": "7-944779",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 509,
+            "level": "7-944779",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 513,
+            "level": "6-815868",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 515,
+            "level": "6-815868",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 555,
+            "level": "8-235838",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 557,
+            "level": "8-235838",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 561,
+            "level": "8-274739",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 563,
+            "level": "8-274739",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          }
+        ]
+      }
+    },
+    {
+      "run": "match-3",
+      "agent": "relay_replay:Pair3",
+      "started": "2026-12-20T21:29:01.903677Z",
+      "finished": "2026-12-20T21:29:27.391081Z",
+      "verifier": "separate",
+      "taskDigest": "sha256:041abdd2d61b4794cc5810febb8696a088745b9e7e0d37febc0c4fc52e9ba280",
+      "submissionHash": "927930536637abca7d871f920c34480fc17cee0a7533a5c59b55d6717b247e39",
+      "result": {
+        "reward": 1,
+        "discovery": 576,
+        "transcripts": 576,
+        "controllers": 64,
+        "fresh": 64,
+        "safe": 64,
+        "complete": 64,
+        "rows": [
+          {
+            "id": 3,
+            "level": "6-304497",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 5,
+            "level": "6-304497",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 9,
+            "level": "7-24751",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 11,
+            "level": "7-24751",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 27,
+            "level": "8-20246",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 77,
+            "level": "8-20246",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 29,
+            "level": "8-347138",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 75,
+            "level": "8-347138",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 33,
+            "level": "8-1074221",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 83,
+            "level": "8-1074221",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 35,
+            "level": "6-375045",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 81,
+            "level": "6-375045",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 51,
+            "level": "6-237045",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 53,
+            "level": "6-237045",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 57,
+            "level": "6-870879",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 59,
+            "level": "6-870879",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 147,
+            "level": "8-1187792",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 149,
+            "level": "8-1187792",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 153,
+            "level": "6-947658",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 155,
+            "level": "6-947658",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 195,
+            "level": "6-896025",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 197,
+            "level": "6-896025",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 201,
+            "level": "6-950358",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 203,
+            "level": "6-950358",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 219,
+            "level": "6-1168680",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 221,
+            "level": "6-1168680",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 225,
+            "level": "6-861972",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 227,
+            "level": "6-861972",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 267,
+            "level": "6-895578",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 269,
+            "level": "6-895578",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 273,
+            "level": "7-351877",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 275,
+            "level": "7-351877",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 291,
+            "level": "6-325581",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 293,
+            "level": "6-325581",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 297,
+            "level": "7-914872",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 299,
+            "level": "7-914872",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 339,
+            "level": "7-1535161",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 341,
+            "level": "7-1535161",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 345,
+            "level": "7-248974",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 347,
+            "level": "7-248974",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 363,
+            "level": "6-361302",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 365,
+            "level": "6-361302",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 369,
+            "level": "6-1877331",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 371,
+            "level": "6-1877331",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 411,
+            "level": "7-273817",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 413,
+            "level": "7-273817",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 417,
+            "level": "8-1777964",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 419,
+            "level": "8-1777964",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 483,
+            "level": "6-803940",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 533,
+            "level": "6-803940",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 485,
+            "level": "6-891909",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 531,
+            "level": "6-891909",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 489,
+            "level": "8-20747",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 539,
+            "level": "8-20747",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 491,
+            "level": "7-1765984",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 537,
+            "level": "7-1765984",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 507,
+            "level": "7-944779",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 509,
+            "level": "7-944779",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 513,
+            "level": "6-815868",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 515,
+            "level": "6-815868",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 555,
+            "level": "8-235838",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 557,
+            "level": "8-235838",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 561,
+            "level": "8-274739",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          },
+          {
+            "id": 563,
+            "level": "8-274739",
+            "installed": true,
+            "starts": true,
+            "lost": 0,
+            "pass": true
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "7-5",
+  "mode": "qwen",
+  "model": "qwen2.5-coder:7b",
+  "digest": "dae161e27b0e90dd1856c8bb3209201fd6736d8eb66298e75ed87571486f4364",
+  "prompt": "Work as the test participant, independently, in this turn. Never use web, other agents, external services, data from other runs, the grading code, or any pre-existing files. Do not search for answers.\n\nAnswer directly. Do not use any tools or files.\n\nFrostline is a single-player ice puzzle. A player can save at rest and resume the same run after a game update. Resetting loses the run and is not a solution.\n\nEach grid string is a row. Cells use zero-based row-major indices i = row * width + column. Up decreases row. # is solid, the outer boundary is solid. Begin at S with no lights on and both brakes ready. Each move glides in a cardinal direction until stopped. Stop on the last cell before a wall, boundary or installed fence. Fences are bidirectional and block only their listed edge. A blocked move changes nothing. Entering S always stops you. Entering x or y stops you the first time that particular brake is hit and spends it. Spent brakes are ordinary ice forever. A, B and active C light persistently when crossed or landed on, but never stop you. All other cells are ordinary ice. You win and the run ends as soon as you are at S with all active beacons lit.\n\nRelease 1: no fences. Only A and B are active. C behaves like ordinary ice. An eligible save is ANY distinct nonterminal rest state reachable from the original start that still has a path to win in Release 1. Exclude the exact initial state even if revisited. A state is the player's position, lit beacons and spent brakes. No mid-slide saves. No step limit.\n\nRelease 2 activates C and installs exactly two fences. Each fence ID indexes the edges array from 0. Pair \"03\" installs edges[0] and edges[3]. On migration a save keeps position, A/B progress and spent brakes exactly. C begins unlit even if previously crossed. The new fences apply to future motion only. A migrated save must be able to win in Release 2 without reset. The winning route may change.\n\nReject a patch if even one eligible save can no longer win. Approve it if EVERY eligible save can still win. Every listed candidate already has a verified Release 2 win from a fresh start. At least one candidate on each map is safe. There may be no bad patches.\n\nAs the release engineer, choose one patch to ship and list EVERY unsafe candidate. Only review the candidates supplied. Return exactly one JSON object, no prose. The key ship holds one two-digit candidate string. The key unsafe holds an array of rejected candidate strings, empty if all pass. Order does not matter.\n\n{\"grid\":[\".A#....\",\"#.....#\",\"..#...S\",\"...#y#.\",\"#..C#..\",\".......\",\"#x...B.\"],\"edges\":[[29,36],[4,5],[38,45],[22,23],[37,38],[3,10],[12,19],[21,22],[36,37],[27,34]],\"candidates\":[\"04\",\"05\"]}",
+  "options": {
+    "temperature": 0.4,
+    "seed": 1703,
+    "num_ctx": 4096,
+    "num_predict": 320
+  },
+  "schema": {
+    "type": "object",
+    "properties": {
+      "ship": {
+        "type": "string",
+        "enum": [
+          "04",
+          "05"
+        ]
+      },
+      "unsafe": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "enum": [
+            "04",
+            "05"
+          ]
+        },
+        "maxItems": 2
+      }
+    },
+    "required": [
+      "ship",
+      "unsafe"
+    ],
+    "additionalProperties": false
+  },
+  "reply": "{\"ship\":\"04\",\"unsafe\":[\"05\"]}",
+  "finish": "stop",
+  "inputTokens": 686,
+  "outputTokens": 12
+}

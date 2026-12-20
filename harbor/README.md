@@ -1,8 +1,40 @@
-# Tide Depot for Harbor
+# Three public Harbor tasks
+
+These runnable packages demonstrate local execution with separated grading. The entire repository is public. No entry in this directory is eligible for a private test.
+
+| Task | What the verifier checks | Oracle | Empty | Reviewed submissions |
+|---|---|---:|---:|---|
+| [Relay Match](tasks/relay-match/) | One consistent playtesting policy over 576 wirings and 64 matching game updates | 1 | 0 | [All three pairs scored 1](../relay/matched/harbor-validation.json) |
+| [Frostline](tasks/frostline/) | Ship a safe edit and identify all dangerous choices on 72 maps | 1 | 0 | [All three programs scored 1](frostline-validation.json) |
+| [Tide Depot](tasks/tide-depot/) | Two linked controller releases and save migration | 1 | 0 | [Controls only](validation.json) |
+
+We used Harbor 0.30.0 with Docker Engine 29.9.3 locally. The [manifest](dataset.toml) pins task digests from trial locks. The model answered outside Harbor. For each replay the adapter checks reviewed program hashes and uploads the recorded code to the participant container. The separate verifier reads only the resulting submission data. There are no model credentials or live inference calls in the replays. No Kaggle-hosted trial is claimed.
+
+## Run the new tasks
+
+Run the following sequentially from this directory with Harbor and Docker installed. The first use can download the pinned base image and Harbor dependencies. The tasks disable networking at runtime. Inspect code before running. On PowerShell use <code>$env:PYTHONPATH=(Get-Location).Path</code> for the adapter import in place of the export line.
+
+~~~sh
+export PYTHONPATH="$PWD"
+harbor run --path tasks/relay-match --agent oracle
+harbor run --path tasks/relay-match --agent nop
+harbor run --path tasks/relay-match --agent relay_replay:Pair1
+harbor run --path tasks/relay-match --agent relay_replay:Pair2
+harbor run --path tasks/relay-match --agent relay_replay:Pair3
+harbor run --path tasks/frostline --agent oracle
+harbor run --path tasks/frostline --agent nop
+harbor run --path tasks/frostline --agent frost_replay:Attempt1
+harbor run --path tasks/frostline --agent frost_replay:Attempt2
+harbor run --path tasks/frostline --agent frost_replay:Attempt3
+~~~
+
+To regrade without executing model code or starting containers, run <code>node ../relay/matched/verify.cjs</code> and <code>node ../frostline/harbor-check.cjs</code>. See the study records for [matched selection and controls](../relay/matched/) and [Frostline results and the unscored infrastructure interruption](../frostline/).
+
+## Tide Depot
 
 A two-release, offline game-maintenance task patterned on the [Kaggle Harbor starter](https://github.com/Kaggle/kaggle-benchmark-harbor-starter-template). This is a public port of Tide Depot. It counts as one assignment with two milestones. Its solutions and tests are exposed and excluded from any holdout.
 
-## Verified local execution
+### Verified local execution
 
 On December 20, 2026, Harbor 0.30.0 ran this task on Docker Desktop using Linux containers, Docker Engine 29.9.3 and a pinned Node 24.16.0 image. [Validation record](validation.json) contains selected result fields and SHA-256 hashes of the submitted tables. The [dataset manifest](dataset.toml) uses the task digest from the Harbor trial locks.
 
@@ -11,9 +43,9 @@ On December 20, 2026, Harbor 0.30.0 ran this task on Docker Desktop using Linux 
 | Built-in reference agent (oracle) | 88/88 | 696/696 including 88 legacy transitions | 1 |
 | Built-in no-op agent (nop) | 0/88 | Skipped at launch gate | 0 |
 
-An earlier concurrent no-op job failed during Docker image preparation with a Windows Buildx file lock. It produced no score. The retry completed with the same task digest. Both completed trials had no exceptions. The controls used no paid inference. These runs test packaging and verification. No model was tested through Harbor and no Kaggle-hosted execution is claimed.
+An earlier concurrent no-op job failed during Docker image preparation with a Windows Buildx file lock. It produced no score. The retry completed with the same task digest. Both completed trials had no exceptions. Tide Depot ran with controls only.
 
-## Reproduce
+### Reproduce Tide Depot
 
 From this directory, with a running Docker engine and Harbor 0.30.0 installed, run the following sequentially.
 

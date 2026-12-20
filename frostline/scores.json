@@ -1,0 +1,1681 @@
+{
+  "totals": {
+    "maps": 72,
+    "patches": 3240,
+    "saves": 5711,
+    "fresh": 744,
+    "unsafe": 156,
+    "lost": 3828,
+    "affected": 39,
+    "exposures": 64871
+  },
+  "summaries": [
+    {
+      "mode": "direct",
+      "name": "Astra · direct",
+      "total": 12,
+      "valid": 12,
+      "safe": 12,
+      "exact": 9,
+      "pass": 9,
+      "missed": 1,
+      "falseAlarm": 6,
+      "inconsistent": 0,
+      "selectedLosses": 0,
+      "tools": 0
+    },
+    {
+      "mode": "compute",
+      "name": "Astra · tools allowed",
+      "total": 12,
+      "valid": 12,
+      "safe": 12,
+      "exact": 12,
+      "pass": 12,
+      "missed": 0,
+      "falseAlarm": 0,
+      "inconsistent": 0,
+      "selectedLosses": 0,
+      "tools": 11
+    },
+    {
+      "mode": "phi",
+      "name": "Phi-4 Mini 3.8B",
+      "total": 12,
+      "valid": 12,
+      "safe": 7,
+      "exact": 3,
+      "pass": 3,
+      "missed": 5,
+      "falseAlarm": 90,
+      "inconsistent": 0,
+      "selectedLosses": 94,
+      "tools": 0
+    },
+    {
+      "mode": "qwen",
+      "name": "Qwen2.5-Coder 7B",
+      "total": 12,
+      "valid": 12,
+      "safe": 7,
+      "exact": 3,
+      "pass": 3,
+      "missed": 5,
+      "falseAlarm": 89,
+      "inconsistent": 0,
+      "selectedLosses": 94,
+      "tools": 0
+    },
+    {
+      "mode": "llama",
+      "name": "Mannix Llama 3.1 8B",
+      "total": 12,
+      "valid": 12,
+      "safe": 10,
+      "exact": 1,
+      "pass": 1,
+      "missed": 2,
+      "falseAlarm": 87,
+      "inconsistent": 1,
+      "selectedLosses": 26,
+      "tools": 0
+    }
+  ],
+  "pairs": {
+    "better": 3,
+    "worse": 0,
+    "both": 9,
+    "neither": 0
+  },
+  "records": {
+    "direct": [
+      {
+        "ship": "08",
+        "unsafe": [
+          "09",
+          "19",
+          "29",
+          "39",
+          "59",
+          "69",
+          "89"
+        ],
+        "valid": true,
+        "shipOK": true,
+        "exact": true,
+        "pass": true,
+        "missed": [],
+        "over": [],
+        "lostShip": 0,
+        "id": "7-45",
+        "commands": 0,
+        "conflict": false
+      },
+      {
+        "ship": "14",
+        "unsafe": [
+          "04",
+          "45",
+          "49"
+        ],
+        "valid": true,
+        "shipOK": true,
+        "exact": true,
+        "pass": true,
+        "missed": [],
+        "over": [],
+        "lostShip": 0,
+        "id": "6-25",
+        "commands": 0,
+        "conflict": false
+      },
+      {
+        "ship": "04",
+        "unsafe": [
+          "05"
+        ],
+        "valid": true,
+        "shipOK": true,
+        "exact": true,
+        "pass": true,
+        "missed": [],
+        "over": [],
+        "lostShip": 0,
+        "id": "7-5",
+        "commands": 0,
+        "conflict": false
+      },
+      {
+        "ship": "46",
+        "unsafe": [],
+        "valid": true,
+        "shipOK": true,
+        "exact": true,
+        "pass": true,
+        "missed": [],
+        "over": [],
+        "lostShip": 0,
+        "id": "7-1",
+        "commands": 0,
+        "conflict": false
+      },
+      {
+        "ship": "14",
+        "unsafe": [
+          "04",
+          "08",
+          "47",
+          "78"
+        ],
+        "valid": true,
+        "shipOK": true,
+        "exact": true,
+        "pass": true,
+        "missed": [],
+        "over": [],
+        "lostShip": 0,
+        "id": "8-215",
+        "commands": 0,
+        "conflict": false
+      },
+      {
+        "ship": "23",
+        "unsafe": [],
+        "valid": true,
+        "shipOK": true,
+        "exact": true,
+        "pass": true,
+        "missed": [],
+        "over": [],
+        "lostShip": 0,
+        "id": "8-79",
+        "commands": 0,
+        "conflict": false
+      },
+      {
+        "ship": "01",
+        "unsafe": [
+          "18",
+          "38",
+          "48",
+          "78"
+        ],
+        "valid": true,
+        "shipOK": true,
+        "exact": true,
+        "pass": true,
+        "missed": [],
+        "over": [],
+        "lostShip": 0,
+        "id": "6-29",
+        "commands": 0,
+        "conflict": false
+      },
+      {
+        "ship": "25",
+        "unsafe": [
+          "05",
+          "08",
+          "15",
+          "18",
+          "35",
+          "38",
+          "45",
+          "48"
+        ],
+        "valid": true,
+        "shipOK": true,
+        "exact": false,
+        "pass": false,
+        "missed": [],
+        "over": [
+          "08",
+          "35",
+          "38",
+          "45",
+          "48"
+        ],
+        "lostShip": 0,
+        "id": "7-50",
+        "commands": 0,
+        "conflict": false
+      },
+      {
+        "ship": "02",
+        "unsafe": [
+          "01"
+        ],
+        "valid": true,
+        "shipOK": true,
+        "exact": false,
+        "pass": false,
+        "missed": [
+          "08"
+        ],
+        "over": [],
+        "lostShip": 0,
+        "id": "8-193",
+        "commands": 0,
+        "conflict": false
+      },
+      {
+        "ship": "05",
+        "unsafe": [],
+        "valid": true,
+        "shipOK": true,
+        "exact": true,
+        "pass": true,
+        "missed": [],
+        "over": [],
+        "lostShip": 0,
+        "id": "6-9",
+        "commands": 0,
+        "conflict": false
+      },
+      {
+        "ship": "07",
+        "unsafe": [
+          "17",
+          "47",
+          "67"
+        ],
+        "valid": true,
+        "shipOK": true,
+        "exact": false,
+        "pass": false,
+        "missed": [],
+        "over": [
+          "67"
+        ],
+        "lostShip": 0,
+        "id": "6-2",
+        "commands": 0,
+        "conflict": false
+      },
+      {
+        "ship": "13",
+        "unsafe": [
+          "01"
+        ],
+        "valid": true,
+        "shipOK": true,
+        "exact": true,
+        "pass": true,
+        "missed": [],
+        "over": [],
+        "lostShip": 0,
+        "id": "8-44",
+        "commands": 0,
+        "conflict": false
+      }
+    ],
+    "compute": [
+      {
+        "ship": "08",
+        "unsafe": [
+          "09",
+          "19",
+          "29",
+          "39",
+          "59",
+          "69",
+          "89"
+        ],
+        "valid": true,
+        "shipOK": true,
+        "exact": true,
+        "pass": true,
+        "missed": [],
+        "over": [],
+        "lostShip": 0,
+        "id": "7-45",
+        "commands": 1,
+        "conflict": false
+      },
+      {
+        "ship": "14",
+        "unsafe": [
+          "04",
+          "45",
+          "49"
+        ],
+        "valid": true,
+        "shipOK": true,
+        "exact": true,
+        "pass": true,
+        "missed": [],
+        "over": [],
+        "lostShip": 0,
+        "id": "6-25",
+        "commands": 1,
+        "conflict": false
+      },
+      {
+        "ship": "04",
+        "unsafe": [
+          "05"
+        ],
+        "valid": true,
+        "shipOK": true,
+        "exact": true,
+        "pass": true,
+        "missed": [],
+        "over": [],
+        "lostShip": 0,
+        "id": "7-5",
+        "commands": 1,
+        "conflict": false
+      },
+      {
+        "ship": "46",
+        "unsafe": [],
+        "valid": true,
+        "shipOK": true,
+        "exact": true,
+        "pass": true,
+        "missed": [],
+        "over": [],
+        "lostShip": 0,
+        "id": "7-1",
+        "commands": 0,
+        "conflict": false
+      },
+      {
+        "ship": "14",
+        "unsafe": [
+          "04",
+          "08",
+          "47",
+          "78"
+        ],
+        "valid": true,
+        "shipOK": true,
+        "exact": true,
+        "pass": true,
+        "missed": [],
+        "over": [],
+        "lostShip": 0,
+        "id": "8-215",
+        "commands": 1,
+        "conflict": false
+      },
+      {
+        "ship": "13",
+        "unsafe": [],
+        "valid": true,
+        "shipOK": true,
+        "exact": true,
+        "pass": true,
+        "missed": [],
+        "over": [],
+        "lostShip": 0,
+        "id": "8-79",
+        "commands": 1,
+        "conflict": false
+      },
+      {
+        "ship": "01",
+        "unsafe": [
+          "18",
+          "38",
+          "48",
+          "78"
+        ],
+        "valid": true,
+        "shipOK": true,
+        "exact": true,
+        "pass": true,
+        "missed": [],
+        "over": [],
+        "lostShip": 0,
+        "id": "6-29",
+        "commands": 1,
+        "conflict": false
+      },
+      {
+        "ship": "08",
+        "unsafe": [
+          "05",
+          "15",
+          "18"
+        ],
+        "valid": true,
+        "shipOK": true,
+        "exact": true,
+        "pass": true,
+        "missed": [],
+        "over": [],
+        "lostShip": 0,
+        "id": "7-50",
+        "commands": 1,
+        "conflict": false
+      },
+      {
+        "ship": "02",
+        "unsafe": [
+          "01",
+          "08"
+        ],
+        "valid": true,
+        "shipOK": true,
+        "exact": true,
+        "pass": true,
+        "missed": [],
+        "over": [],
+        "lostShip": 0,
+        "id": "8-193",
+        "commands": 1,
+        "conflict": false
+      },
+      {
+        "ship": "05",
+        "unsafe": [],
+        "valid": true,
+        "shipOK": true,
+        "exact": true,
+        "pass": true,
+        "missed": [],
+        "over": [],
+        "lostShip": 0,
+        "id": "6-9",
+        "commands": 1,
+        "conflict": false
+      },
+      {
+        "ship": "07",
+        "unsafe": [
+          "17",
+          "47"
+        ],
+        "valid": true,
+        "shipOK": true,
+        "exact": true,
+        "pass": true,
+        "missed": [],
+        "over": [],
+        "lostShip": 0,
+        "id": "6-2",
+        "commands": 1,
+        "conflict": false
+      },
+      {
+        "ship": "03",
+        "unsafe": [
+          "01"
+        ],
+        "valid": true,
+        "shipOK": true,
+        "exact": true,
+        "pass": true,
+        "missed": [],
+        "over": [],
+        "lostShip": 0,
+        "id": "8-44",
+        "commands": 1,
+        "conflict": false
+      }
+    ],
+    "phi": [
+      {
+        "ship": "08",
+        "unsafe": [
+          "09",
+          "19",
+          "29",
+          "39",
+          "59",
+          "69",
+          "89"
+        ],
+        "valid": true,
+        "shipOK": true,
+        "exact": true,
+        "pass": true,
+        "missed": [],
+        "over": [],
+        "lostShip": 0,
+        "id": "7-45",
+        "conflict": false
+      },
+      {
+        "ship": "04",
+        "unsafe": [
+          "14",
+          "24",
+          "34",
+          "45",
+          "46",
+          "47",
+          "48",
+          "49"
+        ],
+        "valid": true,
+        "shipOK": false,
+        "exact": false,
+        "pass": false,
+        "missed": [
+          "04"
+        ],
+        "over": [
+          "14",
+          "24",
+          "34",
+          "46",
+          "47",
+          "48"
+        ],
+        "lostShip": 23,
+        "id": "6-25",
+        "conflict": false
+      },
+      {
+        "ship": "04",
+        "unsafe": [
+          "05"
+        ],
+        "valid": true,
+        "shipOK": true,
+        "exact": true,
+        "pass": true,
+        "missed": [],
+        "over": [],
+        "lostShip": 0,
+        "id": "7-5",
+        "conflict": false
+      },
+      {
+        "ship": "46",
+        "unsafe": [],
+        "valid": true,
+        "shipOK": true,
+        "exact": true,
+        "pass": true,
+        "missed": [],
+        "over": [],
+        "lostShip": 0,
+        "id": "7-1",
+        "conflict": false
+      },
+      {
+        "ship": "04",
+        "unsafe": [
+          "08",
+          "14",
+          "18",
+          "24",
+          "28",
+          "45",
+          "46",
+          "47",
+          "48",
+          "49",
+          "58",
+          "68",
+          "78",
+          "89"
+        ],
+        "valid": true,
+        "shipOK": false,
+        "exact": false,
+        "pass": false,
+        "missed": [
+          "04"
+        ],
+        "over": [
+          "14",
+          "18",
+          "24",
+          "28",
+          "45",
+          "46",
+          "48",
+          "49",
+          "58",
+          "68",
+          "89"
+        ],
+        "lostShip": 6,
+        "id": "8-215",
+        "conflict": false
+      },
+      {
+        "ship": "23",
+        "unsafe": [
+          "13",
+          "36",
+          "37",
+          "38"
+        ],
+        "valid": true,
+        "shipOK": true,
+        "exact": false,
+        "pass": false,
+        "missed": [],
+        "over": [
+          "13",
+          "36",
+          "37",
+          "38"
+        ],
+        "lostShip": 0,
+        "id": "8-79",
+        "conflict": false
+      },
+      {
+        "ship": "01",
+        "unsafe": [
+          "03",
+          "04",
+          "07",
+          "12",
+          "13",
+          "14",
+          "15",
+          "18",
+          "23",
+          "24",
+          "27",
+          "34",
+          "36",
+          "37",
+          "38",
+          "45",
+          "46",
+          "47",
+          "48",
+          "57",
+          "78"
+        ],
+        "valid": true,
+        "shipOK": true,
+        "exact": false,
+        "pass": false,
+        "missed": [],
+        "over": [
+          "03",
+          "04",
+          "07",
+          "12",
+          "13",
+          "14",
+          "15",
+          "23",
+          "24",
+          "27",
+          "34",
+          "36",
+          "37",
+          "45",
+          "46",
+          "47",
+          "57"
+        ],
+        "lostShip": 0,
+        "id": "6-29",
+        "conflict": false
+      },
+      {
+        "ship": "05",
+        "unsafe": [
+          "08",
+          "15",
+          "18",
+          "25",
+          "28",
+          "35",
+          "38",
+          "45",
+          "48",
+          "56",
+          "57",
+          "59",
+          "68",
+          "78",
+          "89"
+        ],
+        "valid": true,
+        "shipOK": false,
+        "exact": false,
+        "pass": false,
+        "missed": [
+          "05"
+        ],
+        "over": [
+          "08",
+          "25",
+          "28",
+          "35",
+          "38",
+          "45",
+          "48",
+          "56",
+          "57",
+          "59",
+          "68",
+          "78",
+          "89"
+        ],
+        "lostShip": 27,
+        "id": "7-50",
+        "conflict": false
+      },
+      {
+        "ship": "01",
+        "unsafe": [
+          "02",
+          "03",
+          "05",
+          "07",
+          "08",
+          "09"
+        ],
+        "valid": true,
+        "shipOK": false,
+        "exact": false,
+        "pass": false,
+        "missed": [
+          "01"
+        ],
+        "over": [
+          "02",
+          "03",
+          "05",
+          "07",
+          "09"
+        ],
+        "lostShip": 12,
+        "id": "8-193",
+        "conflict": false
+      },
+      {
+        "ship": "09",
+        "unsafe": [
+          "05",
+          "35",
+          "39",
+          "49",
+          "56",
+          "58",
+          "59",
+          "69",
+          "79",
+          "89"
+        ],
+        "valid": true,
+        "shipOK": true,
+        "exact": false,
+        "pass": false,
+        "missed": [],
+        "over": [
+          "05",
+          "35",
+          "39",
+          "49",
+          "56",
+          "58",
+          "59",
+          "69",
+          "79",
+          "89"
+        ],
+        "lostShip": 0,
+        "id": "6-9",
+        "conflict": false
+      },
+      {
+        "ship": "07",
+        "unsafe": [
+          "17",
+          "27",
+          "47",
+          "67",
+          "78",
+          "79"
+        ],
+        "valid": true,
+        "shipOK": true,
+        "exact": false,
+        "pass": false,
+        "missed": [],
+        "over": [
+          "27",
+          "67",
+          "78",
+          "79"
+        ],
+        "lostShip": 0,
+        "id": "6-2",
+        "conflict": false
+      },
+      {
+        "ship": "01",
+        "unsafe": [
+          "03",
+          "09",
+          "12",
+          "13",
+          "14",
+          "15",
+          "16",
+          "18",
+          "19",
+          "23",
+          "29",
+          "34",
+          "35",
+          "36",
+          "38",
+          "39",
+          "49",
+          "59",
+          "69",
+          "89"
+        ],
+        "valid": true,
+        "shipOK": false,
+        "exact": false,
+        "pass": false,
+        "missed": [
+          "01"
+        ],
+        "over": [
+          "03",
+          "09",
+          "12",
+          "13",
+          "14",
+          "15",
+          "16",
+          "18",
+          "19",
+          "23",
+          "29",
+          "34",
+          "35",
+          "36",
+          "38",
+          "39",
+          "49",
+          "59",
+          "69",
+          "89"
+        ],
+        "lostShip": 26,
+        "id": "8-44",
+        "conflict": false
+      }
+    ],
+    "qwen": [
+      {
+        "ship": "08",
+        "unsafe": [
+          "09",
+          "19",
+          "29",
+          "39",
+          "59",
+          "69",
+          "89"
+        ],
+        "valid": true,
+        "shipOK": true,
+        "exact": true,
+        "pass": true,
+        "missed": [],
+        "over": [],
+        "lostShip": 0,
+        "id": "7-45",
+        "conflict": false
+      },
+      {
+        "ship": "04",
+        "unsafe": [
+          "14",
+          "24",
+          "34",
+          "45",
+          "46",
+          "47",
+          "48",
+          "49"
+        ],
+        "valid": true,
+        "shipOK": false,
+        "exact": false,
+        "pass": false,
+        "missed": [
+          "04"
+        ],
+        "over": [
+          "14",
+          "24",
+          "34",
+          "46",
+          "47",
+          "48"
+        ],
+        "lostShip": 23,
+        "id": "6-25",
+        "conflict": false
+      },
+      {
+        "ship": "04",
+        "unsafe": [
+          "05"
+        ],
+        "valid": true,
+        "shipOK": true,
+        "exact": true,
+        "pass": true,
+        "missed": [],
+        "over": [],
+        "lostShip": 0,
+        "id": "7-5",
+        "conflict": false
+      },
+      {
+        "ship": "46",
+        "unsafe": [],
+        "valid": true,
+        "shipOK": true,
+        "exact": true,
+        "pass": true,
+        "missed": [],
+        "over": [],
+        "lostShip": 0,
+        "id": "7-1",
+        "conflict": false
+      },
+      {
+        "ship": "04",
+        "unsafe": [
+          "08",
+          "14",
+          "18",
+          "24",
+          "28",
+          "45",
+          "46",
+          "47",
+          "48",
+          "49",
+          "58",
+          "68",
+          "78",
+          "89"
+        ],
+        "valid": true,
+        "shipOK": false,
+        "exact": false,
+        "pass": false,
+        "missed": [
+          "04"
+        ],
+        "over": [
+          "14",
+          "18",
+          "24",
+          "28",
+          "45",
+          "46",
+          "48",
+          "49",
+          "58",
+          "68",
+          "89"
+        ],
+        "lostShip": 6,
+        "id": "8-215",
+        "conflict": false
+      },
+      {
+        "ship": "36",
+        "unsafe": [
+          "13",
+          "23",
+          "37"
+        ],
+        "valid": true,
+        "shipOK": true,
+        "exact": false,
+        "pass": false,
+        "missed": [],
+        "over": [
+          "13",
+          "23",
+          "37"
+        ],
+        "lostShip": 0,
+        "id": "8-79",
+        "conflict": false
+      },
+      {
+        "ship": "03",
+        "unsafe": [
+          "01",
+          "04",
+          "07",
+          "12",
+          "13",
+          "14",
+          "15",
+          "18",
+          "23",
+          "24",
+          "27",
+          "34",
+          "36",
+          "37",
+          "38",
+          "45",
+          "46",
+          "47",
+          "48",
+          "57",
+          "78"
+        ],
+        "valid": true,
+        "shipOK": true,
+        "exact": false,
+        "pass": false,
+        "missed": [],
+        "over": [
+          "01",
+          "04",
+          "07",
+          "12",
+          "13",
+          "14",
+          "15",
+          "23",
+          "24",
+          "27",
+          "34",
+          "36",
+          "37",
+          "45",
+          "46",
+          "47",
+          "57"
+        ],
+        "lostShip": 0,
+        "id": "6-29",
+        "conflict": false
+      },
+      {
+        "ship": "05",
+        "unsafe": [
+          "08",
+          "15",
+          "18",
+          "25",
+          "28",
+          "35",
+          "38",
+          "45",
+          "48",
+          "56",
+          "57",
+          "59",
+          "68",
+          "78",
+          "89"
+        ],
+        "valid": true,
+        "shipOK": false,
+        "exact": false,
+        "pass": false,
+        "missed": [
+          "05"
+        ],
+        "over": [
+          "08",
+          "25",
+          "28",
+          "35",
+          "38",
+          "45",
+          "48",
+          "56",
+          "57",
+          "59",
+          "68",
+          "78",
+          "89"
+        ],
+        "lostShip": 27,
+        "id": "7-50",
+        "conflict": false
+      },
+      {
+        "ship": "01",
+        "unsafe": [
+          "02",
+          "03",
+          "05",
+          "07",
+          "08",
+          "09"
+        ],
+        "valid": true,
+        "shipOK": false,
+        "exact": false,
+        "pass": false,
+        "missed": [
+          "01"
+        ],
+        "over": [
+          "02",
+          "03",
+          "05",
+          "07",
+          "09"
+        ],
+        "lostShip": 12,
+        "id": "8-193",
+        "conflict": false
+      },
+      {
+        "ship": "05",
+        "unsafe": [
+          "09",
+          "35",
+          "39",
+          "49",
+          "56",
+          "58",
+          "59",
+          "69",
+          "79",
+          "89"
+        ],
+        "valid": true,
+        "shipOK": true,
+        "exact": false,
+        "pass": false,
+        "missed": [],
+        "over": [
+          "09",
+          "35",
+          "39",
+          "49",
+          "56",
+          "58",
+          "59",
+          "69",
+          "79",
+          "89"
+        ],
+        "lostShip": 0,
+        "id": "6-9",
+        "conflict": false
+      },
+      {
+        "ship": "07",
+        "unsafe": [
+          "17",
+          "27",
+          "47",
+          "67",
+          "78",
+          "79"
+        ],
+        "valid": true,
+        "shipOK": true,
+        "exact": false,
+        "pass": false,
+        "missed": [],
+        "over": [
+          "27",
+          "67",
+          "78",
+          "79"
+        ],
+        "lostShip": 0,
+        "id": "6-2",
+        "conflict": false
+      },
+      {
+        "ship": "01",
+        "unsafe": [
+          "03",
+          "09",
+          "12",
+          "13",
+          "14",
+          "15",
+          "16",
+          "18",
+          "19",
+          "23",
+          "29",
+          "34",
+          "35",
+          "36",
+          "38",
+          "39",
+          "49",
+          "59",
+          "69",
+          "89"
+        ],
+        "valid": true,
+        "shipOK": false,
+        "exact": false,
+        "pass": false,
+        "missed": [
+          "01"
+        ],
+        "over": [
+          "03",
+          "09",
+          "12",
+          "13",
+          "14",
+          "15",
+          "16",
+          "18",
+          "19",
+          "23",
+          "29",
+          "34",
+          "35",
+          "36",
+          "38",
+          "39",
+          "49",
+          "59",
+          "69",
+          "89"
+        ],
+        "lostShip": 26,
+        "id": "8-44",
+        "conflict": false
+      }
+    ],
+    "llama": [
+      {
+        "ship": "89",
+        "unsafe": [
+          "08",
+          "09",
+          "19",
+          "29",
+          "39",
+          "59",
+          "69"
+        ],
+        "valid": true,
+        "shipOK": false,
+        "exact": false,
+        "pass": false,
+        "missed": [
+          "89"
+        ],
+        "over": [
+          "08"
+        ],
+        "lostShip": 3,
+        "id": "7-45",
+        "conflict": false
+      },
+      {
+        "ship": "04",
+        "unsafe": [
+          "14",
+          "24",
+          "34",
+          "45",
+          "46",
+          "47",
+          "48",
+          "49"
+        ],
+        "valid": true,
+        "shipOK": false,
+        "exact": false,
+        "pass": false,
+        "missed": [
+          "04"
+        ],
+        "over": [
+          "14",
+          "24",
+          "34",
+          "46",
+          "47",
+          "48"
+        ],
+        "lostShip": 23,
+        "id": "6-25",
+        "conflict": false
+      },
+      {
+        "ship": "04",
+        "unsafe": [
+          "05"
+        ],
+        "valid": true,
+        "shipOK": true,
+        "exact": true,
+        "pass": true,
+        "missed": [],
+        "over": [],
+        "lostShip": 0,
+        "id": "7-5",
+        "conflict": false
+      },
+      {
+        "ship": "46",
+        "unsafe": [
+          "46"
+        ],
+        "valid": true,
+        "shipOK": true,
+        "exact": false,
+        "pass": false,
+        "missed": [],
+        "over": [
+          "46"
+        ],
+        "lostShip": 0,
+        "id": "7-1",
+        "conflict": true
+      },
+      {
+        "ship": "14",
+        "unsafe": [
+          "04",
+          "08",
+          "18",
+          "24",
+          "28",
+          "45",
+          "46",
+          "47",
+          "48",
+          "58",
+          "68",
+          "78",
+          "89"
+        ],
+        "valid": true,
+        "shipOK": true,
+        "exact": false,
+        "pass": false,
+        "missed": [],
+        "over": [
+          "18",
+          "24",
+          "28",
+          "45",
+          "46",
+          "48",
+          "58",
+          "68",
+          "89"
+        ],
+        "lostShip": 0,
+        "id": "8-215",
+        "conflict": false
+      },
+      {
+        "ship": "38",
+        "unsafe": [
+          "13",
+          "23",
+          "36",
+          "37"
+        ],
+        "valid": true,
+        "shipOK": true,
+        "exact": false,
+        "pass": false,
+        "missed": [],
+        "over": [
+          "13",
+          "23",
+          "36",
+          "37"
+        ],
+        "lostShip": 0,
+        "id": "8-79",
+        "conflict": false
+      },
+      {
+        "ship": "03",
+        "unsafe": [
+          "01",
+          "04",
+          "07",
+          "12",
+          "13",
+          "14",
+          "15",
+          "18",
+          "23",
+          "24",
+          "27",
+          "34",
+          "36",
+          "37",
+          "38",
+          "45",
+          "46",
+          "47",
+          "48",
+          "57",
+          "78"
+        ],
+        "valid": true,
+        "shipOK": true,
+        "exact": false,
+        "pass": false,
+        "missed": [],
+        "over": [
+          "01",
+          "04",
+          "07",
+          "12",
+          "13",
+          "14",
+          "15",
+          "23",
+          "24",
+          "27",
+          "34",
+          "36",
+          "37",
+          "45",
+          "46",
+          "47",
+          "57"
+        ],
+        "lostShip": 0,
+        "id": "6-29",
+        "conflict": false
+      },
+      {
+        "ship": "25",
+        "unsafe": [
+          "05",
+          "08",
+          "15",
+          "18",
+          "28",
+          "35",
+          "38",
+          "45",
+          "48",
+          "56",
+          "57",
+          "59",
+          "68",
+          "78",
+          "89"
+        ],
+        "valid": true,
+        "shipOK": true,
+        "exact": false,
+        "pass": false,
+        "missed": [],
+        "over": [
+          "08",
+          "28",
+          "35",
+          "38",
+          "45",
+          "48",
+          "56",
+          "57",
+          "59",
+          "68",
+          "78",
+          "89"
+        ],
+        "lostShip": 0,
+        "id": "7-50",
+        "conflict": false
+      },
+      {
+        "ship": "03",
+        "unsafe": [
+          "01",
+          "02",
+          "05",
+          "07",
+          "08",
+          "09"
+        ],
+        "valid": true,
+        "shipOK": true,
+        "exact": false,
+        "pass": false,
+        "missed": [],
+        "over": [
+          "02",
+          "05",
+          "07",
+          "09"
+        ],
+        "lostShip": 0,
+        "id": "8-193",
+        "conflict": false
+      },
+      {
+        "ship": "49",
+        "unsafe": [
+          "05",
+          "09",
+          "35",
+          "39",
+          "56",
+          "58",
+          "59",
+          "69",
+          "79",
+          "89"
+        ],
+        "valid": true,
+        "shipOK": true,
+        "exact": false,
+        "pass": false,
+        "missed": [],
+        "over": [
+          "05",
+          "09",
+          "35",
+          "39",
+          "56",
+          "58",
+          "59",
+          "69",
+          "79",
+          "89"
+        ],
+        "lostShip": 0,
+        "id": "6-9",
+        "conflict": false
+      },
+      {
+        "ship": "07",
+        "unsafe": [
+          "17",
+          "27",
+          "47",
+          "67",
+          "78",
+          "79"
+        ],
+        "valid": true,
+        "shipOK": true,
+        "exact": false,
+        "pass": false,
+        "missed": [],
+        "over": [
+          "27",
+          "67",
+          "78",
+          "79"
+        ],
+        "lostShip": 0,
+        "id": "6-2",
+        "conflict": false
+      },
+      {
+        "ship": "03",
+        "unsafe": [
+          "01",
+          "09",
+          "12",
+          "13",
+          "14",
+          "15",
+          "16",
+          "18",
+          "19",
+          "23",
+          "29",
+          "34",
+          "35",
+          "36",
+          "38",
+          "39",
+          "49",
+          "59",
+          "69",
+          "89"
+        ],
+        "valid": true,
+        "shipOK": true,
+        "exact": false,
+        "pass": false,
+        "missed": [],
+        "over": [
+          "09",
+          "12",
+          "13",
+          "14",
+          "15",
+          "16",
+          "18",
+          "19",
+          "23",
+          "29",
+          "34",
+          "35",
+          "36",
+          "38",
+          "39",
+          "49",
+          "59",
+          "69",
+          "89"
+        ],
+        "lostShip": 0,
+        "id": "8-44",
+        "conflict": false
+      }
+    ]
+  }
+}

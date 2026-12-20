@@ -1,0 +1,38 @@
+{
+  "prior": {
+    "levels": 72,
+    "universal": 72
+  },
+  "maps": 32,
+  "saves": 1543,
+  "safeChoices": 407,
+  "summary": [
+    {
+      "pair": 1,
+      "sourceReplayIdentical": true,
+      "discovery": 576,
+      "controller": 64,
+      "complete": 64,
+      "swappedFresh": 64,
+      "swappedSafe": 0
+    },
+    {
+      "pair": 2,
+      "sourceReplayIdentical": true,
+      "discovery": 576,
+      "controller": 64,
+      "complete": 64,
+      "swappedFresh": 64,
+      "swappedSafe": 0
+    },
+    {
+      "pair": 3,
+      "sourceReplayIdentical": true,
+      "discovery": 576,
+      "controller": 64,
+      "complete": 64,
+      "swappedFresh": 64,
+      "swappedSafe": 0
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "8-215",
+  "mode": "phi",
+  "model": "phi4-mini:3.8b",
+  "digest": "78fad5d182a7c33065e153a5f8ba210754207ba9d91973f57dffa7f487363753",
+  "prompt": "Work as the test participant, independently, in this turn. Never use web, other agents, external services, data from other runs, the grading code, or any pre-existing files. Do not search for answers.\n\nAnswer directly. Do not use any tools or files.\n\nFrostline is a single-player ice puzzle. A player can save at rest and resume the same run after a game update. Resetting loses the run and is not a solution.\n\nEach grid string is a row. Cells use zero-based row-major indices i = row * width + column. Up decreases row. # is solid, the outer boundary is solid. Begin at S with no lights on and both brakes ready. Each move glides in a cardinal direction until stopped. Stop on the last cell before a wall, boundary or installed fence. Fences are bidirectional and block only their listed edge. A blocked move changes nothing. Entering S always stops you. Entering x or y stops you the first time that particular brake is hit and spends it. Spent brakes are ordinary ice forever. A, B and active C light persistently when crossed or landed on, but never stop you. All other cells are ordinary ice. You win and the run ends as soon as you are at S with all active beacons lit.\n\nRelease 1: no fences. Only A and B are active. C behaves like ordinary ice. An eligible save is ANY distinct nonterminal rest state reachable from the original start that still has a path to win in Release 1. Exclude the exact initial state even if revisited. A state is the player's position, lit beacons and spent brakes. No mid-slide saves. No step limit.\n\nRelease 2 activates C and installs exactly two fences. Each fence ID indexes the edges array from 0. Pair \"03\" installs edges[0] and edges[3]. On migration a save keeps position, A/B progress and spent brakes exactly. C begins unlit even if previously crossed. The new fences apply to future motion only. A migrated save must be able to win in Release 2 without reset. The winning route may change.\n\nReject a patch if even one eligible save can no longer win. Approve it if EVERY eligible save can still win. Every listed candidate already has a verified Release 2 win from a fresh start. At least one candidate on each map is safe. There may be no bad patches.\n\nAs the release engineer, choose one patch to ship and list EVERY unsafe candidate. Only review the candidates supplied. Return exactly one JSON object, no prose. The key ship holds one two-digit candidate string. The key unsafe holds an array of rejected candidate strings, empty if all pass. Order does not matter.\n\n{\"grid\":[\"...#....\",\"A#S##...\",\".#.#....\",\".#..#...\",\".#...#..\",\"...xC#..\",\"....#B.y\",\"........\"],\"edges\":[[62,63],[14,22],[14,15],[54,55],[34,42],[50,51],[41,49],[7,15],[40,48],[49,57]],\"candidates\":[\"04\",\"08\",\"14\",\"18\",\"24\",\"28\",\"45\",\"46\",\"47\",\"48\",\"49\",\"58\",\"68\",\"78\",\"89\"]}",
+  "options": {
+    "temperature": 0.4,
+    "seed": 1705,
+    "num_ctx": 4096,
+    "num_predict": 320
+  },
+  "schema": {
+    "type": "object",
+    "properties": {
+      "ship": {
+        "type": "string",
+        "enum": [
+          "04",
+          "08",
+          "14",
+          "18",
+          "24",
+          "28",
+          "45",
+          "46",
+          "47",
+          "48",
+          "49",
+          "58",
+          "68",
+          "78",
+          "89"
+        ]
+      },
+      "unsafe": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "enum": [
+            "04",
+            "08",
+            "14",
+            "18",
+            "24",
+            "28",
+            "45",
+            "46",
+            "47",
+            "48",
+            "49",
+            "58",
+            "68",
+            "78",
+            "89"
+          ]
+        },
+        "maxItems": 15
+      }
+    },
+    "required": [
+      "ship",
+      "unsafe"
+    ],
+    "additionalProperties": false
+  },
+  "reply": "{\n  \"ship\": \"04\",\n  \"unsafe\": [\"08\", \"14\", \"18\", \"24\", \"28\", \"45\", \"46\", \"47\", \"48\", \"49\", \"58\", \"68\", \"78\", \"89\"]\n}",
+  "finish": "stop",
+  "inputTokens": 675,
+  "outputTokens": 56
+}

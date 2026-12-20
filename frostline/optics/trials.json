@@ -1,0 +1,3606 @@
+{
+  "browser": "Chrome 159.0.8154.108",
+  "deviceScaleFactor": 1,
+  "trials": [
+    {
+      "map": "6-2",
+      "code": "07",
+      "fault": "ok",
+      "w": 640,
+      "h": 480,
+      "signal": {
+        "fence0": 937,
+        "fence1": 694,
+        "x": 1123,
+        "y": 1120,
+        "tower": 690
+      },
+      "min": 33,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 78,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "6-9",
+      "code": "05",
+      "fault": "ok",
+      "w": 640,
+      "h": 480,
+      "signal": {
+        "fence0": 690,
+        "fence1": 998,
+        "x": 1124,
+        "y": 1123,
+        "tower": 682
+      },
+      "min": 33,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 80,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "6-25",
+      "code": "14",
+      "fault": "ok",
+      "w": 640,
+      "h": 480,
+      "signal": {
+        "fence0": 686,
+        "fence1": 942,
+        "x": 1123,
+        "y": 1122,
+        "tower": 682
+      },
+      "min": 33,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 76,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "6-29",
+      "code": "01",
+      "fault": "ok",
+      "w": 640,
+      "h": 480,
+      "signal": {
+        "fence0": 997,
+        "fence1": 690,
+        "x": 1123,
+        "y": 1124,
+        "tower": 690
+      },
+      "min": 33,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 76,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "6-80",
+      "code": "68",
+      "fault": "ok",
+      "w": 640,
+      "h": 480,
+      "signal": {
+        "fence0": 995,
+        "fence1": 688,
+        "x": 1124,
+        "y": 1123,
+        "tower": 687
+      },
+      "min": 33,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 82,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "6-85",
+      "code": "05",
+      "fault": "ok",
+      "w": 640,
+      "h": 480,
+      "signal": {
+        "fence0": 682,
+        "fence1": 993,
+        "x": 1123,
+        "y": 1124,
+        "tower": 690
+      },
+      "min": 33,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 78,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "6-103",
+      "code": "01",
+      "fault": "ok",
+      "w": 640,
+      "h": 480,
+      "signal": {
+        "fence0": 990,
+        "fence1": 996,
+        "x": 1124,
+        "y": 1123,
+        "tower": 689
+      },
+      "min": 33,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 78,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "6-117",
+      "code": "02",
+      "fault": "ok",
+      "w": 640,
+      "h": 480,
+      "signal": {
+        "fence0": 453,
+        "fence1": 996,
+        "x": 1121,
+        "y": 1124,
+        "tower": 690
+      },
+      "min": 33,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 80,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "6-118",
+      "code": "23",
+      "fault": "ok",
+      "w": 640,
+      "h": 480,
+      "signal": {
+        "fence0": 694,
+        "fence1": 995,
+        "x": 1123,
+        "y": 1121,
+        "tower": 689
+      },
+      "min": 33,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 78,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "6-120",
+      "code": "01",
+      "fault": "ok",
+      "w": 640,
+      "h": 480,
+      "signal": {
+        "fence0": 693,
+        "fence1": 991,
+        "x": 1124,
+        "y": 1124,
+        "tower": 687
+      },
+      "min": 33,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 78,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "6-134",
+      "code": "12",
+      "fault": "ok",
+      "w": 640,
+      "h": 480,
+      "signal": {
+        "fence0": 972,
+        "fence1": 690,
+        "x": 1114,
+        "y": 1110,
+        "tower": 691
+      },
+      "min": 33,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 82,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "6-227",
+      "code": "12",
+      "fault": "ok",
+      "w": 640,
+      "h": 480,
+      "signal": {
+        "fence0": 692,
+        "fence1": 662,
+        "x": 1123,
+        "y": 1119,
+        "tower": 683
+      },
+      "min": 33,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 78,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "6-242",
+      "code": "39",
+      "fault": "ok",
+      "w": 640,
+      "h": 480,
+      "signal": {
+        "fence0": 694,
+        "fence1": 997,
+        "x": 1122,
+        "y": 1118,
+        "tower": 683
+      },
+      "min": 33,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 70,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "6-247",
+      "code": "01",
+      "fault": "ok",
+      "w": 640,
+      "h": 480,
+      "signal": {
+        "fence0": 694,
+        "fence1": 1000,
+        "x": 1123,
+        "y": 1122,
+        "tower": 682
+      },
+      "min": 33,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 76,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "6-254",
+      "code": "01",
+      "fault": "ok",
+      "w": 640,
+      "h": 480,
+      "signal": {
+        "fence0": 691,
+        "fence1": 680,
+        "x": 1123,
+        "y": 1111,
+        "tower": 691
+      },
+      "min": 33,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 72,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "6-280",
+      "code": "02",
+      "fault": "ok",
+      "w": 640,
+      "h": 480,
+      "signal": {
+        "fence0": 688,
+        "fence1": 694,
+        "x": 1121,
+        "y": 1124,
+        "tower": 694
+      },
+      "min": 33,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 80,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "6-324",
+      "code": "01",
+      "fault": "ok",
+      "w": 640,
+      "h": 480,
+      "signal": {
+        "fence0": 961,
+        "fence1": 694,
+        "x": 1113,
+        "y": 1124,
+        "tower": 683
+      },
+      "min": 33,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 76,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "6-336",
+      "code": "01",
+      "fault": "ok",
+      "w": 640,
+      "h": 480,
+      "signal": {
+        "fence0": 694,
+        "fence1": 691,
+        "x": 1114,
+        "y": 1122,
+        "tower": 682
+      },
+      "min": 33,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 80,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "6-347",
+      "code": "08",
+      "fault": "ok",
+      "w": 640,
+      "h": 480,
+      "signal": {
+        "fence0": 671,
+        "fence1": 690,
+        "x": 1123,
+        "y": 1121,
+        "tower": 683
+      },
+      "min": 33,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 82,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "6-371",
+      "code": "08",
+      "fault": "ok",
+      "w": 640,
+      "h": 480,
+      "signal": {
+        "fence0": 680,
+        "fence1": 688,
+        "x": 1123,
+        "y": 1125,
+        "tower": 687
+      },
+      "min": 33,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 78,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "6-397",
+      "code": "03",
+      "fault": "ok",
+      "w": 640,
+      "h": 480,
+      "signal": {
+        "fence0": 692,
+        "fence1": 995,
+        "x": 1122,
+        "y": 1123,
+        "tower": 689
+      },
+      "min": 33,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 88,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "6-439",
+      "code": "03",
+      "fault": "ok",
+      "w": 640,
+      "h": 480,
+      "signal": {
+        "fence0": 934,
+        "fence1": 994,
+        "x": 1114,
+        "y": 1111,
+        "tower": 694
+      },
+      "min": 33,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 76,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "6-456",
+      "code": "23",
+      "fault": "ok",
+      "w": 640,
+      "h": 480,
+      "signal": {
+        "fence0": 996,
+        "fence1": 669,
+        "x": 1123,
+        "y": 1124,
+        "tower": 691
+      },
+      "min": 33,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 74,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "6-477",
+      "code": "26",
+      "fault": "ok",
+      "w": 640,
+      "h": 480,
+      "signal": {
+        "fence0": 939,
+        "fence1": 694,
+        "x": 1124,
+        "y": 1115,
+        "tower": 687
+      },
+      "min": 33,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 76,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "7-1",
+      "code": "46",
+      "fault": "ok",
+      "w": 640,
+      "h": 480,
+      "signal": {
+        "fence0": 786,
+        "fence1": 523,
+        "x": 874,
+        "y": 876,
+        "tower": 539
+      },
+      "min": 26,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 108,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "7-5",
+      "code": "04",
+      "fault": "ok",
+      "w": 640,
+      "h": 480,
+      "signal": {
+        "fence0": 787,
+        "fence1": 546,
+        "x": 878,
+        "y": 867,
+        "tower": 542
+      },
+      "min": 26,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 108,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "7-32",
+      "code": "13",
+      "fault": "ok",
+      "w": 640,
+      "h": 480,
+      "signal": {
+        "fence0": 741,
+        "fence1": 538,
+        "x": 881,
+        "y": 877,
+        "tower": 531
+      },
+      "min": 26,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 106,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "7-45",
+      "code": "08",
+      "fault": "ok",
+      "w": 640,
+      "h": 480,
+      "signal": {
+        "fence0": 536,
+        "fence1": 784,
+        "x": 878,
+        "y": 881,
+        "tower": 538
+      },
+      "min": 26,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 104,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "7-50",
+      "code": "08",
+      "fault": "ok",
+      "w": 640,
+      "h": 480,
+      "signal": {
+        "fence0": 783,
+        "fence1": 536,
+        "x": 875,
+        "y": 880,
+        "tower": 542
+      },
+      "min": 26,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 110,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "7-111",
+      "code": "06",
+      "fault": "ok",
+      "w": 640,
+      "h": 480,
+      "signal": {
+        "fence0": 784,
+        "fence1": 789,
+        "x": 877,
+        "y": 881,
+        "tower": 543
+      },
+      "min": 26,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 118,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "7-159",
+      "code": "07",
+      "fault": "ok",
+      "w": 640,
+      "h": 480,
+      "signal": {
+        "fence0": 543,
+        "fence1": 549,
+        "x": 878,
+        "y": 881,
+        "tower": 537
+      },
+      "min": 26,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 112,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "7-220",
+      "code": "03",
+      "fault": "ok",
+      "w": 640,
+      "h": 480,
+      "signal": {
+        "fence0": 548,
+        "fence1": 544,
+        "x": 872,
+        "y": 868,
+        "tower": 541
+      },
+      "min": 26,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 114,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "7-245",
+      "code": "57",
+      "fault": "ok",
+      "w": 640,
+      "h": 480,
+      "signal": {
+        "fence0": 779,
+        "fence1": 774,
+        "x": 875,
+        "y": 877,
+        "tower": 542
+      },
+      "min": 26,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 108,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "7-249",
+      "code": "14",
+      "fault": "ok",
+      "w": 640,
+      "h": 480,
+      "signal": {
+        "fence0": 539,
+        "fence1": 787,
+        "x": 869,
+        "y": 882,
+        "tower": 541
+      },
+      "min": 26,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 118,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "7-256",
+      "code": "02",
+      "fault": "ok",
+      "w": 640,
+      "h": 480,
+      "signal": {
+        "fence0": 539,
+        "fence1": 547,
+        "x": 874,
+        "y": 877,
+        "tower": 541
+      },
+      "min": 26,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 114,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "7-271",
+      "code": "02",
+      "fault": "ok",
+      "w": 640,
+      "h": 480,
+      "signal": {
+        "fence0": 538,
+        "fence1": 548,
+        "x": 878,
+        "y": 879,
+        "tower": 539
+      },
+      "min": 26,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 114,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "7-273",
+      "code": "09",
+      "fault": "ok",
+      "w": 640,
+      "h": 480,
+      "signal": {
+        "fence0": 788,
+        "fence1": 778,
+        "x": 879,
+        "y": 882,
+        "tower": 538
+      },
+      "min": 26,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 116,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "7-276",
+      "code": "01",
+      "fault": "ok",
+      "w": 640,
+      "h": 480,
+      "signal": {
+        "fence0": 742,
+        "fence1": 774,
+        "x": 867,
+        "y": 877,
+        "tower": 539
+      },
+      "min": 26,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 116,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "7-281",
+      "code": "06",
+      "fault": "ok",
+      "w": 640,
+      "h": 480,
+      "signal": {
+        "fence0": 734,
+        "fence1": 549,
+        "x": 877,
+        "y": 877,
+        "tower": 547
+      },
+      "min": 26,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 116,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "7-306",
+      "code": "24",
+      "fault": "ok",
+      "w": 640,
+      "h": 480,
+      "signal": {
+        "fence0": 534,
+        "fence1": 733,
+        "x": 875,
+        "y": 878,
+        "tower": 538
+      },
+      "min": 26,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 116,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "7-373",
+      "code": "01",
+      "fault": "ok",
+      "w": 640,
+      "h": 480,
+      "signal": {
+        "fence0": 737,
+        "fence1": 549,
+        "x": 867,
+        "y": 877,
+        "tower": 537
+      },
+      "min": 26,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 112,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "7-377",
+      "code": "05",
+      "fault": "ok",
+      "w": 640,
+      "h": 480,
+      "signal": {
+        "fence0": 549,
+        "fence1": 548,
+        "x": 877,
+        "y": 878,
+        "tower": 537
+      },
+      "min": 26,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 112,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "7-390",
+      "code": "34",
+      "fault": "ok",
+      "w": 640,
+      "h": 480,
+      "signal": {
+        "fence0": 783,
+        "fence1": 548,
+        "x": 877,
+        "y": 878,
+        "tower": 537
+      },
+      "min": 26,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 114,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "7-418",
+      "code": "01",
+      "fault": "ok",
+      "w": 640,
+      "h": 480,
+      "signal": {
+        "fence0": 545,
+        "fence1": 781,
+        "x": 863,
+        "y": 874,
+        "tower": 538
+      },
+      "min": 26,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 112,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "7-421",
+      "code": "01",
+      "fault": "ok",
+      "w": 640,
+      "h": 480,
+      "signal": {
+        "fence0": 774,
+        "fence1": 774,
+        "x": 875,
+        "y": 875,
+        "tower": 532
+      },
+      "min": 26,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 112,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "7-428",
+      "code": "02",
+      "fault": "ok",
+      "w": 640,
+      "h": 480,
+      "signal": {
+        "fence0": 543,
+        "fence1": 777,
+        "x": 877,
+        "y": 877,
+        "tower": 543
+      },
+      "min": 26,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 114,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "7-440",
+      "code": "09",
+      "fault": "ok",
+      "w": 640,
+      "h": 480,
+      "signal": {
+        "fence0": 524,
+        "fence1": 538,
+        "x": 875,
+        "y": 877,
+        "tower": 543
+      },
+      "min": 26,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 110,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "7-472",
+      "code": "04",
+      "fault": "ok",
+      "w": 640,
+      "h": 480,
+      "signal": {
+        "fence0": 778,
+        "fence1": 538,
+        "x": 867,
+        "y": 866,
+        "tower": 537
+      },
+      "min": 26,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 112,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "8-44",
+      "code": "03",
+      "fault": "ok",
+      "w": 640,
+      "h": 480,
+      "signal": {
+        "fence0": 442,
+        "fence1": 447,
+        "x": 696,
+        "y": 705,
+        "tower": 439
+      },
+      "min": 21,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 150,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "8-79",
+      "code": "13",
+      "fault": "ok",
+      "w": 640,
+      "h": 480,
+      "signal": {
+        "fence0": 442,
+        "fence1": 434,
+        "x": 696,
+        "y": 705,
+        "tower": 433
+      },
+      "min": 21,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 148,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "8-96",
+      "code": "05",
+      "fault": "ok",
+      "w": 640,
+      "h": 480,
+      "signal": {
+        "fence0": 635,
+        "fence1": 631,
+        "x": 707,
+        "y": 705,
+        "tower": 435
+      },
+      "min": 21,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 144,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "8-122",
+      "code": "47",
+      "fault": "ok",
+      "w": 640,
+      "h": 480,
+      "signal": {
+        "fence0": 447,
+        "fence1": 630,
+        "x": 705,
+        "y": 705,
+        "tower": 435
+      },
+      "min": 21,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 140,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "8-186",
+      "code": "01",
+      "fault": "ok",
+      "w": 640,
+      "h": 480,
+      "signal": {
+        "fence0": 444,
+        "fence1": 625,
+        "x": 705,
+        "y": 704,
+        "tower": 434
+      },
+      "min": 21,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 152,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "8-190",
+      "code": "02",
+      "fault": "ok",
+      "w": 640,
+      "h": 480,
+      "signal": {
+        "fence0": 636,
+        "fence1": 442,
+        "x": 707,
+        "y": 699,
+        "tower": 434
+      },
+      "min": 21,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 144,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "8-193",
+      "code": "02",
+      "fault": "ok",
+      "w": 640,
+      "h": 480,
+      "signal": {
+        "fence0": 633,
+        "fence1": 444,
+        "x": 706,
+        "y": 705,
+        "tower": 433
+      },
+      "min": 21,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 158,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "8-195",
+      "code": "35",
+      "fault": "ok",
+      "w": 640,
+      "h": 480,
+      "signal": {
+        "fence0": 439,
+        "fence1": 433,
+        "x": 703,
+        "y": 705,
+        "tower": 438
+      },
+      "min": 21,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 144,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "8-215",
+      "code": "14",
+      "fault": "ok",
+      "w": 640,
+      "h": 480,
+      "signal": {
+        "fence0": 632,
+        "fence1": 638,
+        "x": 707,
+        "y": 705,
+        "tower": 439
+      },
+      "min": 21,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 144,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "8-243",
+      "code": "01",
+      "fault": "ok",
+      "w": 640,
+      "h": 480,
+      "signal": {
+        "fence0": 443,
+        "fence1": 634,
+        "x": 704,
+        "y": 704,
+        "tower": 435
+      },
+      "min": 21,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 146,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "8-251",
+      "code": "08",
+      "fault": "ok",
+      "w": 640,
+      "h": 480,
+      "signal": {
+        "fence0": 618,
+        "fence1": 425,
+        "x": 701,
+        "y": 705,
+        "tower": 441
+      },
+      "min": 21,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 144,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "8-254",
+      "code": "17",
+      "fault": "ok",
+      "w": 640,
+      "h": 480,
+      "signal": {
+        "fence0": 634,
+        "fence1": 638,
+        "x": 696,
+        "y": 704,
+        "tower": 434
+      },
+      "min": 21,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 140,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "8-268",
+      "code": "12",
+      "fault": "ok",
+      "w": 640,
+      "h": 480,
+      "signal": {
+        "fence0": 636,
+        "fence1": 438,
+        "x": 707,
+        "y": 704,
+        "tower": 428
+      },
+      "min": 21,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 146,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "8-283",
+      "code": "02",
+      "fault": "ok",
+      "w": 640,
+      "h": 480,
+      "signal": {
+        "fence0": 439,
+        "fence1": 442,
+        "x": 704,
+        "y": 703,
+        "tower": 434
+      },
+      "min": 21,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 152,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "8-308",
+      "code": "23",
+      "fault": "ok",
+      "w": 640,
+      "h": 480,
+      "signal": {
+        "fence0": 433,
+        "fence1": 441,
+        "x": 705,
+        "y": 702,
+        "tower": 431
+      },
+      "min": 21,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 146,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "8-366",
+      "code": "68",
+      "fault": "ok",
+      "w": 640,
+      "h": 480,
+      "signal": {
+        "fence0": 439,
+        "fence1": 440,
+        "x": 704,
+        "y": 703,
+        "tower": 431
+      },
+      "min": 21,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 140,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "8-375",
+      "code": "08",
+      "fault": "ok",
+      "w": 640,
+      "h": 480,
+      "signal": {
+        "fence0": 631,
+        "fence1": 635,
+        "x": 707,
+        "y": 704,
+        "tower": 438
+      },
+      "min": 21,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 154,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "8-411",
+      "code": "37",
+      "fault": "ok",
+      "w": 640,
+      "h": 480,
+      "signal": {
+        "fence0": 439,
+        "fence1": 431,
+        "x": 704,
+        "y": 707,
+        "tower": 432
+      },
+      "min": 21,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 142,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "8-430",
+      "code": "16",
+      "fault": "ok",
+      "w": 640,
+      "h": 480,
+      "signal": {
+        "fence0": 442,
+        "fence1": 429,
+        "x": 705,
+        "y": 705,
+        "tower": 432
+      },
+      "min": 21,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 142,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "8-444",
+      "code": "04",
+      "fault": "ok",
+      "w": 640,
+      "h": 480,
+      "signal": {
+        "fence0": 437,
+        "fence1": 447,
+        "x": 704,
+        "y": 689,
+        "tower": 431
+      },
+      "min": 21,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 146,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "8-449",
+      "code": "05",
+      "fault": "ok",
+      "w": 640,
+      "h": 480,
+      "signal": {
+        "fence0": 631,
+        "fence1": 443,
+        "x": 706,
+        "y": 702,
+        "tower": 434
+      },
+      "min": 21,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 158,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "8-472",
+      "code": "01",
+      "fault": "ok",
+      "w": 640,
+      "h": 480,
+      "signal": {
+        "fence0": 441,
+        "fence1": 630,
+        "x": 707,
+        "y": 706,
+        "tower": 432
+      },
+      "min": 21,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 144,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "8-478",
+      "code": "05",
+      "fault": "ok",
+      "w": 640,
+      "h": 480,
+      "signal": {
+        "fence0": 441,
+        "fence1": 635,
+        "x": 705,
+        "y": 704,
+        "tower": 434
+      },
+      "min": 21,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 148,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "8-492",
+      "code": "04",
+      "fault": "ok",
+      "w": 640,
+      "h": 480,
+      "signal": {
+        "fence0": 441,
+        "fence1": 444,
+        "x": 703,
+        "y": 704,
+        "tower": 434
+      },
+      "min": 21,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 146,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "8-193",
+      "code": "02",
+      "fault": "hide",
+      "w": 640,
+      "h": 480,
+      "signal": {
+        "fence0": 0,
+        "fence1": 444,
+        "x": 706,
+        "y": 705,
+        "tower": 433
+      },
+      "min": 21,
+      "failed": [
+        "fence0"
+      ],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 158,
+      "errors": 0,
+      "pass": false
+    },
+    {
+      "map": "8-193",
+      "code": "02",
+      "fault": "rotate",
+      "w": 640,
+      "h": 480,
+      "signal": {
+        "fence0": 439,
+        "fence1": 444,
+        "x": 706,
+        "y": 705,
+        "tower": 433
+      },
+      "min": 21,
+      "failed": [],
+      "shape": [
+        false,
+        true
+      ],
+      "tested": 158,
+      "errors": 0,
+      "pass": false
+    },
+    {
+      "map": "8-193",
+      "code": "02",
+      "fault": "shift",
+      "w": 640,
+      "h": 480,
+      "signal": {
+        "fence0": 454,
+        "fence1": 444,
+        "x": 706,
+        "y": 705,
+        "tower": 433
+      },
+      "min": 21,
+      "failed": [],
+      "shape": [
+        false,
+        true
+      ],
+      "tested": 158,
+      "errors": 0,
+      "pass": false
+    },
+    {
+      "map": "8-193",
+      "code": "02",
+      "fault": "brake",
+      "w": 640,
+      "h": 480,
+      "signal": {
+        "fence0": 633,
+        "fence1": 444,
+        "x": 0,
+        "y": 705,
+        "tower": 433
+      },
+      "min": 21,
+      "failed": [
+        "x"
+      ],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 158,
+      "errors": 0,
+      "pass": false
+    },
+    {
+      "map": "8-193",
+      "code": "02",
+      "fault": "tower",
+      "w": 640,
+      "h": 480,
+      "signal": {
+        "fence0": 633,
+        "fence1": 444,
+        "x": 706,
+        "y": 705,
+        "tower": 0
+      },
+      "min": 21,
+      "failed": [
+        "tower"
+      ],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 158,
+      "errors": 0,
+      "pass": false
+    },
+    {
+      "map": "8-193",
+      "code": "02",
+      "fault": "physics",
+      "w": 640,
+      "h": 480,
+      "signal": {
+        "fence0": 633,
+        "fence1": 444,
+        "x": 706,
+        "y": 705,
+        "tower": 433
+      },
+      "min": 21,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 158,
+      "errors": 4,
+      "pass": false
+    },
+    {
+      "map": "6-2",
+      "code": "07",
+      "fault": "ok",
+      "w": 320,
+      "h": 320,
+      "signal": {
+        "fence0": 358,
+        "fence1": 269,
+        "x": 414,
+        "y": 411,
+        "tower": 251
+      },
+      "min": 12,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 78,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "6-9",
+      "code": "05",
+      "fault": "ok",
+      "w": 320,
+      "h": 320,
+      "signal": {
+        "fence0": 262,
+        "fence1": 378,
+        "x": 412,
+        "y": 414,
+        "tower": 256
+      },
+      "min": 12,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 80,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "6-25",
+      "code": "14",
+      "fault": "ok",
+      "w": 320,
+      "h": 320,
+      "signal": {
+        "fence0": 266,
+        "fence1": 354,
+        "x": 411,
+        "y": 414,
+        "tower": 256
+      },
+      "min": 12,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 76,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "6-29",
+      "code": "01",
+      "fault": "ok",
+      "w": 320,
+      "h": 320,
+      "signal": {
+        "fence0": 380,
+        "fence1": 262,
+        "x": 413,
+        "y": 416,
+        "tower": 253
+      },
+      "min": 12,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 76,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "6-80",
+      "code": "68",
+      "fault": "ok",
+      "w": 320,
+      "h": 320,
+      "signal": {
+        "fence0": 379,
+        "fence1": 263,
+        "x": 412,
+        "y": 413,
+        "tower": 250
+      },
+      "min": 12,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 82,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "6-85",
+      "code": "05",
+      "fault": "ok",
+      "w": 320,
+      "h": 320,
+      "signal": {
+        "fence0": 261,
+        "fence1": 381,
+        "x": 413,
+        "y": 412,
+        "tower": 251
+      },
+      "min": 12,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 78,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "6-103",
+      "code": "01",
+      "fault": "ok",
+      "w": 320,
+      "h": 320,
+      "signal": {
+        "fence0": 378,
+        "fence1": 379,
+        "x": 413,
+        "y": 413,
+        "tower": 260
+      },
+      "min": 12,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 78,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "6-117",
+      "code": "02",
+      "fault": "ok",
+      "w": 320,
+      "h": 320,
+      "signal": {
+        "fence0": 179,
+        "fence1": 375,
+        "x": 412,
+        "y": 416,
+        "tower": 251
+      },
+      "min": 12,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 80,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "6-118",
+      "code": "23",
+      "fault": "ok",
+      "w": 320,
+      "h": 320,
+      "signal": {
+        "fence0": 269,
+        "fence1": 380,
+        "x": 415,
+        "y": 413,
+        "tower": 261
+      },
+      "min": 12,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 78,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "6-120",
+      "code": "01",
+      "fault": "ok",
+      "w": 320,
+      "h": 320,
+      "signal": {
+        "fence0": 266,
+        "fence1": 381,
+        "x": 412,
+        "y": 412,
+        "tower": 250
+      },
+      "min": 12,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 78,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "6-134",
+      "code": "12",
+      "fault": "ok",
+      "w": 320,
+      "h": 320,
+      "signal": {
+        "fence0": 366,
+        "fence1": 262,
+        "x": 410,
+        "y": 407,
+        "tower": 259
+      },
+      "min": 12,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 82,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "6-227",
+      "code": "12",
+      "fault": "ok",
+      "w": 320,
+      "h": 320,
+      "signal": {
+        "fence0": 269,
+        "fence1": 256,
+        "x": 413,
+        "y": 408,
+        "tower": 259
+      },
+      "min": 12,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 78,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "6-242",
+      "code": "39",
+      "fault": "ok",
+      "w": 320,
+      "h": 320,
+      "signal": {
+        "fence0": 270,
+        "fence1": 375,
+        "x": 411,
+        "y": 411,
+        "tower": 261
+      },
+      "min": 12,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 70,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "6-247",
+      "code": "01",
+      "fault": "ok",
+      "w": 320,
+      "h": 320,
+      "signal": {
+        "fence0": 267,
+        "fence1": 380,
+        "x": 413,
+        "y": 414,
+        "tower": 261
+      },
+      "min": 12,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 76,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "6-254",
+      "code": "01",
+      "fault": "ok",
+      "w": 320,
+      "h": 320,
+      "signal": {
+        "fence0": 270,
+        "fence1": 264,
+        "x": 413,
+        "y": 409,
+        "tower": 259
+      },
+      "min": 12,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 72,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "6-280",
+      "code": "02",
+      "fault": "ok",
+      "w": 320,
+      "h": 320,
+      "signal": {
+        "fence0": 263,
+        "fence1": 269,
+        "x": 413,
+        "y": 414,
+        "tower": 259
+      },
+      "min": 12,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 80,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "6-324",
+      "code": "01",
+      "fault": "ok",
+      "w": 320,
+      "h": 320,
+      "signal": {
+        "fence0": 371,
+        "fence1": 267,
+        "x": 410,
+        "y": 414,
+        "tower": 259
+      },
+      "min": 12,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 76,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "6-336",
+      "code": "01",
+      "fault": "ok",
+      "w": 320,
+      "h": 320,
+      "signal": {
+        "fence0": 266,
+        "fence1": 270,
+        "x": 408,
+        "y": 411,
+        "tower": 256
+      },
+      "min": 12,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 80,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "6-347",
+      "code": "08",
+      "fault": "ok",
+      "w": 320,
+      "h": 320,
+      "signal": {
+        "fence0": 258,
+        "fence1": 269,
+        "x": 415,
+        "y": 410,
+        "tower": 259
+      },
+      "min": 12,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 82,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "6-371",
+      "code": "08",
+      "fault": "ok",
+      "w": 320,
+      "h": 320,
+      "signal": {
+        "fence0": 259,
+        "fence1": 263,
+        "x": 414,
+        "y": 415,
+        "tower": 250
+      },
+      "min": 12,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 78,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "6-397",
+      "code": "03",
+      "fault": "ok",
+      "w": 320,
+      "h": 320,
+      "signal": {
+        "fence0": 269,
+        "fence1": 379,
+        "x": 414,
+        "y": 414,
+        "tower": 256
+      },
+      "min": 12,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 88,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "6-439",
+      "code": "03",
+      "fault": "ok",
+      "w": 320,
+      "h": 320,
+      "signal": {
+        "fence0": 354,
+        "fence1": 376,
+        "x": 410,
+        "y": 408,
+        "tower": 259
+      },
+      "min": 12,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 76,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "6-456",
+      "code": "23",
+      "fault": "ok",
+      "w": 320,
+      "h": 320,
+      "signal": {
+        "fence0": 380,
+        "fence1": 258,
+        "x": 413,
+        "y": 414,
+        "tower": 249
+      },
+      "min": 12,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 74,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "6-477",
+      "code": "26",
+      "fault": "ok",
+      "w": 320,
+      "h": 320,
+      "signal": {
+        "fence0": 354,
+        "fence1": 269,
+        "x": 414,
+        "y": 410,
+        "tower": 250
+      },
+      "min": 12,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 76,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "7-1",
+      "code": "46",
+      "fault": "ok",
+      "w": 320,
+      "h": 320,
+      "signal": {
+        "fence0": 304,
+        "fence1": 206,
+        "x": 331,
+        "y": 331,
+        "tower": 205
+      },
+      "min": 10,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 108,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "7-5",
+      "code": "04",
+      "fault": "ok",
+      "w": 320,
+      "h": 320,
+      "signal": {
+        "fence0": 310,
+        "fence1": 215,
+        "x": 330,
+        "y": 328,
+        "tower": 205
+      },
+      "min": 10,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 108,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "7-32",
+      "code": "13",
+      "fault": "ok",
+      "w": 320,
+      "h": 320,
+      "signal": {
+        "fence0": 281,
+        "fence1": 214,
+        "x": 331,
+        "y": 330,
+        "tower": 204
+      },
+      "min": 10,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 106,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "7-45",
+      "code": "08",
+      "fault": "ok",
+      "w": 320,
+      "h": 320,
+      "signal": {
+        "fence0": 213,
+        "fence1": 309,
+        "x": 329,
+        "y": 331,
+        "tower": 208
+      },
+      "min": 10,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 104,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "7-50",
+      "code": "08",
+      "fault": "ok",
+      "w": 320,
+      "h": 320,
+      "signal": {
+        "fence0": 310,
+        "fence1": 213,
+        "x": 329,
+        "y": 329,
+        "tower": 209
+      },
+      "min": 10,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 110,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "7-111",
+      "code": "06",
+      "fault": "ok",
+      "w": 320,
+      "h": 320,
+      "signal": {
+        "fence0": 305,
+        "fence1": 300,
+        "x": 331,
+        "y": 330,
+        "tower": 205
+      },
+      "min": 10,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 118,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "7-159",
+      "code": "07",
+      "fault": "ok",
+      "w": 320,
+      "h": 320,
+      "signal": {
+        "fence0": 212,
+        "fence1": 217,
+        "x": 329,
+        "y": 330,
+        "tower": 202
+      },
+      "min": 10,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 112,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "7-220",
+      "code": "03",
+      "fault": "ok",
+      "w": 320,
+      "h": 320,
+      "signal": {
+        "fence0": 213,
+        "fence1": 215,
+        "x": 328,
+        "y": 326,
+        "tower": 208
+      },
+      "min": 10,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 114,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "7-245",
+      "code": "57",
+      "fault": "ok",
+      "w": 320,
+      "h": 320,
+      "signal": {
+        "fence0": 304,
+        "fence1": 306,
+        "x": 330,
+        "y": 331,
+        "tower": 209
+      },
+      "min": 10,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 108,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "7-249",
+      "code": "14",
+      "fault": "ok",
+      "w": 320,
+      "h": 320,
+      "signal": {
+        "fence0": 214,
+        "fence1": 308,
+        "x": 328,
+        "y": 331,
+        "tower": 207
+      },
+      "min": 10,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 118,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "7-256",
+      "code": "02",
+      "fault": "ok",
+      "w": 320,
+      "h": 320,
+      "signal": {
+        "fence0": 214,
+        "fence1": 216,
+        "x": 331,
+        "y": 331,
+        "tower": 207
+      },
+      "min": 10,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 114,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "7-271",
+      "code": "02",
+      "fault": "ok",
+      "w": 320,
+      "h": 320,
+      "signal": {
+        "fence0": 210,
+        "fence1": 213,
+        "x": 332,
+        "y": 330,
+        "tower": 209
+      },
+      "min": 10,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 114,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "7-273",
+      "code": "09",
+      "fault": "ok",
+      "w": 320,
+      "h": 320,
+      "signal": {
+        "fence0": 305,
+        "fence1": 302,
+        "x": 328,
+        "y": 331,
+        "tower": 208
+      },
+      "min": 10,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 116,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "7-276",
+      "code": "01",
+      "fault": "ok",
+      "w": 320,
+      "h": 320,
+      "signal": {
+        "fence0": 291,
+        "fence1": 306,
+        "x": 326,
+        "y": 331,
+        "tower": 209
+      },
+      "min": 10,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 116,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "7-281",
+      "code": "06",
+      "fault": "ok",
+      "w": 320,
+      "h": 320,
+      "signal": {
+        "fence0": 291,
+        "fence1": 218,
+        "x": 331,
+        "y": 329,
+        "tower": 203
+      },
+      "min": 10,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 116,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "7-306",
+      "code": "24",
+      "fault": "ok",
+      "w": 320,
+      "h": 320,
+      "signal": {
+        "fence0": 212,
+        "fence1": 287,
+        "x": 329,
+        "y": 329,
+        "tower": 206
+      },
+      "min": 10,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 116,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "7-373",
+      "code": "01",
+      "fault": "ok",
+      "w": 320,
+      "h": 320,
+      "signal": {
+        "fence0": 292,
+        "fence1": 218,
+        "x": 326,
+        "y": 330,
+        "tower": 202
+      },
+      "min": 10,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 112,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "7-377",
+      "code": "05",
+      "fault": "ok",
+      "w": 320,
+      "h": 320,
+      "signal": {
+        "fence0": 213,
+        "fence1": 216,
+        "x": 330,
+        "y": 331,
+        "tower": 210
+      },
+      "min": 10,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 112,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "7-390",
+      "code": "34",
+      "fault": "ok",
+      "w": 320,
+      "h": 320,
+      "signal": {
+        "fence0": 305,
+        "fence1": 216,
+        "x": 331,
+        "y": 333,
+        "tower": 210
+      },
+      "min": 10,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 114,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "7-418",
+      "code": "01",
+      "fault": "ok",
+      "w": 320,
+      "h": 320,
+      "signal": {
+        "fence0": 215,
+        "fence1": 304,
+        "x": 326,
+        "y": 330,
+        "tower": 206
+      },
+      "min": 10,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 112,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "7-421",
+      "code": "01",
+      "fault": "ok",
+      "w": 320,
+      "h": 320,
+      "signal": {
+        "fence0": 307,
+        "fence1": 306,
+        "x": 330,
+        "y": 331,
+        "tower": 209
+      },
+      "min": 10,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 112,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "7-428",
+      "code": "02",
+      "fault": "ok",
+      "w": 320,
+      "h": 320,
+      "signal": {
+        "fence0": 216,
+        "fence1": 305,
+        "x": 330,
+        "y": 331,
+        "tower": 207
+      },
+      "min": 10,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 114,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "7-440",
+      "code": "09",
+      "fault": "ok",
+      "w": 320,
+      "h": 320,
+      "signal": {
+        "fence0": 206,
+        "fence1": 210,
+        "x": 329,
+        "y": 331,
+        "tower": 207
+      },
+      "min": 10,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 110,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "7-472",
+      "code": "04",
+      "fault": "ok",
+      "w": 320,
+      "h": 320,
+      "signal": {
+        "fence0": 302,
+        "fence1": 210,
+        "x": 328,
+        "y": 324,
+        "tower": 205
+      },
+      "min": 10,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 112,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "8-44",
+      "code": "03",
+      "fault": "ok",
+      "w": 320,
+      "h": 320,
+      "signal": {
+        "fence0": 177,
+        "fence1": 177,
+        "x": 267,
+        "y": 267,
+        "tower": 172
+      },
+      "min": 8,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 150,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "8-79",
+      "code": "13",
+      "fault": "ok",
+      "w": 320,
+      "h": 320,
+      "signal": {
+        "fence0": 182,
+        "fence1": 175,
+        "x": 268,
+        "y": 270,
+        "tower": 167
+      },
+      "min": 8,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 148,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "8-96",
+      "code": "05",
+      "fault": "ok",
+      "w": 320,
+      "h": 320,
+      "signal": {
+        "fence0": 255,
+        "fence1": 252,
+        "x": 270,
+        "y": 270,
+        "tower": 167
+      },
+      "min": 8,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 144,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "8-122",
+      "code": "47",
+      "fault": "ok",
+      "w": 320,
+      "h": 320,
+      "signal": {
+        "fence0": 178,
+        "fence1": 252,
+        "x": 269,
+        "y": 271,
+        "tower": 172
+      },
+      "min": 8,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 140,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "8-186",
+      "code": "01",
+      "fault": "ok",
+      "w": 320,
+      "h": 320,
+      "signal": {
+        "fence0": 179,
+        "fence1": 254,
+        "x": 269,
+        "y": 269,
+        "tower": 167
+      },
+      "min": 8,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 152,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "8-190",
+      "code": "02",
+      "fault": "ok",
+      "w": 320,
+      "h": 320,
+      "signal": {
+        "fence0": 256,
+        "fence1": 176,
+        "x": 269,
+        "y": 267,
+        "tower": 170
+      },
+      "min": 8,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 144,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "8-193",
+      "code": "02",
+      "fault": "ok",
+      "w": 320,
+      "h": 320,
+      "signal": {
+        "fence0": 250,
+        "fence1": 179,
+        "x": 270,
+        "y": 269,
+        "tower": 168
+      },
+      "min": 8,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 158,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "8-195",
+      "code": "35",
+      "fault": "ok",
+      "w": 320,
+      "h": 320,
+      "signal": {
+        "fence0": 181,
+        "fence1": 175,
+        "x": 272,
+        "y": 270,
+        "tower": 165
+      },
+      "min": 8,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 144,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "8-215",
+      "code": "14",
+      "fault": "ok",
+      "w": 320,
+      "h": 320,
+      "signal": {
+        "fence0": 254,
+        "fence1": 251,
+        "x": 270,
+        "y": 269,
+        "tower": 171
+      },
+      "min": 8,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 144,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "8-243",
+      "code": "01",
+      "fault": "ok",
+      "w": 320,
+      "h": 320,
+      "signal": {
+        "fence0": 177,
+        "fence1": 255,
+        "x": 268,
+        "y": 272,
+        "tower": 168
+      },
+      "min": 8,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 146,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "8-251",
+      "code": "08",
+      "fault": "ok",
+      "w": 320,
+      "h": 320,
+      "signal": {
+        "fence0": 246,
+        "fence1": 173,
+        "x": 267,
+        "y": 270,
+        "tower": 167
+      },
+      "min": 8,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 144,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "8-254",
+      "code": "17",
+      "fault": "ok",
+      "w": 320,
+      "h": 320,
+      "signal": {
+        "fence0": 255,
+        "fence1": 255,
+        "x": 267,
+        "y": 270,
+        "tower": 167
+      },
+      "min": 8,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 140,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "8-268",
+      "code": "12",
+      "fault": "ok",
+      "w": 320,
+      "h": 320,
+      "signal": {
+        "fence0": 256,
+        "fence1": 178,
+        "x": 270,
+        "y": 269,
+        "tower": 170
+      },
+      "min": 8,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 146,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "8-283",
+      "code": "02",
+      "fault": "ok",
+      "w": 320,
+      "h": 320,
+      "signal": {
+        "fence0": 181,
+        "fence1": 176,
+        "x": 270,
+        "y": 268,
+        "tower": 167
+      },
+      "min": 8,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 152,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "8-308",
+      "code": "23",
+      "fault": "ok",
+      "w": 320,
+      "h": 320,
+      "signal": {
+        "fence0": 178,
+        "fence1": 176,
+        "x": 269,
+        "y": 268,
+        "tower": 170
+      },
+      "min": 8,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 146,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "8-366",
+      "code": "68",
+      "fault": "ok",
+      "w": 320,
+      "h": 320,
+      "signal": {
+        "fence0": 175,
+        "fence1": 177,
+        "x": 271,
+        "y": 271,
+        "tower": 175
+      },
+      "min": 8,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 140,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "8-375",
+      "code": "08",
+      "fault": "ok",
+      "w": 320,
+      "h": 320,
+      "signal": {
+        "fence0": 255,
+        "fence1": 250,
+        "x": 270,
+        "y": 269,
+        "tower": 171
+      },
+      "min": 8,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 154,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "8-411",
+      "code": "37",
+      "fault": "ok",
+      "w": 320,
+      "h": 320,
+      "signal": {
+        "fence0": 175,
+        "fence1": 176,
+        "x": 269,
+        "y": 270,
+        "tower": 166
+      },
+      "min": 8,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 142,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "8-430",
+      "code": "16",
+      "fault": "ok",
+      "w": 320,
+      "h": 320,
+      "signal": {
+        "fence0": 182,
+        "fence1": 177,
+        "x": 270,
+        "y": 269,
+        "tower": 170
+      },
+      "min": 8,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 142,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "8-444",
+      "code": "04",
+      "fault": "ok",
+      "w": 320,
+      "h": 320,
+      "signal": {
+        "fence0": 177,
+        "fence1": 183,
+        "x": 269,
+        "y": 266,
+        "tower": 170
+      },
+      "min": 8,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 146,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "8-449",
+      "code": "05",
+      "fault": "ok",
+      "w": 320,
+      "h": 320,
+      "signal": {
+        "fence0": 252,
+        "fence1": 177,
+        "x": 269,
+        "y": 272,
+        "tower": 175
+      },
+      "min": 8,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 158,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "8-472",
+      "code": "01",
+      "fault": "ok",
+      "w": 320,
+      "h": 320,
+      "signal": {
+        "fence0": 177,
+        "fence1": 249,
+        "x": 269,
+        "y": 270,
+        "tower": 167
+      },
+      "min": 8,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 144,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "8-478",
+      "code": "05",
+      "fault": "ok",
+      "w": 320,
+      "h": 320,
+      "signal": {
+        "fence0": 176,
+        "fence1": 250,
+        "x": 270,
+        "y": 269,
+        "tower": 166
+      },
+      "min": 8,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 148,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "8-492",
+      "code": "04",
+      "fault": "ok",
+      "w": 320,
+      "h": 320,
+      "signal": {
+        "fence0": 179,
+        "fence1": 178,
+        "x": 272,
+        "y": 269,
+        "tower": 165
+      },
+      "min": 8,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 146,
+      "errors": 0,
+      "pass": true
+    },
+    {
+      "map": "8-193",
+      "code": "02",
+      "fault": "hide",
+      "w": 320,
+      "h": 320,
+      "signal": {
+        "fence0": 0,
+        "fence1": 179,
+        "x": 270,
+        "y": 269,
+        "tower": 168
+      },
+      "min": 8,
+      "failed": [
+        "fence0"
+      ],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 158,
+      "errors": 0,
+      "pass": false
+    },
+    {
+      "map": "8-193",
+      "code": "02",
+      "fault": "rotate",
+      "w": 320,
+      "h": 320,
+      "signal": {
+        "fence0": 177,
+        "fence1": 179,
+        "x": 270,
+        "y": 269,
+        "tower": 168
+      },
+      "min": 8,
+      "failed": [],
+      "shape": [
+        false,
+        true
+      ],
+      "tested": 158,
+      "errors": 0,
+      "pass": false
+    },
+    {
+      "map": "8-193",
+      "code": "02",
+      "fault": "shift",
+      "w": 320,
+      "h": 320,
+      "signal": {
+        "fence0": 178,
+        "fence1": 179,
+        "x": 270,
+        "y": 269,
+        "tower": 168
+      },
+      "min": 8,
+      "failed": [],
+      "shape": [
+        false,
+        true
+      ],
+      "tested": 158,
+      "errors": 0,
+      "pass": false
+    },
+    {
+      "map": "8-193",
+      "code": "02",
+      "fault": "brake",
+      "w": 320,
+      "h": 320,
+      "signal": {
+        "fence0": 250,
+        "fence1": 179,
+        "x": 0,
+        "y": 269,
+        "tower": 168
+      },
+      "min": 8,
+      "failed": [
+        "x"
+      ],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 158,
+      "errors": 0,
+      "pass": false
+    },
+    {
+      "map": "8-193",
+      "code": "02",
+      "fault": "tower",
+      "w": 320,
+      "h": 320,
+      "signal": {
+        "fence0": 250,
+        "fence1": 179,
+        "x": 270,
+        "y": 269,
+        "tower": 0
+      },
+      "min": 8,
+      "failed": [
+        "tower"
+      ],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 158,
+      "errors": 0,
+      "pass": false
+    },
+    {
+      "map": "8-193",
+      "code": "02",
+      "fault": "physics",
+      "w": 320,
+      "h": 320,
+      "signal": {
+        "fence0": 250,
+        "fence1": 179,
+        "x": 270,
+        "y": 269,
+        "tower": 168
+      },
+      "min": 8,
+      "failed": [],
+      "shape": [
+        true,
+        true
+      ],
+      "tested": 158,
+      "errors": 4,
+      "pass": false
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 [dataset]
 name = "homebrewt/game-development"
-version = "0.1.0"
-description = "A public two-release Harbor pilot for the Homebrewt GameDev Intelligence Benchmark."
+version = "0.2.0"
+description = "Public two-release games and regression tests from the Homebrewt GameDev Intelligence Benchmark."
 keywords = ["game-development", "save-migration"]
 
 [[dataset.authors]]
@@ -10,3 +10,11 @@ name = "Homebrewt"
 [[tasks]]
 name = "homebrewt/tide-depot"
 digest = "sha256:a2354a86b95f43708c28a3841e570306cb4bcabd291be882a9e908fe4d2e3061"
+
+[[tasks]]
+name = "homebrewt/frostline"
+digest = "sha256:70353195299a800ae8f180fd02860d2ba5448d275f5540c596a1451e04658492"
+
+[[tasks]]
+name = "homebrewt/relay-match"
+digest = "sha256:041abdd2d61b4794cc5810febb8696a088745b9e7e0d37febc0c4fc52e9ba280"

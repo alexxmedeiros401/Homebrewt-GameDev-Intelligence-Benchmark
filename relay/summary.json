@@ -1,0 +1,922 @@
+[
+  {
+    "pair": 1,
+    "limit": 3,
+    "worlds": 576,
+    "legal": 576,
+    "transcripts": 576,
+    "identified": 576,
+    "uniqueWrong": 0,
+    "exact": 576,
+    "transfer": 576,
+    "placement": 576,
+    "ownBuild": 576,
+    "withRule": 576,
+    "chain": 576,
+    "secondary": {
+      "n": 55,
+      "best": {
+        "path": "AxyBxy/xBxyAxy/BxAyAxy",
+        "distinct": 504,
+        "singletons": 432
+      },
+      "worst": {
+        "path": "AxyBxy/BxyABxy/BxyAyAx",
+        "distinct": 288,
+        "singletons": 96
+      },
+      "scripts": [
+        {
+          "path": "AxyBxy/xBxyAxy/BxAyAxy",
+          "distinct": 504,
+          "singletons": 432
+        },
+        {
+          "path": "AxyBxy/xBxyAxy/ByAxAxy",
+          "distinct": 504,
+          "singletons": 432
+        },
+        {
+          "path": "AxyBxy/BAxyAxy/xBxAxy",
+          "distinct": 480,
+          "singletons": 384
+        },
+        {
+          "path": "AxyBxy/BAxyAxy/xByAxy",
+          "distinct": 480,
+          "singletons": 384
+        },
+        {
+          "path": "AxyBxy/BAxyAxy/xAxBxy",
+          "distinct": 432,
+          "singletons": 288
+        },
+        {
+          "path": "AxyBxy/BAxyAxy/xAyBxy",
+          "distinct": 432,
+          "singletons": 288
+        },
+        {
+          "path": "AxyBxy/xBxyAxy/BxByAxy",
+          "distinct": 432,
+          "singletons": 288
+        },
+        {
+          "path": "AxyBxy/xBxyAxy/ByAxyAx",
+          "distinct": 432,
+          "singletons": 288
+        },
+        {
+          "path": "AxyBxy/BxyABxy/ABAxAxy",
+          "distinct": 430,
+          "singletons": 296
+        },
+        {
+          "path": "AxyBxy/BBxyAxy/xAxBxBy",
+          "distinct": 428,
+          "singletons": 328
+        },
+        {
+          "path": "AxyBxy/BBxyAxy/xAxBxy",
+          "distinct": 420,
+          "singletons": 312
+        },
+        {
+          "path": "AxyBxy/BBxyAxy/xAyBxy",
+          "distinct": 420,
+          "singletons": 312
+        },
+        {
+          "path": "AxyBxy/BxyABxy/ABxAyAy",
+          "distinct": 410,
+          "singletons": 256
+        },
+        {
+          "path": "AxyBxy/BxyABxy/AByAxAx",
+          "distinct": 410,
+          "singletons": 256
+        },
+        {
+          "path": "AxyBxy/xBxyAxy/BAByBxy",
+          "distinct": 398,
+          "singletons": 240
+        },
+        {
+          "path": "AxyBxy/BAxyAxy/BxByBAx",
+          "distinct": 384,
+          "singletons": 224
+        },
+        {
+          "path": "AxyBxy/BAxyAxy/BxAxBxy",
+          "distinct": 378,
+          "singletons": 216
+        },
+        {
+          "path": "AxyBxy/BAxyAxy/BxAyBxy",
+          "distinct": 378,
+          "singletons": 216
+        },
+        {
+          "path": "AxyBxy/BBxyAxy/BxAxAxy",
+          "distinct": 378,
+          "singletons": 216
+        },
+        {
+          "path": "AxyBxy/BAxyAxy/BxByAxy",
+          "distinct": 372,
+          "singletons": 192
+        },
+        {
+          "path": "AxyBxy/BAxyAxy/ByBxAxy",
+          "distinct": 372,
+          "singletons": 192
+        },
+        {
+          "path": "AxyBxy/BxyABxy/AxAyBxy",
+          "distinct": 372,
+          "singletons": 192
+        },
+        {
+          "path": "AxyBxy/BxyABxy/AyAxBxy",
+          "distinct": 372,
+          "singletons": 192
+        },
+        {
+          "path": "AxyBxy/BAxyAxy/BxAyBBx",
+          "distinct": 366,
+          "singletons": 196
+        },
+        {
+          "path": "AxyBxy/BxyABxy/BxAxBxy",
+          "distinct": 366,
+          "singletons": 192
+        },
+        {
+          "path": "AxyBxy/BxyABxy/BxAyBxy",
+          "distinct": 366,
+          "singletons": 192
+        },
+        {
+          "path": "AxyBxy/BxyABxy/ByAxBxy",
+          "distinct": 366,
+          "singletons": 192
+        },
+        {
+          "path": "AxyBxy/BxyABxy/ByAyBxy",
+          "distinct": 366,
+          "singletons": 192
+        },
+        {
+          "path": "AxyBxy/BAxyAxy/ABAxAxy",
+          "distinct": 358,
+          "singletons": 192
+        },
+        {
+          "path": "AxyBxy/BAxyAxy/ABAyAxy",
+          "distinct": 358,
+          "singletons": 192
+        },
+        {
+          "path": "AxyBxy/BxyABxy/BxByAxy",
+          "distinct": 358,
+          "singletons": 184
+        },
+        {
+          "path": "AxyBxy/BxyABxy/ByBxAxy",
+          "distinct": 358,
+          "singletons": 184
+        },
+        {
+          "path": "AxyBxy/BAxyAxy/AxAyBxy",
+          "distinct": 354,
+          "singletons": 192
+        },
+        {
+          "path": "AxyBxy/BAxyAxy/AxBxAxy",
+          "distinct": 354,
+          "singletons": 192
+        },
+        {
+          "path": "AxyBxy/BAxyAxy/AxByAxy",
+          "distinct": 354,
+          "singletons": 192
+        },
+        {
+          "path": "AxyBxy/BAxyAxy/AyAxBxy",
+          "distinct": 354,
+          "singletons": 192
+        },
+        {
+          "path": "AxyBxy/BAxyAxy/AyBxAxy",
+          "distinct": 354,
+          "singletons": 192
+        },
+        {
+          "path": "AxyBxy/BAxyAxy/AyByAxy",
+          "distinct": 354,
+          "singletons": 192
+        },
+        {
+          "path": "AxyBxy/BxyAAxy/BxByAxy",
+          "distinct": 346,
+          "singletons": 170
+        },
+        {
+          "path": "AxyBxy/BxyAAxy/ByBxAxy",
+          "distinct": 346,
+          "singletons": 170
+        },
+        {
+          "path": "AxyBxy/BxyAAxy/xAyAxBx",
+          "distinct": 344,
+          "singletons": 152
+        },
+        {
+          "path": "AxyBxy/BAxyAxy/AxByAAx",
+          "distinct": 328,
+          "singletons": 146
+        },
+        {
+          "path": "AxyBxy/BAxyAxy/AxAyABx",
+          "distinct": 324,
+          "singletons": 146
+        },
+        {
+          "path": "AxyBxy/BAxyAxy/AxAyABy",
+          "distinct": 324,
+          "singletons": 146
+        },
+        {
+          "path": "AxyBxy/BAxyAxy/AyAxABx",
+          "distinct": 324,
+          "singletons": 146
+        },
+        {
+          "path": "AxyBxy/BAxyAxy/BxyABxy",
+          "distinct": 324,
+          "singletons": 144
+        },
+        {
+          "path": "AxyBxy/BBxyAxy/BxyAAxy",
+          "distinct": 324,
+          "singletons": 144
+        },
+        {
+          "path": "AxyBxy/BBxyAxy/BAxyAxy",
+          "distinct": 312,
+          "singletons": 192
+        },
+        {
+          "path": "AxyBxy/BBxyAxy/AxAyABx",
+          "distinct": 300,
+          "singletons": 145
+        },
+        {
+          "path": "AxyBxy/BBxyAxy/AxByAAx",
+          "distinct": 294,
+          "singletons": 132
+        },
+        {
+          "path": "AxyBxy/BBxyAxy/BxyAxAy",
+          "distinct": 288,
+          "singletons": 96
+        },
+        {
+          "path": "AxyBxy/BBxyAxy/BxyAyAy",
+          "distinct": 288,
+          "singletons": 96
+        },
+        {
+          "path": "AxyBxy/BBxyAxy/BxyBxAx",
+          "distinct": 288,
+          "singletons": 96
+        },
+        {
+          "path": "AxyBxy/BxyABxy/BxyAxAy",
+          "distinct": 288,
+          "singletons": 96
+        },
+        {
+          "path": "AxyBxy/BxyABxy/BxyAyAx",
+          "distinct": 288,
+          "singletons": 96
+        }
+      ]
+    }
+  },
+  {
+    "pair": 1,
+    "limit": 4,
+    "worlds": 576,
+    "legal": 576,
+    "transcripts": 576,
+    "identified": 576,
+    "uniqueWrong": 0,
+    "exact": 576,
+    "transfer": 576,
+    "placement": 576,
+    "ownBuild": 576,
+    "withRule": 576,
+    "chain": 576,
+    "secondary": {
+      "n": 55,
+      "best": {
+        "path": "AxyBxy/xBxyAxy/BxAyAxy",
+        "distinct": 504,
+        "singletons": 432
+      },
+      "worst": {
+        "path": "AxyBxy/BxyABxy/BxyAyAx",
+        "distinct": 288,
+        "singletons": 96
+      },
+      "scripts": [
+        {
+          "path": "AxyBxy/xBxyAxy/BxAyAxy",
+          "distinct": 504,
+          "singletons": 432
+        },
+        {
+          "path": "AxyBxy/xBxyAxy/ByAxAxy",
+          "distinct": 504,
+          "singletons": 432
+        },
+        {
+          "path": "AxyBxy/BAxyAxy/xBxAxy",
+          "distinct": 480,
+          "singletons": 384
+        },
+        {
+          "path": "AxyBxy/BAxyAxy/xByAxy",
+          "distinct": 480,
+          "singletons": 384
+        },
+        {
+          "path": "AxyBxy/BAxyAxy/xAxBxy",
+          "distinct": 432,
+          "singletons": 288
+        },
+        {
+          "path": "AxyBxy/BAxyAxy/xAyBxy",
+          "distinct": 432,
+          "singletons": 288
+        },
+        {
+          "path": "AxyBxy/xBxyAxy/BxByAxy",
+          "distinct": 432,
+          "singletons": 288
+        },
+        {
+          "path": "AxyBxy/xBxyAxy/ByAxyAx",
+          "distinct": 432,
+          "singletons": 288
+        },
+        {
+          "path": "AxyBxy/BxyABxy/ABAxAxy",
+          "distinct": 430,
+          "singletons": 296
+        },
+        {
+          "path": "AxyBxy/BBxyAxy/xAxBxBy",
+          "distinct": 428,
+          "singletons": 328
+        },
+        {
+          "path": "AxyBxy/BBxyAxy/xAxBxy",
+          "distinct": 420,
+          "singletons": 312
+        },
+        {
+          "path": "AxyBxy/BBxyAxy/xAyBxy",
+          "distinct": 420,
+          "singletons": 312
+        },
+        {
+          "path": "AxyBxy/BxyABxy/ABxAyAy",
+          "distinct": 410,
+          "singletons": 256
+        },
+        {
+          "path": "AxyBxy/BxyABxy/AByAxAx",
+          "distinct": 410,
+          "singletons": 256
+        },
+        {
+          "path": "AxyBxy/xBxyAxy/BAByBxy",
+          "distinct": 398,
+          "singletons": 240
+        },
+        {
+          "path": "AxyBxy/BAxyAxy/BxByBAx",
+          "distinct": 384,
+          "singletons": 224
+        },
+        {
+          "path": "AxyBxy/BAxyAxy/BxAxBxy",
+          "distinct": 378,
+          "singletons": 216
+        },
+        {
+          "path": "AxyBxy/BAxyAxy/BxAyBxy",
+          "distinct": 378,
+          "singletons": 216
+        },
+        {
+          "path": "AxyBxy/BBxyAxy/BxAxAxy",
+          "distinct": 378,
+          "singletons": 216
+        },
+        {
+          "path": "AxyBxy/BAxyAxy/BxByAxy",
+          "distinct": 372,
+          "singletons": 192
+        },
+        {
+          "path": "AxyBxy/BAxyAxy/ByBxAxy",
+          "distinct": 372,
+          "singletons": 192
+        },
+        {
+          "path": "AxyBxy/BxyABxy/AxAyBxy",
+          "distinct": 372,
+          "singletons": 192
+        },
+        {
+          "path": "AxyBxy/BxyABxy/AyAxBxy",
+          "distinct": 372,
+          "singletons": 192
+        },
+        {
+          "path": "AxyBxy/BAxyAxy/BxAyBBx",
+          "distinct": 366,
+          "singletons": 196
+        },
+        {
+          "path": "AxyBxy/BxyABxy/BxAxBxy",
+          "distinct": 366,
+          "singletons": 192
+        },
+        {
+          "path": "AxyBxy/BxyABxy/BxAyBxy",
+          "distinct": 366,
+          "singletons": 192
+        },
+        {
+          "path": "AxyBxy/BxyABxy/ByAxBxy",
+          "distinct": 366,
+          "singletons": 192
+        },
+        {
+          "path": "AxyBxy/BxyABxy/ByAyBxy",
+          "distinct": 366,
+          "singletons": 192
+        },
+        {
+          "path": "AxyBxy/BAxyAxy/ABAxAxy",
+          "distinct": 358,
+          "singletons": 192
+        },
+        {
+          "path": "AxyBxy/BAxyAxy/ABAyAxy",
+          "distinct": 358,
+          "singletons": 192
+        },
+        {
+          "path": "AxyBxy/BxyABxy/BxByAxy",
+          "distinct": 358,
+          "singletons": 184
+        },
+        {
+          "path": "AxyBxy/BxyABxy/ByBxAxy",
+          "distinct": 358,
+          "singletons": 184
+        },
+        {
+          "path": "AxyBxy/BAxyAxy/AxAyBxy",
+          "distinct": 354,
+          "singletons": 192
+        },
+        {
+          "path": "AxyBxy/BAxyAxy/AxBxAxy",
+          "distinct": 354,
+          "singletons": 192
+        },
+        {
+          "path": "AxyBxy/BAxyAxy/AxByAxy",
+          "distinct": 354,
+          "singletons": 192
+        },
+        {
+          "path": "AxyBxy/BAxyAxy/AyAxBxy",
+          "distinct": 354,
+          "singletons": 192
+        },
+        {
+          "path": "AxyBxy/BAxyAxy/AyBxAxy",
+          "distinct": 354,
+          "singletons": 192
+        },
+        {
+          "path": "AxyBxy/BAxyAxy/AyByAxy",
+          "distinct": 354,
+          "singletons": 192
+        },
+        {
+          "path": "AxyBxy/BxyAAxy/BxByAxy",
+          "distinct": 346,
+          "singletons": 170
+        },
+        {
+          "path": "AxyBxy/BxyAAxy/ByBxAxy",
+          "distinct": 346,
+          "singletons": 170
+        },
+        {
+          "path": "AxyBxy/BxyAAxy/xAyAxBx",
+          "distinct": 344,
+          "singletons": 152
+        },
+        {
+          "path": "AxyBxy/BAxyAxy/AxByAAx",
+          "distinct": 328,
+          "singletons": 146
+        },
+        {
+          "path": "AxyBxy/BAxyAxy/AxAyABx",
+          "distinct": 324,
+          "singletons": 146
+        },
+        {
+          "path": "AxyBxy/BAxyAxy/AxAyABy",
+          "distinct": 324,
+          "singletons": 146
+        },
+        {
+          "path": "AxyBxy/BAxyAxy/AyAxABx",
+          "distinct": 324,
+          "singletons": 146
+        },
+        {
+          "path": "AxyBxy/BAxyAxy/BxyABxy",
+          "distinct": 324,
+          "singletons": 144
+        },
+        {
+          "path": "AxyBxy/BBxyAxy/BxyAAxy",
+          "distinct": 324,
+          "singletons": 144
+        },
+        {
+          "path": "AxyBxy/BBxyAxy/BAxyAxy",
+          "distinct": 312,
+          "singletons": 192
+        },
+        {
+          "path": "AxyBxy/BBxyAxy/AxAyABx",
+          "distinct": 300,
+          "singletons": 145
+        },
+        {
+          "path": "AxyBxy/BBxyAxy/AxByAAx",
+          "distinct": 294,
+          "singletons": 132
+        },
+        {
+          "path": "AxyBxy/BBxyAxy/BxyAxAy",
+          "distinct": 288,
+          "singletons": 96
+        },
+        {
+          "path": "AxyBxy/BBxyAxy/BxyAyAy",
+          "distinct": 288,
+          "singletons": 96
+        },
+        {
+          "path": "AxyBxy/BBxyAxy/BxyBxAx",
+          "distinct": 288,
+          "singletons": 96
+        },
+        {
+          "path": "AxyBxy/BxyABxy/BxyAxAy",
+          "distinct": 288,
+          "singletons": 96
+        },
+        {
+          "path": "AxyBxy/BxyABxy/BxyAyAx",
+          "distinct": 288,
+          "singletons": 96
+        }
+      ]
+    }
+  },
+  {
+    "pair": 2,
+    "limit": 3,
+    "worlds": 576,
+    "legal": 576,
+    "transcripts": 576,
+    "identified": 576,
+    "uniqueWrong": 0,
+    "exact": 576,
+    "transfer": 576,
+    "placement": 576,
+    "ownBuild": 576,
+    "withRule": 576,
+    "chain": 576,
+    "secondary": {
+      "n": 5,
+      "best": {
+        "path": "AxyBxy/BxByAxy/xAyBxBy",
+        "distinct": 488,
+        "singletons": 432
+      },
+      "worst": {
+        "path": "AxyBxy/BxByAxy/ByBBxAy",
+        "distinct": 368,
+        "singletons": 192
+      },
+      "scripts": [
+        {
+          "path": "AxyBxy/BxByAxy/xAyBxBy",
+          "distinct": 488,
+          "singletons": 432
+        },
+        {
+          "path": "AxyBxy/BxByAxy/xBxBxAx",
+          "distinct": 464,
+          "singletons": 352
+        },
+        {
+          "path": "AxyBxy/BxByAxy/xBxBxAy",
+          "distinct": 464,
+          "singletons": 352
+        },
+        {
+          "path": "AxyBxy/BxByAxy/ByBBxAx",
+          "distinct": 368,
+          "singletons": 192
+        },
+        {
+          "path": "AxyBxy/BxByAxy/ByBBxAy",
+          "distinct": 368,
+          "singletons": 192
+        }
+      ]
+    }
+  },
+  {
+    "pair": 2,
+    "limit": 4,
+    "worlds": 576,
+    "legal": 576,
+    "transcripts": 576,
+    "identified": 576,
+    "uniqueWrong": 0,
+    "exact": 576,
+    "transfer": 576,
+    "placement": 576,
+    "ownBuild": 576,
+    "withRule": 576,
+    "chain": 576,
+    "secondary": {
+      "n": 5,
+      "best": {
+        "path": "AxyBxy/BxByAxy/xAyBxBy",
+        "distinct": 488,
+        "singletons": 432
+      },
+      "worst": {
+        "path": "AxyBxy/BxByAxy/ByBBxAy",
+        "distinct": 368,
+        "singletons": 192
+      },
+      "scripts": [
+        {
+          "path": "AxyBxy/BxByAxy/xAyBxBy",
+          "distinct": 488,
+          "singletons": 432
+        },
+        {
+          "path": "AxyBxy/BxByAxy/xBxBxAx",
+          "distinct": 464,
+          "singletons": 352
+        },
+        {
+          "path": "AxyBxy/BxByAxy/xBxBxAy",
+          "distinct": 464,
+          "singletons": 352
+        },
+        {
+          "path": "AxyBxy/BxByAxy/ByBBxAx",
+          "distinct": 368,
+          "singletons": 192
+        },
+        {
+          "path": "AxyBxy/BxByAxy/ByBBxAy",
+          "distinct": 368,
+          "singletons": 192
+        }
+      ]
+    }
+  },
+  {
+    "pair": 3,
+    "limit": 3,
+    "worlds": 576,
+    "legal": 576,
+    "transcripts": 576,
+    "identified": 576,
+    "uniqueWrong": 0,
+    "exact": 576,
+    "transfer": 576,
+    "placement": 576,
+    "ownBuild": 576,
+    "withRule": 576,
+    "chain": 576,
+    "secondary": {
+      "n": 14,
+      "best": {
+        "path": "ABxyAxy/AxyABxy/xAxBxBx",
+        "distinct": 464,
+        "singletons": 384
+      },
+      "worst": {
+        "path": "ABxyAxy/AxyABxy/AAxyBxy",
+        "distinct": 336,
+        "singletons": 192
+      },
+      "scripts": [
+        {
+          "path": "ABxyAxy/AxyABxy/xAxBxBx",
+          "distinct": 464,
+          "singletons": 384
+        },
+        {
+          "path": "ABxyAxy/AxyABxy/xAyByBy",
+          "distinct": 464,
+          "singletons": 384
+        },
+        {
+          "path": "ABxyAxy/BxAxyBy/xByAyBx",
+          "distinct": 460,
+          "singletons": 356
+        },
+        {
+          "path": "ABxyAxy/BxAxyBy/xAxBxBx",
+          "distinct": 456,
+          "singletons": 348
+        },
+        {
+          "path": "ABxyAxy/BxAxyBy/xAyByBy",
+          "distinct": 394,
+          "singletons": 250
+        },
+        {
+          "path": "ABxyAxy/AxyABxy/xAxAxBx",
+          "distinct": 384,
+          "singletons": 192
+        },
+        {
+          "path": "ABxyAxy/BxAxyBy/AAxyBxy",
+          "distinct": 372,
+          "singletons": 240
+        },
+        {
+          "path": "ABxyAxy/AxyABxy/xBxBxAx",
+          "distinct": 360,
+          "singletons": 216
+        },
+        {
+          "path": "ABxyAxy/AxxyBxy/xAxBxBx",
+          "distinct": 348,
+          "singletons": 168
+        },
+        {
+          "path": "ABxyAxy/AxxyBxy/xAyByBy",
+          "distinct": 348,
+          "singletons": 168
+        },
+        {
+          "path": "ABxyAxy/AxxyBxy/xByAyBx",
+          "distinct": 348,
+          "singletons": 178
+        },
+        {
+          "path": "ABxyAxy/AxyABxy/xByAyBx",
+          "distinct": 340,
+          "singletons": 168
+        },
+        {
+          "path": "ABxyAxy/AxxyBxy/xBxBxAx",
+          "distinct": 336,
+          "singletons": 160
+        },
+        {
+          "path": "ABxyAxy/AxyABxy/AAxyBxy",
+          "distinct": 336,
+          "singletons": 192
+        }
+      ]
+    }
+  },
+  {
+    "pair": 3,
+    "limit": 4,
+    "worlds": 576,
+    "legal": 576,
+    "transcripts": 576,
+    "identified": 576,
+    "uniqueWrong": 0,
+    "exact": 576,
+    "transfer": 576,
+    "placement": 576,
+    "ownBuild": 576,
+    "withRule": 576,
+    "chain": 576,
+    "secondary": {
+      "n": 14,
+      "best": {
+        "path": "ABxyAxy/AxyABxy/xAxBxBx",
+        "distinct": 464,
+        "singletons": 384
+      },
+      "worst": {
+        "path": "ABxyAxy/AxyABxy/AAxyBxy",
+        "distinct": 336,
+        "singletons": 192
+      },
+      "scripts": [
+        {
+          "path": "ABxyAxy/AxyABxy/xAxBxBx",
+          "distinct": 464,
+          "singletons": 384
+        },
+        {
+          "path": "ABxyAxy/AxyABxy/xAyByBy",
+          "distinct": 464,
+          "singletons": 384
+        },
+        {
+          "path": "ABxyAxy/BxAxyBy/xByAyBx",
+          "distinct": 460,
+          "singletons": 356
+        },
+        {
+          "path": "ABxyAxy/BxAxyBy/xAxBxBx",
+          "distinct": 456,
+          "singletons": 348
+        },
+        {
+          "path": "ABxyAxy/BxAxyBy/xAyByBy",
+          "distinct": 394,
+          "singletons": 250
+        },
+        {
+          "path": "ABxyAxy/AxyABxy/xAxAxBx",
+          "distinct": 384,
+          "singletons": 192
+        },
+        {
+          "path": "ABxyAxy/BxAxyBy/AAxyBxy",
+          "distinct": 372,
+          "singletons": 240
+        },
+        {
+          "path": "ABxyAxy/AxyABxy/xBxBxAx",
+          "distinct": 360,
+          "singletons": 216
+        },
+        {
+          "path": "ABxyAxy/AxxyBxy/xAxBxBx",
+          "distinct": 348,
+          "singletons": 168
+        },
+        {
+          "path": "ABxyAxy/AxxyBxy/xAyByBy",
+          "distinct": 348,
+          "singletons": 168
+        },
+        {
+          "path": "ABxyAxy/AxxyBxy/xByAyBx",
+          "distinct": 348,
+          "singletons": 178
+        },
+        {
+          "path": "ABxyAxy/AxyABxy/xByAyBx",
+          "distinct": 340,
+          "singletons": 168
+        },
+        {
+          "path": "ABxyAxy/AxxyBxy/xBxBxAx",
+          "distinct": 336,
+          "singletons": 160
+        },
+        {
+          "path": "ABxyAxy/AxyABxy/AAxyBxy",
+          "distinct": 336,
+          "singletons": 192
+        }
+      ]
+    }
+  }
+]

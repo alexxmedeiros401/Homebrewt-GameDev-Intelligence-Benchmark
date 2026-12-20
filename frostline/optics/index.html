@@ -1,0 +1,29 @@
+<!doctype html><html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Frostline | Render and collision checks</title><link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../relay/lab.css">
+<style>
+.intro{grid-template-columns:1fr}.intro p{max-width:790px}.intro h1{font-size:clamp(30px,4vw,50px)}.target{grid-template-columns:1fr 1fr}
+#mount{background:#0c445d;min-width:0;position:relative;align-self:stretch;min-height:450px}
+dl{margin:20px 0}.filters label{margin:0}#summary{margin-top:18px}#status{color:var(--lime);font-size:22px}#status.bad{color:var(--amber)}
+.run{flex-wrap:wrap}.links{margin:26px auto 40px}.explain{min-width:0}#batch{position:fixed;top:0;left:-2000px;pointer-events:none}.note{margin:12px 0 30px;font-size:14px;max-width:760px}h3{margin-top:20px}
+@media(max-width:880px){.target{grid-template-columns:1fr}#mount{aspect-ratio:1.1;min-height:0}.intro{padding:24px 0}dd{font-size:13px}}
+.run{margin-top:18px}
+</style></head>
+<body><header><nav><a class="brand" href="../"><b>H</b> Homebrewt</a><span>Frostline &nbsp; / &nbsp; Verifier lab</span><a href="../">Play</a><a href="../../relay/">Relay Lab</a></nav></header>
+<main>
+<section class="intro"><div><div class="k">Engineering demonstration &nbsp; / &nbsp; WebGL 2</div><h1>Can you see what stops you?</h1>
+<p>Hide a fence and the game still blocks the player. Rotate the fence and it marks the wrong boundary. Try each defect and see which checks catch it.</p></div></section>
+<section class="target"><div id="mount"><canvas aria-label="Frostline test rendering"></canvas></div>
+<div class="explain">
+<div class="k">Live checks &nbsp; / &nbsp; Start of the update</div>
+<h2 id="status" role="status">Checking rendering…</h2>
+<div class="filters"><label>Level <select id="map"></select></label><label>Test <select id="fault"></select></label></div>
+<dl id="facts"></dl><p id="why"></p>
+<div class="run"><button id="run" class="primary">Test all 72 levels</button><button id="clear">Restore</button></div>
+<p id="summary" aria-live="polite"></p></div></section>
+<h3>What the numbers measure</h3>
+<p class="note">The checker reads actual pixels twice, with and without each object, then measures the visible difference near its expected position. It also moves the snowcat into each open boundary from both sides and checks the two fence meshes against the blocked edges. A separate test compares the tower’s two light states.</p>
+<p class="note">The game, camera and detector come from Homebrewt. The first recorded review program chose the fence layouts. Faults were injected here for validation after model collection. A visible pixel change is a minimum condition for a cue. It cannot establish that a player understood it or liked the art.</p>
+<div class="links"><a href="https://github.com/alexxmedeiros401/Homebrewt-GameDev-Intelligence-Benchmark/tree/main/frostline/optics">Method and saved results ↗</a><a href="../">Replay a lost save →</a><a href="../../relay/">See the rule experiment →</a></div>
+</main><script src="../assets/three.js"></script><script src="../ice.js"></script><script src="../study.js"></script><script src="../scene.js"></script><script src="cases.js"></script><script src="check.js"></script>
+</body></html>

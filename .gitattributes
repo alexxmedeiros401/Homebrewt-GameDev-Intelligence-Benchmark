@@ -1,4 +1,10 @@
 * text=auto eol=lf
 *.png binary
+*.ttf binary
+# Harbor hashes the original bytes, including the EOLs of this replayed solution.
+harbor/tasks/frostline/solution/ice.js -text whitespace=cr-at-eol
+# Preserve third-party license text and bundled shader strings verbatim.
+frostline/assets/*-license.txt -whitespace
+frostline/assets/three.js -whitespace
 web/views.json -diff
 index.html -diff

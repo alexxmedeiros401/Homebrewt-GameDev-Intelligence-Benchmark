@@ -23,9 +23,23 @@ jobs:
         run: |
           node audit/recheck.cjs
           node harbor/checks.cjs
+          node harbor/digests.cjs
       - name: Check Night Ferry, all layouts and linked submissions
         run: node ferry/verify.cjs
       - name: Replay the Dock Repair cases and verify the report
         run: |
           node repair/check.cjs
           node repair/play.cjs
+      - name: Verify Frostline submissions, container evidence and saved render checks
+        run: |
+          node frostline/evidence.cjs
+          node frostline/harbor-check.cjs
+          node frostline/optics/audit.cjs
+      - name: Reproduce Relay Lab and the fixed strategy bound
+        run: |
+          node relay/strategy.cjs
+          node relay/verify.cjs
+          node relay/ceiling.cjs
+          node relay/check-ceiling.cjs
+      - name: Regrade the matched level replays and intentional swaps
+        run: node relay/matched/verify.cjs
