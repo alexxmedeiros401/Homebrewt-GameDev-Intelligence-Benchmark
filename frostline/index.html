@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#09232b">
 <title>Frostline • Homebrewt GameDev Intelligence Benchmark</title>
-<meta name="description" content="Play the same AI-selected update as a new player and a returning player. Verify every old save in the browser.">
+<meta name="description" content="Play an update that an AI release review missed. Compare a new player and a returning player. Verify every old save in the browser.">
 <meta property="og:title" content="Frostline • A fresh win can hide a broken save">
 <meta property="og:description" content="Replay a model decision, swap a fence, and verify the difference. Homebrewt GameDev Intelligence Benchmark.">
 <meta property="og:image" content="https://raw.githubusercontent.com/alexxmedeiros401/Homebrewt-GameDev-Intelligence-Benchmark/main/frostline/assets/proof.png">
@@ -74,6 +74,10 @@
  <p>We start at the base in the old game and enumerate every distinct resting position with its lights and brakes. We exclude the starting state, finished runs and states already unable to win. We then import each remaining state exactly, with the new beacon dark. Working backwards from every valid finish identifies every position that can still win, including through cycles.</p>
  <p>A second implementation enumerates the state space independently and agrees on every affected save. The browser runs the primary checker. The repository rechecks both. This exercise tests spatial patch selection and review. The game, renderer, menu of actions and automated replays are supplied. Models received text. These public examples will never be used as private test items.</p>
  <div class="refs"><a href="https://github.com/alexxmedeiros401/Homebrewt-GameDev-Intelligence-Benchmark/blob/main/frostline/protocol.md">Protocol ↗</a><a href="https://github.com/alexxmedeiros401/Homebrewt-GameDev-Intelligence-Benchmark/tree/main/frostline/records">Model replies ↗</a><a href="patches.csv">Every patch ↓</a><a href="https://github.com/alexxmedeiros401/Homebrewt-GameDev-Intelligence-Benchmark/tree/main/frostline">Run the checks ↗</a><a href="../relay/">Try Relay Lab ↗</a><a href="optics/">Test the 3D checks ↗</a><a href="../ferry/">Try Night Ferry ↗</a></div>
+ <hr><p class="eyebrow">04 &nbsp; / &nbsp; More experiments</p>
+ <h2>Can the model see the game and build its own?</h2>
+ <p>In a <a href="https://github.com/alexxmedeiros401/Homebrewt-GameDev-Intelligence-Benchmark/tree/main/frostline/screen">separate screenshot test</a>, Astra reconstructed twelve boards and made twelve correct release decisions. Each image showed one complete level and one patch. The model could use computation.</p>
+ <p>In <a href="../yard/">Signal Yard</a>, Astra wrote the movement, Canvas art and upgrade code. Play the two releases. Move the inspection stamp and see how a single change can strand 208 saved games.</p>
 </div></section>
 </main>
 <dialog id="rules"><form method="dialog"><button aria-label="Close instructions">×</button></form>

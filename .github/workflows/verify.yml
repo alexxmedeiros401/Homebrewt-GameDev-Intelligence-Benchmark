@@ -50,3 +50,6 @@ jobs:
           node yard/verify.cjs
           node yard/bundle.cjs
           node yard/demo-check.cjs
+          node yard/cold-check.cjs
+      - name: Regrade the screenshot and level data responses
+        run: node frostline/screen/verify.cjs

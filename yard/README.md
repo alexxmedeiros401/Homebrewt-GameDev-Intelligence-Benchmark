@@ -31,6 +31,14 @@ The [first response](records/release-1.json) implements the start, movement, gat
 
 A save is a distinct reachable, unfinished, winnable state other than the starting state. Multiple routes to one state count once. These are generated game states. The five levels and the 115,912 action checks are **one assignment**. The model family also helped design the study. This result measures a tightly specified 2D coding task. It gives no estimate of performance on unrelated games. The marker test measures placement and visibility of prescribed colors. Human readability, vision input, rule discovery and 3D work need separate tests.
 
+## Across a browser restart
+
+We later tested whether the original states could survive an actual process restart. Homebrewt wrote an offline host that keeps a batch of synthetic saves for each board in browser storage. Release 1 replayed a legal sequence to each of the 4,694 positions using the submitted movement code. The host saved them, closed Chrome and reopened the same disposable profile in a second Chrome process. Only the second submission was loaded. It selected the stamp and migrated the states. Every state matched. The verifier supplied a return route per save. Across 92,013 actions, the updated program completed all 4,694 deliveries.
+
+The deliberate tile 47 control has 208 states with no route in the independent graph search. For that control we replayed only the 1,211 routes that exist. The browser proves the successful replays. The graph search establishes impossibility. The storage adapter, serialization and route finder belong to this test. The model wrote movement and migration. We did not connect to a live product, use real player data or test cloud sync. This follow-up does not change the frozen scores.
+
+Three executions produced identical [reports](restart.json). The first finished writing its report, then a path handling error prevented the passive checker from opening it. We corrected the checker, rechecked the first file and repeated the test twice.
+
 ## Verify locally
 
 From the repository root, use Node.js 22 or later and Python 3.10+ with the standard library. Set the PYTHON environment variable to python3 if needed.
@@ -39,10 +47,13 @@ From the repository root, use Node.js 22 or later and Python 3.10+ with the stan
 node yard/verify.cjs
 node yard/bundle.cjs
 node yard/demo-check.cjs
+node yard/cold-check.cjs
 ~~~
 
 These commands read the [protocol](protocol.md), frozen prompts, source hashes and [browser measurements](measurements/). They regrade the state transitions, migration, choice and frame counts, check the public bundle and test the example above. The [Python implementation](crosscheck.py) and [JavaScript implementation](engine.js) must agree on the transitions, shortest distances and exact lost-save sets across 55 graphs. CI treats the answers as data. It does not run submitted JavaScript or open a browser.
 
 **Optional browser reproduction.** Review the two replies first. Use an isolated, disposable environment without credentials. The recorded browser was Chrome 159.0.8154.108 at 1× scale with playwright-core 1.65.1. Install the matching Chrome and playwright-core in your reproduction environment, or set YARD_PLAYWRIGHT to an existing module path. From the repository root run `node yard/replay.cjs local-yard-replay` with an unused output path. The browser is offline and blocks requests. Compare the ten JSON files against [measurements](measurements/). Our second run reproduced all ten byte for byte on the same machine. Browser versions and rendering backends can affect pixel counts.
+
+To repeat the offline restart test use the same browser prerequisites and `node yard/cold-run.cjs new-private-test-folder`. Use an unused folder outside the repository. The process creates and reopens a fresh test profile inside it. Keep only restart.json for comparison. Never commit browser profiles. See [the host](cold-run.cjs) and [the passive check](cold-check.cjs).
 
 This public exercise and close variants are excluded from future private evaluation. [Return to the benchmark](../).

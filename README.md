@@ -19,6 +19,7 @@ Homebrewt tests whether AI systems can learn unfamiliar game rules, implement th
 
 | Question | Result and evidence |
 |---|---|
+| Can a model review an update directly from a screenshot? | [Astra received 12 game images and, separately, 12 exact level descriptions](frostline/screen/). It reconstructed all boards, made all 12 decisions correctly in each condition and gave valid winning routes. The full board was visible and computation was allowed. |
 | Can the agent implement two playable releases? | [One two-part Astra assignment](yard/) passed five boards, including four absent from the prompts. All 4,694 eligible saves remained winnable. The grader compared 115,912 state transitions and checked cue placement on 1,142 frames. |
 | How often does a fresh win hide damage in our generated levels? | [156 of 744 fresh-winning edits](frostline/patches.csv) broke an eligible old save. We checked 3,240 edits on 72 levels. These counts describe generated choices, not model or real-world failure rates. |
 | Did a frontier configuration catch every defect? | [GPT-6.3 Astra in Codex](frostline/) selected safe updates on all 12 review maps in both settings. It got 9 exact reviews directly and 12 with computation allowed. Three local comparison configurations made 12 unsafe selections in 36 attempts. Tools and output formats differed. |
@@ -40,6 +41,8 @@ node relay/matched/verify.cjs
 node yard/verify.cjs
 node yard/bundle.cjs
 node yard/demo-check.cjs
+node yard/cold-check.cjs
+node frostline/screen/verify.cjs
 ~~~
 
 The [Frostline](frostline/protocol.md) and [Relay Lab](relay/protocol.md) study protocols were committed before collecting the corresponding responses. The fixed-script bound and render tests came later. The [matched protocol](relay/matched/protocol.md) was committed after collecting the programs and before replaying them on the constructed levels.
@@ -53,7 +56,7 @@ The [Frostline](frostline/protocol.md) and [Relay Lab](relay/protocol.md) study 
 | [Three Harbor packages](harbor/) | Local reference and no-op controls gave 1 and 0 for each. Frostline and Relay Match also replayed reviewed model programs. The inference happened outside Harbor. |
 | [Audit and correction](audit/) | A missed valid route and an incomplete controller menu are documented. No historical verdict changed. |
 
-These public examples and close derivatives are excluded from any future private test. The same model family contributed to task design and evaluation. Inputs were text and code. Homebrewt supplied the game kits and, except in Signal Yard, the renderers. The studies show what the verifiers can detect and where one model configuration already reaches the ceiling. They give no general model ranking, independent human validation or Kaggle-hosted score.
+These public examples and close derivatives are excluded from any future private test. The same model family contributed to task design and evaluation. The screenshot experiment supplied images. Other inputs were text and code. Homebrewt supplied the game kits and, except in Signal Yard, the renderers. The studies show what the verifiers can detect and where one model configuration already reaches the ceiling. They give no general model ranking, independent human validation or Kaggle-hosted score.
 
 ## First three model tests
 

@@ -48,6 +48,10 @@ The local runs used different runtimes and candidate-constrained JSON. Their ten
 
 [Decision CSV](results.csv) · [Aggregate and individual scores](scores.json) · [Model prompts and parsing](trial.cjs)
 
+## What changes if the model sees the game?
+
+In a [separate screenshot study](screen/) we supplied 12 new cases from the public bank. Each showed just one update. GPT-6.3 Astra cleared all twelve decisions and supporting checks from actual images and also with exact level data. Computation was allowed in both conditions. These were much narrower questions than the menu reviews above. No claim of general visual reliability follows.
+
 ## Can a program do the whole review?
 
 Three new Codex responses each supplied one reusable function without seeing the evaluation boards in its prompt. We inspected the functions before replaying them separately inside [Harbor](../harbor/). Each got 72/72, including all 60 maps outside the paired review. All three outputs agreed with the reference even though their source hashes differ. This task is saturated for these submissions.
@@ -66,6 +70,6 @@ node frostline/optics/audit.cjs
 
 The first command checks the frozen files, enumerates the maps again and compares two movement implementations down to the identity of lost saves. One follows glides from reachable states. The other constructs a graph from all valid positions and inventories. A winning path is a witness. Exhausting the reachable states without finding the goal certifies a lost save under these finite rules. The [render checks](optics/) are a separate post-study engineering test. Their Node command checks stored measurements. Open the interactive page to rerender.
 
-The game and renderer are supplied. The model acted on text and wrote code. The same model family contributed to both study development and participation. Fresh contexts and tool limits were requested, not enforced in a controlled model lab. Both movement implementations used model assistance. No independent human review has occurred. These examples and their close derivatives are public development material.
+The game and renderer are supplied. In the original review and programming trials the model acted on text and wrote code. The screenshot follow-up supplied game frames. The same model family contributed to both study development and participation. Fresh contexts and tool limits were requested. There was no controlled model lab. Both movement implementations used model assistance. No independent human review has occurred. These examples and their close derivatives are public development material.
 
 The self-contained viewer uses [Three.js](assets/three-license.txt) and [Inter](assets/inter-license.txt) and [Space Grotesk](assets/spacegrotesk-license.txt). The bundled runtime is reproducible via [bundle.cjs](bundle.cjs). The 2D fallback supports play without WebGL 2.
