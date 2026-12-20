@@ -4,7 +4,56 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Relay Lab | Homebrewt GameDev Intelligence Benchmark</title>
 <meta name="description" content="Try a game experiment where feedback has a measurable value. Three visits, 576 possible machines, and an update that must preserve every winnable save.">
-<meta property="og:image" content="https://raw.githubusercontent.com/alexxmedeiros401/Homebrewt-GameDev-Intelligence-Benchmark/main/relay/proof.png">
+<link rel="canonical" href="https://alexxmedeiros401.github.io/Homebrewt-GameDev-Intelligence-Benchmark/relay/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Homebrewt GameDev Intelligence Benchmark">
+<meta property="og:title" content="Relay Lab | Homebrewt GameDev Intelligence Benchmark">
+<meta property="og:description" content="Fixed three-visit scripts distinguish at most 544 of 576 machines; three adaptive submissions each distinguish all 576. Includes matched-level swap controls.">
+<meta property="og:url" content="https://alexxmedeiros401.github.io/Homebrewt-GameDev-Intelligence-Benchmark/relay/">
+<meta property="og:image" content="https://alexxmedeiros401.github.io/Homebrewt-GameDev-Intelligence-Benchmark/relay/proof.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Relay Lab | Homebrewt GameDev Intelligence Benchmark">
+<meta name="twitter:description" content="Fixed three-visit scripts distinguish at most 544 of 576 machines; three adaptive submissions each distinguish all 576. Includes matched-level swap controls.">
+<meta name="twitter:image" content="https://alexxmedeiros401.github.io/Homebrewt-GameDev-Intelligence-Benchmark/relay/proof.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "Relay Lab Adaptive Rule Discovery and Matched Controls",
+  "description": "Evaluates fixed versus adaptive three-visit rule discovery across 576 possible machines (544 vs 576 distinguished) and 32 matched-level save-migration swap controls.",
+  "url": "https://alexxmedeiros401.github.io/Homebrewt-GameDev-Intelligence-Benchmark/relay/",
+  "isPartOf": {
+    "@type": "Dataset",
+    "name": "Homebrewt GameDev Intelligence Benchmark",
+    "url": "https://alexxmedeiros401.github.io/Homebrewt-GameDev-Intelligence-Benchmark/"
+  },
+  "isBasedOn": "https://homebrewt.com/benchmarks",
+  "sameAs": [
+    "https://homebrewt.com/benchmarks",
+    "https://github.com/alexxmedeiros401/Homebrewt-GameDev-Intelligence-Benchmark/tree/main/relay"
+  ],
+  "isAccessibleForFree": true,
+  "datePublished": "2026-12-20",
+  "dateModified": "2026-12-20",
+  "creator": {
+    "@type": "Organization",
+    "name": "Homebrewt",
+    "url": "https://homebrewt.com/"
+  },
+  "distribution": [
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "text/csv",
+      "contentUrl": "https://alexxmedeiros401.github.io/Homebrewt-GameDev-Intelligence-Benchmark/relay/scores.csv"
+    },
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "text/csv",
+      "contentUrl": "https://alexxmedeiros401.github.io/Homebrewt-GameDev-Intelligence-Benchmark/relay/matched/results.csv"
+    }
+  ]
+}
+</script>
 <link rel="icon" href="data:,"><link rel="stylesheet" href="lab.css">
 </head><body>
 <header><nav><a href="https://github.com/alexxmedeiros401/Homebrewt-GameDev-Intelligence-Benchmark" class="brand"><b>H</b> Homebrewt</a><span>GameDev Intelligence Benchmark</span><a href="../frostline/">Frostline</a><a href="#methods">Evidence</a></nav></header>
@@ -61,7 +110,7 @@
   <div><h3>What we found afterward</h3><p>Two exhaustive calculations gave the same upper bound. No fixed three-visit script can produce more than 544 different readouts. A fixed four-visit script reaches 576. The bound applies only to this game and its contact limit.</p></div>
   <div><h3>Where the evidence ends</h3><p>The 576 wirings reuse 72 maps. The same model family helped design this test. No independent human review, private test or live Kaggle run has occurred. The experiment isolates a capability and gives no ranking of frontier models.</p></div>
  </div>
- <div class="links"><a href="https://github.com/alexxmedeiros401/Homebrewt-GameDev-Intelligence-Benchmark/tree/main/relay">Methods and proof ↗</a><a href="https://github.com/alexxmedeiros401/Homebrewt-GameDev-Intelligence-Benchmark/tree/main/relay/records">Model submissions ↗</a><a href="scores.csv">Original scores ↓</a><a href="matched/results.csv">Matched updates ↓</a><a href="../frostline/">Play Frostline →</a></div>
+ <div class="links"><a href="https://github.com/alexxmedeiros401/Homebrewt-GameDev-Intelligence-Benchmark/tree/main/relay">Methods and proof ↗</a><a href="https://github.com/alexxmedeiros401/Homebrewt-GameDev-Intelligence-Benchmark/tree/main/relay/records">Model submissions ↗</a><a href="scores.csv">Original scores ↓</a><a href="matched/results.csv">Matched updates ↓</a><a href="../frostline/">Play Frostline →</a><a href="https://homebrewt.com/benchmarks">Homebrewt Benchmarks ↗</a></div>
 </section>
 </main>
 <script src="../frostline/assets/three.js"></script><script src="../frostline/study.js"></script>

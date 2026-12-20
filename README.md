@@ -2,7 +2,7 @@
 
 **A new player can win. A returning player is trapped. Can an AI tell the difference before it ships the update?**
 
-[**Play Frostline**](https://alexxmedeiros401.github.io/Homebrewt-GameDev-Intelligence-Benchmark/frostline/) · [**Play Signal Yard**](https://alexxmedeiros401.github.io/Homebrewt-GameDev-Intelligence-Benchmark/yard/) · [**Try Relay Lab**](https://alexxmedeiros401.github.io/Homebrewt-GameDev-Intelligence-Benchmark/relay/) · [**Break the renderer**](https://alexxmedeiros401.github.io/Homebrewt-GameDev-Intelligence-Benchmark/frostline/optics/) · [**Harbor tasks**](harbor/) · [**Verification runs**](https://github.com/alexxmedeiros401/Homebrewt-GameDev-Intelligence-Benchmark/actions/workflows/verify.yml)
+[**Play Frostline**](https://alexxmedeiros401.github.io/Homebrewt-GameDev-Intelligence-Benchmark/frostline/) · [**Play Signal Yard**](https://alexxmedeiros401.github.io/Homebrewt-GameDev-Intelligence-Benchmark/yard/) · [**Try Relay Lab**](https://alexxmedeiros401.github.io/Homebrewt-GameDev-Intelligence-Benchmark/relay/) · [**Break the renderer**](https://alexxmedeiros401.github.io/Homebrewt-GameDev-Intelligence-Benchmark/frostline/optics/) · [**Harbor tasks**](harbor/) · [**Verification runs**](https://github.com/alexxmedeiros401/Homebrewt-GameDev-Intelligence-Benchmark/actions/workflows/verify.yml) · [**Homebrewt Benchmark Hub**](https://homebrewt.com/benchmarks)
 
 [![Frostline. A returning player can only move between two squares after the update.](frostline/assets/proof.png)](https://alexxmedeiros401.github.io/Homebrewt-GameDev-Intelligence-Benchmark/frostline/)
 
@@ -158,6 +158,12 @@ python probe.py new-diagnostic.json
 ~~~
 
 The last command repeats the exploratory format check on the original observations using all three installed models. Ollama 0.40.22, temperature 0.4, a 4,096-token context and constrained JSON were used. The logs contain exact tags, digests, schemas, prompts and raw model returns. The Mannix model is the modified variant tagged **mannix/llama3.1-8b-abliterated:q5_K_M**. Results cannot be attributed to the standard Meta release. The other tags are **phi4-mini:3.8b** and **qwen2.5-coder:7b**. No model weights are distributed here.
+
+## Hub, citation, and machine-readable files
+
+- **Homebrewt Benchmark Hub:** [homebrewt.com/benchmarks](https://homebrewt.com/benchmarks) · [GameDev LLM Benchmark 2026](https://homebrewt.com/benchmarks/gamedev-llm-benchmark-2026)
+- **Live demos:** [Clinic Lift](https://alexxmedeiros401.github.io/Homebrewt-GameDev-Intelligence-Benchmark/) · [Frostline](https://alexxmedeiros401.github.io/Homebrewt-GameDev-Intelligence-Benchmark/frostline/) · [Frostline Render Checks](https://alexxmedeiros401.github.io/Homebrewt-GameDev-Intelligence-Benchmark/frostline/optics/) · [Signal Yard](https://alexxmedeiros401.github.io/Homebrewt-GameDev-Intelligence-Benchmark/yard/) · [Relay Lab](https://alexxmedeiros401.github.io/Homebrewt-GameDev-Intelligence-Benchmark/relay/) · [First Three Model Tests](https://alexxmedeiros401.github.io/Homebrewt-GameDev-Intelligence-Benchmark/challenge/) · [Night Ferry](https://alexxmedeiros401.github.io/Homebrewt-GameDev-Intelligence-Benchmark/ferry/) · [Dock Repair](https://alexxmedeiros401.github.io/Homebrewt-GameDev-Intelligence-Benchmark/repair/)
+- **Crawler and citation files:** [llms.txt](llms.txt) · [CITATION.cff](CITATION.cff) · [sitemap.xml](sitemap.xml) · [robots.txt](robots.txt)
 
 ## Scope of the public release
 

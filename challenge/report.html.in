@@ -1,6 +1,50 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Three game tasks · Homebrewt</title>
+<meta name="description" content="Single-attempt evaluation of GPT-6.3 Astra, Mannix Llama 3.1 8B, Phi-4 Mini 3.8B, and Qwen2.5-Coder 7B across Signal Garden, Tide Depot, and Beacon Quarry.">
+<link rel="canonical" href="https://alexxmedeiros401.github.io/Homebrewt-GameDev-Intelligence-Benchmark/challenge/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Homebrewt GameDev Intelligence Benchmark">
+<meta property="og:title" content="Three game tasks · Homebrewt GameDev Intelligence Benchmark">
+<meta property="og:description" content="Inspect all 24 raw replies across Signal Garden, Tide Depot v1/v2, and Beacon Quarry from four model configurations.">
+<meta property="og:url" content="https://alexxmedeiros401.github.io/Homebrewt-GameDev-Intelligence-Benchmark/challenge/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Three game tasks · Homebrewt GameDev Intelligence Benchmark">
+<meta name="twitter:description" content="Inspect all 24 raw replies across Signal Garden, Tide Depot v1/v2, and Beacon Quarry from four model configurations.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "Homebrewt First Three Model Tests (Signal Garden, Tide Depot, Beacon Quarry)",
+  "description": "Single-attempt benchmark results and all 24 recorded replies from four model configurations across Signal Garden rule discovery, Tide Depot two-release coding, and Beacon Quarry 3D route design.",
+  "url": "https://alexxmedeiros401.github.io/Homebrewt-GameDev-Intelligence-Benchmark/challenge/",
+  "isPartOf": {
+    "@type": "Dataset",
+    "name": "Homebrewt GameDev Intelligence Benchmark",
+    "url": "https://alexxmedeiros401.github.io/Homebrewt-GameDev-Intelligence-Benchmark/"
+  },
+  "isBasedOn": "https://homebrewt.com/benchmarks",
+  "sameAs": [
+    "https://homebrewt.com/benchmarks",
+    "https://github.com/alexxmedeiros401/Homebrewt-GameDev-Intelligence-Benchmark/tree/main/challenge"
+  ],
+  "isAccessibleForFree": true,
+  "datePublished": "2026-12-20",
+  "dateModified": "2026-12-20",
+  "creator": {
+    "@type": "Organization",
+    "name": "Homebrewt",
+    "url": "https://homebrewt.com/"
+  },
+  "distribution": [
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "text/csv",
+      "contentUrl": "https://alexxmedeiros401.github.io/Homebrewt-GameDev-Intelligence-Benchmark/challenge/results.csv"
+    }
+  ]
+}
+</script>
 <style>
 :root{--ink:#061b20;--fg:#eff9f7;--muted:#aec8c9;--lime:#dfff5c;--edge:#29454a;--green:#70efc4;--orange:#ffbc8f}
 *{box-sizing:border-box}body{background:radial-gradient(ellipse at 72% -30%,#114249,transparent 60%),var(--ink);color:var(--fg);margin:0;font:16px/1.5 'Segoe UI',system-ui,sans-serif}
@@ -46,7 +90,7 @@ details{border-top:1px solid var(--edge)}.small{font:14px Consolas,monospace;col
 <p>All four probe histories uniquely identified the lamp rule. The Llama variant named every key correctly but missed all three rooms. Identifying a rule and applying it to new controls are separately observable skills.</p>
 <p>The test author and one participant used the same model family. Separate contexts limited answer exposure. This pilot lacks independent authorship, repeated trials and equal compute budgets. Our three public tasks are excluded from future holdouts.</p>
 <div class="buttons"><a href="https://github.com/alexxmedeiros401/Homebrewt-GameDev-Intelligence-Benchmark/tree/main/challenge">Read the protocol and code ↗</a> &nbsp; <a href="results.csv" download>Download CSV ↓</a></div></section>
-<footer><span>Homebrewt &nbsp; · &nbsp; Public example 02</span><a href="../">Original Clinic Lift study</a></footer></main>
+<footer><span>Homebrewt &nbsp; · &nbsp; Public example 02</span><a href="https://homebrewt.com/benchmarks">Homebrewt Benchmark Hub ↗</a><a href="../">Original Clinic Lift study</a></footer></main>
 <script>
 /* TRIALS */
 const $=id=>document.getElementById(id);

@@ -1,5 +1,45 @@
 <!doctype html><html lang="en">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Frostline | Render and collision checks</title><link rel="icon" href="data:,">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Frostline | Render and collision checks</title>
+<meta name="description" content="WebGL 2 render and collision verification lab for Frostline. Compare rendered pixels, fence geometry, collisions, and tower light states across 72 scenes and six seeded faults.">
+<link rel="canonical" href="https://alexxmedeiros401.github.io/Homebrewt-GameDev-Intelligence-Benchmark/frostline/optics/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Homebrewt GameDev Intelligence Benchmark">
+<meta property="og:title" content="Frostline | Render and collision checks">
+<meta property="og:description" content="WebGL 2 verifier lab detecting mismatches between rendered cues and game collision rules across 72 reference scenes and six seeded faults.">
+<meta property="og:url" content="https://alexxmedeiros401.github.io/Homebrewt-GameDev-Intelligence-Benchmark/frostline/optics/">
+<meta property="og:image" content="https://alexxmedeiros401.github.io/Homebrewt-GameDev-Intelligence-Benchmark/frostline/assets/proof.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Frostline | Render and collision checks">
+<meta name="twitter:description" content="WebGL 2 verifier lab detecting mismatches between rendered cues and game collision rules across 72 reference scenes and six seeded faults.">
+<meta name="twitter:image" content="https://alexxmedeiros401.github.io/Homebrewt-GameDev-Intelligence-Benchmark/frostline/assets/proof.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "Frostline Render and Collision Checks",
+  "description": "WebGL 2 pixel-delta, geometry, collision, and tower-light verification tests across 72 Frostline reference scenes and six seeded visual faults at two image sizes.",
+  "url": "https://alexxmedeiros401.github.io/Homebrewt-GameDev-Intelligence-Benchmark/frostline/optics/",
+  "isPartOf": {
+    "@type": "Dataset",
+    "name": "Homebrewt GameDev Intelligence Benchmark",
+    "url": "https://alexxmedeiros401.github.io/Homebrewt-GameDev-Intelligence-Benchmark/"
+  },
+  "isBasedOn": "https://homebrewt.com/benchmarks",
+  "sameAs": [
+    "https://homebrewt.com/benchmarks",
+    "https://github.com/alexxmedeiros401/Homebrewt-GameDev-Intelligence-Benchmark/tree/main/frostline/optics"
+  ],
+  "isAccessibleForFree": true,
+  "datePublished": "2026-12-20",
+  "dateModified": "2026-12-20",
+  "creator": {
+    "@type": "Organization",
+    "name": "Homebrewt",
+    "url": "https://homebrewt.com/"
+  }
+}
+</script>
+<link rel="icon" href="data:,">
 <link rel="stylesheet" href="../../relay/lab.css">
 <style>
 .intro{grid-template-columns:1fr}.intro p{max-width:790px}.intro h1{font-size:clamp(30px,4vw,50px)}.target{grid-template-columns:1fr 1fr}
@@ -24,6 +64,6 @@ dl{margin:20px 0}.filters label{margin:0}#summary{margin-top:18px}#status{color:
 <h3>What the numbers measure</h3>
 <p class="note">The checker reads actual pixels twice, with and without each object, then measures the visible difference near its expected position. It also moves the snowcat into each open boundary from both sides and checks the two fence meshes against the blocked edges. A separate test compares the tower’s two light states.</p>
 <p class="note">The game, camera and detector come from Homebrewt. The first recorded review program chose the fence layouts. Faults were injected here for validation after model collection. A visible pixel change is a minimum condition for a cue. It cannot establish that a player understood it or liked the art.</p>
-<div class="links"><a href="https://github.com/alexxmedeiros401/Homebrewt-GameDev-Intelligence-Benchmark/tree/main/frostline/optics">Method and saved results ↗</a><a href="../">Replay a lost save →</a><a href="../../relay/">See the rule experiment →</a></div>
+<div class="links"><a href="https://github.com/alexxmedeiros401/Homebrewt-GameDev-Intelligence-Benchmark/tree/main/frostline/optics">Method and saved results ↗</a><a href="../">Replay a lost save →</a><a href="../../relay/">See the rule experiment →</a><a href="https://homebrewt.com/benchmarks">Homebrewt Benchmarks ↗</a></div>
 </main><script src="../assets/three.js"></script><script src="../ice.js"></script><script src="../study.js"></script><script src="../scene.js"></script><script src="cases.js"></script><script src="check.js"></script>
 </body></html>

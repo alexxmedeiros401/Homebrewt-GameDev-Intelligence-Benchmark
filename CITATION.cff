@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use these benchmark tasks, verifiers, or recorded runs, please cite the Homebrewt GameDev Intelligence Benchmark."
+title: "Homebrewt GameDev Intelligence Benchmark"
+version: "0.2.0"
+date-released: 2026-12-20
+authors:
+  - name: "Homebrewt"
+url: "https://alexxmedeiros401.github.io/Homebrewt-GameDev-Intelligence-Benchmark/"
+repository-code: "https://github.com/alexxmedeiros401/Homebrewt-GameDev-Intelligence-Benchmark"
+keywords:
+  - "game-development"
+  - "save-migration"
+  - "llm-benchmark"
+  - "deterministic-verification"
+  - "harbor-dataset"
+abstract: "Public two-release games, deterministic verifiers, Harbor dataset packaging (homebrewt/game-development v0.2.0), and recorded model replies from the Homebrewt GameDev Intelligence Benchmark. Official hub: https://homebrewt.com/benchmarks."
+references:
+  - type: generic
+    title: "Homebrewt Benchmark Hub"
+    authors:
+      - name: "Homebrewt"
+    url: "https://homebrewt.com/benchmarks"

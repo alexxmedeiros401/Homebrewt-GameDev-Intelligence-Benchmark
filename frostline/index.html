@@ -6,9 +6,56 @@
 <meta name="theme-color" content="#09232b">
 <title>Frostline • Homebrewt GameDev Intelligence Benchmark</title>
 <meta name="description" content="Play an update that an AI release review missed. Compare a new player and a returning player. Verify every old save in the browser.">
+<link rel="canonical" href="https://alexxmedeiros401.github.io/Homebrewt-GameDev-Intelligence-Benchmark/frostline/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Homebrewt GameDev Intelligence Benchmark">
 <meta property="og:title" content="Frostline • A fresh win can hide a broken save">
 <meta property="og:description" content="Replay a model decision, swap a fence, and verify the difference. Homebrewt GameDev Intelligence Benchmark.">
-<meta property="og:image" content="https://raw.githubusercontent.com/alexxmedeiros401/Homebrewt-GameDev-Intelligence-Benchmark/main/frostline/assets/proof.png">
+<meta property="og:url" content="https://alexxmedeiros401.github.io/Homebrewt-GameDev-Intelligence-Benchmark/frostline/">
+<meta property="og:image" content="https://alexxmedeiros401.github.io/Homebrewt-GameDev-Intelligence-Benchmark/frostline/assets/proof.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Frostline • A fresh win can hide a broken save">
+<meta name="twitter:description" content="Replay a model decision, swap a fence, and verify the difference. Homebrewt GameDev Intelligence Benchmark.">
+<meta name="twitter:image" content="https://alexxmedeiros401.github.io/Homebrewt-GameDev-Intelligence-Benchmark/frostline/assets/proof.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "Frostline Save-Migration Patch Review",
+  "description": "Evaluates 3,240 two-fence patches across 72 generated maps and recorded AI release-review decisions testing whether fresh-winning updates preserve eligible returning player saves.",
+  "url": "https://alexxmedeiros401.github.io/Homebrewt-GameDev-Intelligence-Benchmark/frostline/",
+  "isPartOf": {
+    "@type": "Dataset",
+    "name": "Homebrewt GameDev Intelligence Benchmark",
+    "url": "https://alexxmedeiros401.github.io/Homebrewt-GameDev-Intelligence-Benchmark/"
+  },
+  "isBasedOn": "https://homebrewt.com/benchmarks",
+  "sameAs": [
+    "https://homebrewt.com/benchmarks",
+    "https://github.com/alexxmedeiros401/Homebrewt-GameDev-Intelligence-Benchmark/tree/main/frostline"
+  ],
+  "isAccessibleForFree": true,
+  "datePublished": "2026-12-20",
+  "dateModified": "2026-12-20",
+  "creator": {
+    "@type": "Organization",
+    "name": "Homebrewt",
+    "url": "https://homebrewt.com/"
+  },
+  "distribution": [
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "text/csv",
+      "contentUrl": "https://alexxmedeiros401.github.io/Homebrewt-GameDev-Intelligence-Benchmark/frostline/results.csv"
+    },
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "text/csv",
+      "contentUrl": "https://alexxmedeiros401.github.io/Homebrewt-GameDev-Intelligence-Benchmark/frostline/patches.csv"
+    }
+  ]
+}
+</script>
 <link rel="stylesheet" href="site.css">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Crect x='0' y='0' width='36' height='36' rx='10' fill='%23cbff58'/%3E%3Cpath d='M10 8v20M26 8v20M10 18h16' stroke='%230b292f' stroke-width='6'/%3E%3C/svg%3E">
 </head>
@@ -73,7 +120,7 @@
  <h3>How the check works</h3>
  <p>We start at the base in the old game and enumerate every distinct resting position with its lights and brakes. We exclude the starting state, finished runs and states already unable to win. We then import each remaining state exactly, with the new beacon dark. Working backwards from every valid finish identifies every position that can still win, including through cycles.</p>
  <p>A second implementation enumerates the state space independently and agrees on every affected save. The browser runs the primary checker. The repository rechecks both. This exercise tests spatial patch selection and review. The game, renderer, menu of actions and automated replays are supplied. Models received text. These public examples will never be used as private test items.</p>
- <div class="refs"><a href="https://github.com/alexxmedeiros401/Homebrewt-GameDev-Intelligence-Benchmark/blob/main/frostline/protocol.md">Protocol ↗</a><a href="https://github.com/alexxmedeiros401/Homebrewt-GameDev-Intelligence-Benchmark/tree/main/frostline/records">Model replies ↗</a><a href="patches.csv">Every patch ↓</a><a href="https://github.com/alexxmedeiros401/Homebrewt-GameDev-Intelligence-Benchmark/tree/main/frostline">Run the checks ↗</a><a href="../relay/">Try Relay Lab ↗</a><a href="optics/">Test the 3D checks ↗</a><a href="../ferry/">Try Night Ferry ↗</a></div>
+ <div class="refs"><a href="https://github.com/alexxmedeiros401/Homebrewt-GameDev-Intelligence-Benchmark/blob/main/frostline/protocol.md">Protocol ↗</a><a href="https://github.com/alexxmedeiros401/Homebrewt-GameDev-Intelligence-Benchmark/tree/main/frostline/records">Model replies ↗</a><a href="patches.csv">Every patch ↓</a><a href="https://github.com/alexxmedeiros401/Homebrewt-GameDev-Intelligence-Benchmark/tree/main/frostline">Run the checks ↗</a><a href="../relay/">Try Relay Lab ↗</a><a href="optics/">Test the 3D checks ↗</a><a href="../ferry/">Try Night Ferry ↗</a><a href="https://homebrewt.com/benchmarks">Homebrewt Benchmarks ↗</a></div>
  <hr><p class="eyebrow">04 &nbsp; / &nbsp; More experiments</p>
  <h2>Can the model see the game and build its own?</h2>
  <p>In a <a href="https://github.com/alexxmedeiros401/Homebrewt-GameDev-Intelligence-Benchmark/tree/main/frostline/screen">separate screenshot test</a>, Astra reconstructed twelve boards and made twelve correct release decisions. Each image showed one complete level and one patch. The model could use computation.</p>

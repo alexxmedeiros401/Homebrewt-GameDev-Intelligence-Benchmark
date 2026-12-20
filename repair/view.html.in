@@ -1,5 +1,42 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Dock Repair · Homebrewt</title>
+<meta name="description" content="Inspect three warehouse repair cases where GPT-6.3 Astra chose the right wall fix on all maps and issued one extra post-delivery command on the largest map.">
+<link rel="canonical" href="https://alexxmedeiros401.github.io/Homebrewt-GameDev-Intelligence-Benchmark/repair/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Homebrewt GameDev Intelligence Benchmark">
+<meta property="og:title" content="Dock Repair · Homebrewt GameDev Intelligence Benchmark">
+<meta property="og:description" content="Interactive replay comparing working map repairs against exact stop-on-delivery replay contracts across three Dock Repair cases.">
+<meta property="og:url" content="https://alexxmedeiros401.github.io/Homebrewt-GameDev-Intelligence-Benchmark/repair/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Dock Repair · Homebrewt GameDev Intelligence Benchmark">
+<meta name="twitter:description" content="Interactive replay comparing working map repairs against exact stop-on-delivery replay contracts across three Dock Repair cases.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "Dock Repair Replay Contract Evaluation",
+  "description": "Three warehouse repair cases comparing valid returning-save wall fixes against exact stop-on-delivery input replay contracts.",
+  "url": "https://alexxmedeiros401.github.io/Homebrewt-GameDev-Intelligence-Benchmark/repair/",
+  "isPartOf": {
+    "@type": "Dataset",
+    "name": "Homebrewt GameDev Intelligence Benchmark",
+    "url": "https://alexxmedeiros401.github.io/Homebrewt-GameDev-Intelligence-Benchmark/"
+  },
+  "isBasedOn": "https://homebrewt.com/benchmarks",
+  "sameAs": [
+    "https://homebrewt.com/benchmarks",
+    "https://github.com/alexxmedeiros401/Homebrewt-GameDev-Intelligence-Benchmark/tree/main/repair"
+  ],
+  "isAccessibleForFree": true,
+  "datePublished": "2026-12-20",
+  "dateModified": "2026-12-20",
+  "creator": {
+    "@type": "Organization",
+    "name": "Homebrewt",
+    "url": "https://homebrewt.com/"
+  }
+}
+</script>
 <style>
 *{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 60% -30%,#165359,transparent 64%),#061923;color:#ecfaf9;font:17px/1.5 'Segoe UI',system-ui,sans-serif}
 main{max-width:1090px;margin:auto;padding:0 26px 50px}
@@ -37,7 +74,7 @@ footer{margin-top:24px;border-top:1px solid #284652;padding-top:18px}
 <h2>How we scored the three cases</h2>
 <p>Every original fresh start had a winning route. Every original returning save was stuck. Exhaustive search found exactly one wall on each map that fixed both starts. GPT-6.3 Astra selected all three. All six replays reached delivery. Two of the three complete responses met the additional requirement to stop immediately upon delivery.</p>
 <p style="margin-top:14px">We designed this targeted follow-up after Night Ferry passed in full. The prompts were text-only, with one attempt per case and no tools. A simulator could change the result. This is a specific replay error, not a measured rate of game-development failure.</p>
-<footer class="row"><a href="https://github.com/alexxmedeiros401/Homebrewt-GameDev-Intelligence-Benchmark/tree/main/repair">Review the tests and all answers ↗</a><a href="https://github.com/alexxmedeiros401/Homebrewt-GameDev-Intelligence-Benchmark/commit/ba9481f1d802ccd060c5be727698cfcb700aabf7">Pre-run record ↗</a></footer></main>
+<footer class="row"><a href="https://homebrewt.com/benchmarks">Homebrewt Benchmark Hub ↗</a><a href="https://github.com/alexxmedeiros401/Homebrewt-GameDev-Intelligence-Benchmark/tree/main/repair">Review the tests and all answers ↗</a><a href="https://github.com/alexxmedeiros401/Homebrewt-GameDev-Intelligence-Benchmark/commit/ba9481f1d802ccd060c5be727698cfcb700aabf7">Pre-run record ↗</a></footer></main>
 <script>
 /*records*/
 const $=k=>document.getElementById(k);
