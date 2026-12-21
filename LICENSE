@@ -1,0 +1,70 @@
+Homebrewt GameDev Intelligence Benchmark — Dual License
+=======================================================
+
+Copyright (c) 2026 Homebrewt
+
+This repository is dual-licensed by content type as described below.
+
+
+1. Datasets, Recorded Replies, Results, and Documentation (CC-BY-4.0)
+---------------------------------------------------------------------
+
+Benchmark datasets, task specifications and fixtures, level definitions,
+recorded model replies, JSON and CSV evaluation results, rendered evidence
+images, protocols, and documentation (including `*.md`, `*.csv`, `*.json`,
+`*.png`, `llms.txt`, `CITATION.cff`, and `harbor/dataset.toml`) are licensed
+under the Creative Commons Attribution 4.0 International License (CC-BY-4.0).
+
+To view a copy of this license, visit:
+  https://creativecommons.org/licenses/by/4.0/
+
+Full legal code:
+  https://creativecommons.org/licenses/by/4.0/legalcode
+
+Attribution:
+  When redistributing or building upon these datasets or results, please
+  attribute "Homebrewt" and link to the Homebrewt GameDev Intelligence
+  Benchmark (see `CITATION.cff`).
+
+
+2. Software, Verifiers, Scripts, and HTML Replay Tools (MIT)
+------------------------------------------------------------
+
+Verifier code, game engines, build and audit scripts, Harbor task runners and
+replay adapters, stylesheets, and HTML replay tools (including `*.js`, `*.cjs`,
+`*.py`, `*.html`, `*.html.in`, `*.css`, and `.github/workflows/*.yml`) are
+licensed under the MIT License:
+
+MIT License
+
+Copyright (c) 2026 Homebrewt
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+3. Third-Party Components and Model Weights
+-------------------------------------------
+
+Vendored third-party libraries and fonts remain subject to their respective
+licenses as included in this repository:
+  - Three.js (MIT): `frostline/assets/three-license.txt`
+  - Inter font (SIL OFL 1.1): `frostline/assets/inter-license.txt`
+  - Space Grotesk font (SIL OFL 1.1): `frostline/assets/spacegrotesk-license.txt`
+
+No third-party model weights are distributed in this repository.

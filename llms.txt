@@ -7,6 +7,7 @@
 - Interactive site: https://alexxmedeiros401.github.io/Homebrewt-GameDev-Intelligence-Benchmark/
 - Source repository: https://github.com/alexxmedeiros401/Homebrewt-GameDev-Intelligence-Benchmark
 - Citation metadata: https://alexxmedeiros401.github.io/Homebrewt-GameDev-Intelligence-Benchmark/CITATION.cff
+- License: https://github.com/alexxmedeiros401/Homebrewt-GameDev-Intelligence-Benchmark/blob/main/LICENSE
 - Sitemap: https://alexxmedeiros401.github.io/Homebrewt-GameDev-Intelligence-Benchmark/sitemap.xml
 
 ## Interactive Demo Pages
@@ -15,6 +16,9 @@
 - [Frostline](https://alexxmedeiros401.github.io/Homebrewt-GameDev-Intelligence-Benchmark/frostline/): Playable release-review evaluation across 72 generated maps and 3,240 two-fence edits. Of 744 fresh-winning patches, 156 broke at least one eligible old save. GPT-6.3 Astra selected safe patches on all 12 review maps in both conditions (9 exact reviews directly, 12 exact with computation).
 - [Frostline Render and Collision Checks](https://alexxmedeiros401.github.io/Homebrewt-GameDev-Intelligence-Benchmark/frostline/optics/): WebGL 2 verifier lab comparing rendered pixels, collisions, and tower light states across 72 reference scenes and six seeded faults at two image sizes.
 - [Signal Yard](https://alexxmedeiros401.github.io/Homebrewt-GameDev-Intelligence-Benchmark/yard/): Two playable releases (logic and Canvas art) from a single two-part GPT-6.3 Astra assignment, passing five boards (four unseen in prompts), keeping all 4,694 eligible saves winnable, and verifying 115,912 state transitions and 1,142 visual cue frames.
+- [Signal Yard 3D](https://alexxmedeiros401.github.io/Homebrewt-GameDev-Intelligence-Benchmark/yard/spatial/): Playable 3D comparison of three model-designed art kits verified across 19,251 reachable states and 1,572 visibility views each.
+- [Signal Yard Visual Readback](https://alexxmedeiros401.github.io/Homebrewt-GameDev-Intelligence-Benchmark/yard/readback/): Matched study of six game positions across five presentations (exact text, 2D flat, and three 3D kits), scoring 5/6 in every format and exposing a missed 20-move win on position B.
+- [Two-Route Proof](https://alexxmedeiros401.github.io/Homebrewt-GameDev-Intelligence-Benchmark/proof/): Interactive replay comparing GPT-6.3 Astra's missed win on Signal Yard position B against Gemini Neon's 20-move route and Claude Opus 5.5's 26-move route, plus saved-route migration comparisons across all 4,694 saves.
 - [Relay Lab](https://alexxmedeiros401.github.io/Homebrewt-GameDev-Intelligence-Benchmark/relay/): Adaptive vs fixed rule discovery across 576 possible machines. Exhaustive calculations prove the best three-visit fixed script distinguishes 544 of 576 machines, while three submitted adaptive policies each distinguish all 576. Includes matched-level swap controls.
 - [First Three Model Tests](https://alexxmedeiros401.github.io/Homebrewt-GameDev-Intelligence-Benchmark/challenge/): Four configurations (GPT-6.3 Astra, Mannix Llama 3.1 8B, Phi-4 Mini 3.8B, Qwen2.5-Coder 7B) across Signal Garden, Tide Depot v1/v2, and Beacon Quarry (single attempt per task per configuration, 24 raw replies).
 - [Night Ferry](https://alexxmedeiros401.github.io/Homebrewt-GameDev-Intelligence-Benchmark/ferry/): Linked discovery, build, and storm-update experiment across three variants (all nine GPT-6.3 Astra builds passed).
@@ -25,13 +29,14 @@
 Defined in `harbor/dataset.toml`:
 
 - Dataset name: `homebrewt/game-development`
-- Version: `0.2.0`
+- Version: `0.3.0`
 - Author: `Homebrewt`
 - Keywords: `game-development`, `save-migration`
-- Packaged tasks:
+- Packaged tasks (4):
   - `homebrewt/tide-depot` (`sha256:a2354a86b95f43708c28a3841e570306cb4bcabd291be882a9e908fe4d2e3061`)
   - `homebrewt/frostline` (`sha256:70353195299a800ae8f180fd02860d2ba5448d275f5540c596a1451e04658492`)
-  - `homebrewt/relay-match` (`sha256:041abdd2d61b4794cc5810febb8696a088745b9c7e0d37febc0c4fc52e9ba280`)
+  - `homebrewt/relay-match` (`sha256:041abdd2d61b4794cc5810febb8696a088745b9e7e0d37febc0c4fc52e9ba280`)
+  - `homebrewt/yard-readback` (`sha256:156216ec3563bb6c22f41493753bf3b1e428dc7d607754c756dfaa5bf7bc16d1`)
 
 Local reference and no-op controls in Harbor scored 1 and 0 for each task. Inference for reviewed model replays happened outside Harbor.
 
@@ -61,6 +66,6 @@ Local reference and no-op controls in Harbor scored 1 and 0 for each task. Infer
 
 - These public examples and close derivatives are excluded from future private tests.
 - The same model family contributed to task design and evaluation.
-- Except for the Frostline screenshot test, model inputs were text and code; Homebrewt supplied the game kits and, except in Signal Yard, the renderers.
+- The Frostline and Signal Yard screenshot experiments supplied images; other inputs were text and code. Homebrewt supplied the game kits and 3D renderers; Signal Yard includes model-written 2D drawing code and three model-designed 3D art kits.
 - Counts describe these specific tasks and generated choices, not general model rankings, independent human validation, or Kaggle-hosted scores.
-- No repository `LICENSE` file has been attached yet; check the repository before redistribution.
+- Dual-licensed under `CC-BY-4.0` (benchmark datasets, recorded replies, CSV results, and documentation) and `MIT` (verifier code, scripts, and HTML replay tools); see [LICENSE](https://github.com/alexxmedeiros401/Homebrewt-GameDev-Intelligence-Benchmark/blob/main/LICENSE). Third-party bundled assets retain their respective licenses.
