@@ -2,7 +2,11 @@
 
 **A new player can win. A returning player is trapped. Can an AI tell the difference before it ships the update?**
 
-[**Start here. Replay a missed win and run two exhaustive checks in your browser.**](https://alexxmedeiros401.github.io/Homebrewt-GameDev-Intelligence-Benchmark/proof/) The original model answer, code and four runnable Harbor packages are linked from that page.
+[**Replay the two winning routes.**](https://alexxmedeiros401.github.io/Homebrewt-GameDev-Intelligence-Benchmark/proof/) GPT-6.3 Astra said a position was unwinnable. Gemini Neon solved it in 20 moves. Claude Opus 5.5 took a different route and won in 26. Lock the gate and run both searches in your browser.
+
+[**Audit the three configurations**](replication/) · [**See all three games before and after the update**](https://alexxmedeiros401.github.io/Homebrewt-GameDev-Intelligence-Benchmark/proof/#builds) · [**Inspect the 14 new local Harbor replays**](replication/harbor-runs.json)
+
+We collected 90 new responses on the same public tasks and regraded 45 earlier answers. All three games kept all 4,694 saved positions winnable after a browser restart. [**Watch one player finish in 6 moves or 22**](https://alexxmedeiros401.github.io/Homebrewt-GameDev-Intelligence-Benchmark/proof/#save) depending on which valid update was installed. We found this example after grading, by checking all 4,694 saves. In a separate discovery task, two Opus submissions used temporary files against instructions. The [report](replication/#observed-results) separates functional results and compliance. The examples are public and the tools differed.
 
 [**Play Frostline**](https://alexxmedeiros401.github.io/Homebrewt-GameDev-Intelligence-Benchmark/frostline/) · [**Play Signal Yard**](https://alexxmedeiros401.github.io/Homebrewt-GameDev-Intelligence-Benchmark/yard/) · [**Try Relay Lab**](https://alexxmedeiros401.github.io/Homebrewt-GameDev-Intelligence-Benchmark/relay/) · [**Break the renderer**](https://alexxmedeiros401.github.io/Homebrewt-GameDev-Intelligence-Benchmark/frostline/optics/) · [**Harbor tasks**](harbor/) · [**Verification runs**](https://github.com/alexxmedeiros401/Homebrewt-GameDev-Intelligence-Benchmark/actions/workflows/verify.yml) · [**Homebrewt Benchmark Hub**](https://homebrewt.com/benchmarks)
 

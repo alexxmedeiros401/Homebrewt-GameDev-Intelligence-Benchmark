@@ -1,0 +1,113 @@
+{
+  "models": [
+    "astra",
+    "neon",
+    "opus"
+  ],
+  "witness": {
+    "gap": 16,
+    "level": 4,
+    "index": 429,
+    "state": {
+      "p": 11,
+      "c": 28,
+      "lights": 3
+    },
+    "prefix": "DDLDDRRULDLURULLLUU",
+    "before": "DLDD",
+    "paths": {
+      "astra": {
+        "slot": 25,
+        "route": "DLDRRRRUURRDULLDDLLLLD"
+      },
+      "neon": {
+        "slot": 12,
+        "route": "RDLLDD"
+      },
+      "opus": {
+        "slot": 12,
+        "route": "RDLLDD"
+      }
+    }
+  },
+  "byLevel": [
+    {
+      "count": 1419,
+      "totals": {
+        "launch": 17642,
+        "astra": 29490,
+        "neon": 29490,
+        "opus": 29490
+      },
+      "astraShorter": 0,
+      "otherShorter": 0,
+      "equal": 1419,
+      "maxGap": 0
+    },
+    {
+      "count": 571,
+      "totals": {
+        "launch": 5839,
+        "astra": 10739,
+        "neon": 10739,
+        "opus": 10739
+      },
+      "astraShorter": 0,
+      "otherShorter": 0,
+      "equal": 571,
+      "maxGap": 0
+    },
+    {
+      "count": 898,
+      "totals": {
+        "launch": 9122,
+        "astra": 13898,
+        "neon": 13898,
+        "opus": 13898
+      },
+      "astraShorter": 0,
+      "otherShorter": 0,
+      "equal": 898,
+      "maxGap": 0
+    },
+    {
+      "count": 873,
+      "totals": {
+        "launch": 11439,
+        "astra": 19553,
+        "neon": 14059,
+        "opus": 14059
+      },
+      "astraShorter": 94,
+      "otherShorter": 737,
+      "equal": 42,
+      "maxGap": 16
+    },
+    {
+      "count": 933,
+      "totals": {
+        "launch": 13003,
+        "astra": 18333,
+        "neon": 16423,
+        "opus": 16423
+      },
+      "astraShorter": 84,
+      "otherShorter": 755,
+      "equal": 94,
+      "maxGap": 6
+    }
+  ],
+  "combined": {
+    "count": 4694,
+    "totals": {
+      "launch": 57045,
+      "astra": 92013,
+      "neon": 84609,
+      "opus": 84609
+    },
+    "astraShorter": 178,
+    "otherShorter": 1492,
+    "equal": 3024,
+    "maxGap": 16
+  }
+}

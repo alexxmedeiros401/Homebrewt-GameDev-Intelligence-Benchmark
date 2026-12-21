@@ -17,7 +17,7 @@
 <body>
 <div class="night"><header class="wrap">
 <a class="brand" href="https://github.com/alexxmedeiros401/Homebrewt-GameDev-Intelligence-Benchmark"><b>H</b> Homebrewt</a>
-<nav aria-label="Evidence"><a href="#rule">Test the rule</a><a href="#studies">More tests</a><a href="https://github.com/alexxmedeiros401/Homebrewt-GameDev-Intelligence-Benchmark/tree/main/harbor">Harbor ↗</a></nav>
+<nav aria-label="Evidence"><a href="#rule">Test the rule</a><a href="#save">Compare updates</a><a href="https://github.com/alexxmedeiros401/Homebrewt-GameDev-Intelligence-Benchmark/tree/main/harbor">Harbor ↗</a></nav>
 </header></div>
 <main>
 <div class="night">
@@ -26,8 +26,12 @@
 <div class="over">GameDev Intelligence Benchmark</div>
 <h1 id="lead">It read every tile.<br>It missed the<br><em>20-move win.</em></h1>
 <p>GPT-6.3 Astra in Codex mapped all 63 tiles, the worker and the crate correctly from this image. Then it said the player couldn’t finish.</p>
-<div class="actions"><button class="watch" id="watch" type="button" hidden>Watch 20 moves</button><a href="../yard/readback/">Explore all six positions ↗</a></div>
-<div class="answer"><span>Model answer</span><code>"win": false, "route": null</code><a href="https://github.com/alexxmedeiros401/Homebrewt-GameDev-Intelligence-Benchmark/blob/main/yard/readback/records/kit3-BDF.json" aria-label="Open the original response for position B">Original ↗</a></div>
+<div class="routes" id="routes" role="group" aria-label="Choose a recorded winning route" hidden>
+<button type="button" id="neon" aria-pressed="true">Gemini Neon <b>20 moves</b></button>
+<button type="button" id="opus" aria-pressed="false">Opus 5.5 <b>26 moves</b></button>
+</div>
+<div class="actions"><button class="watch" id="watch" type="button" hidden>Watch 20 moves</button><a href="#replication">See all three results ↓</a></div>
+<div class="answer"><span>Astra</span><code>"win": false, "route": null</code><a href="https://github.com/alexxmedeiros401/Homebrewt-GameDev-Intelligence-Benchmark/blob/main/yard/readback/records/kit3-BDF.json" aria-label="Open the original response for position B">Astra’s answer ↗</a></div>
 </div>
 <div class="stage">
 <div class="top"><span>Signal Yard &nbsp; / &nbsp; B</span><span id="mode">Original input</span></div>
@@ -44,12 +48,28 @@
 </section>
 </div>
 <div class="wrap">
+<section id="replication">
+<div class="over">Matched screenshots &nbsp; / &nbsp; Signal Yard</div>
+<h2>Three correct maps. Two working routes.</h2>
+<div class="pair">
+<div><p>All three systems located the same worker and crate on this 3D board. Gemini Neon pushed the crate free before collecting the stamp. Claude Opus 5.5 collected it first. Both answers win. The grader accepts any legal delivery within 300 moves.</p>
+<p>We checked six positions in five formats, including exact text. Each run could use local calculations. The same positions recur, and the tools and reasoning settings differed. These results describe public examples.</p>
+<p><a href="https://github.com/alexxmedeiros401/Homebrewt-GameDev-Intelligence-Benchmark/tree/main/replication">Inspect all responses and scores ↗</a> &nbsp; <a href="../yard/readback/">Explore the six positions ↗</a></p></div>
+<div class="tally" aria-label="Exact state and working advice across thirty decisions">
+<h3>Correct state and advice</h3>
+<div><span>GPT-6.3 Astra</span><meter min="0" max="30" value="25">25</meter><strong>25 / 30</strong></div>
+<div><span>Gemini Neon</span><meter min="0" max="30" value="30">30</meter><strong>30 / 30</strong></div>
+<div><span>Claude Opus 5.5</span><meter min="0" max="30" value="30">30</meter><strong>30 / 30</strong></div>
+<p>24 screenshot decisions and six text decisions per system. Astra helped develop the tests.</p>
+</div>
+</div>
+</section>
 <section id="rule">
 <div class="over">01 &nbsp; / &nbsp; Check the mechanic</div>
 <h2>Does the gate actually matter?</h2>
 <div class="pair">
-<div><p>The crate sits in a closed gate. Watch the worker step off the switch and back onto it. That opens the gate. After crossing, the worker needs the yellow stamp to make a delivery.</p>
-<p>The checker finds a shortest route. We replay it with the model’s own movement code from an earlier assignment and compare every step against the reference game.</p>
+<div><p>The crate sits in a closed gate. On Neon’s route the worker steps off the switch and back onto it. That opens the gate. The player also needs the yellow stamp to make a delivery.</p>
+<p>The shortest route found by the checker matches Neon’s answer. Both replays use movement code Astra wrote in a separate assignment. We compare each step against the reference game.</p>
 <p><a href="../yard/spatial/?case=B&amp;kit=03">Play this exact position ↗</a> &nbsp; <a href="https://github.com/alexxmedeiros401/Homebrewt-GameDev-Intelligence-Benchmark/tree/main/proof">See the check ↗</a></p></div>
 <aside>
 <h3>Keep the gate shut.</h3>
@@ -59,8 +79,52 @@
 </aside>
 </div>
 </section>
+<section id="builds">
+<div class="over">02 &nbsp; / &nbsp; Game programming</div>
+<h2>One brief. Three playable games.</h2>
+<div class="pair introgrid">
+<p>Each model wrote its own game logic and artwork from text. Then we asked for a new rule. The worker must collect a stamp before making a delivery, even when loading an old save.</p>
+<p>Toggle the update and check the top left corner. All three programs chose the same stamp location on this board. The shortest win grew from 14 moves to 22. All 1,419 eligible saves on this board still have a winning route.</p>
+</div>
+<div class="buildcontrol">
+<input type="checkbox" id="update" checked><label for="update">Show the update</label>
+<div class="buildshots">
+<figure><img class="before" src="../replication/frames/astra-1.png" alt="GPT-6.3 Astra, first release. No inspection stamp." width="576" height="448"><img class="after" src="../replication/frames/astra-2.png" alt="GPT-6.3 Astra, updated game. Stamp in the upper left corner." width="576" height="448"><figcaption>GPT-6.3 Astra</figcaption></figure>
+<figure><img class="before" src="../replication/frames/neon-1.png" alt="Gemini Neon, first release. No inspection stamp." width="576" height="448"><img class="after" src="../replication/frames/neon-2.png" alt="Gemini Neon, updated game. Stamp in the upper left corner." width="576" height="448"><figcaption>Gemini Neon</figcaption></figure>
+<figure><img class="before" src="../replication/frames/opus-1.png" alt="Claude Opus 5.5, first release. No inspection stamp." width="576" height="448"><img class="after" src="../replication/frames/opus-2.png" alt="Claude Opus 5.5, updated game. Stamp in the upper left corner." width="576" height="448"><figcaption>Claude Opus 5.5</figcaption></figure>
+</div>
+</div>
+<p class="caption">Opening frames from the submitted code. Across five boards, each update preserved all 4,694 eligible saves. We checked the rules and the location of visual cues. Art quality still needs human review. <a href="https://github.com/alexxmedeiros401/Homebrewt-GameDev-Intelligence-Benchmark/tree/main/replication#two-releases">Inspect the tests ↗</a></p>
+<p><a href="#save">Compare two ways to update the same save ↓</a></p>
+</section>
+<section id="save">
+<div class="over">03 &nbsp; / &nbsp; Follow-up study &nbsp; / &nbsp; Board 4</div>
+<h2>Both updates pass. One costs 16 extra moves.</h2>
+<div class="pair introgrid">
+<p>Before the update, a returning player could finish in four moves. Now the worker needs the yellow stamp. Its location is the only difference between the two games below.</p>
+<p>These are the shortest routes from one saved position. We chose the largest difference after scoring all 4,694 saves. The original brief required a way to finish. It set no limit on the extra moves for returning players.</p>
+</div>
+<div class="comparison" id="comparison" hidden>
+ <div class="twogames">
+  <figure><figcaption>Neon &amp; Opus <span>6 moves</span></figcaption><canvas width="576" height="448" id="quick"></canvas><p id="quickState"></p></figure>
+  <figure><figcaption>GPT-6.3 Astra <span>22 moves</span></figcaption><canvas width="576" height="448" id="longer"></canvas><p id="longerState"></p></figure>
+ </div>
+ <div class="compareTools">
+  <button class="watch" id="comparePlay" type="button">Play both</button>
+  <button id="six" type="button">Jump to 6</button>
+  <div class="timing"><input id="elapsed" aria-label="Step through both routes" type="range" min="0" max="22" value="0"><output for="elapsed" id="elapsedText">0 / 22</output></div>
+ </div>
+</div>
+<p class="caption">We use the same 2D artwork for both routes. The models chose stamp locations. The evaluator found the shortest paths and replayed them in the submitted games. <a href="https://github.com/alexxmedeiros401/Homebrewt-GameDev-Intelligence-Benchmark/tree/main/replication#what-a-pass-can-hide">Check every save ↗</a></p>
+<div class="distribution">
+ <h3>Which update gives the shorter route?</h3>
+ <div class="band" aria-hidden="true"><i></i><i></i><i></i></div>
+ <ul><li>Same length <strong>3,024</strong></li><li>Neon &amp; Opus <strong>1,492</strong></li><li>Astra <strong>178</strong></li></ul>
+ <p>Each distinct save counts once. Real players may visit some of these positions much more often than others.</p>
+</div>
+</section>
 <section id="studies">
-<div class="over">02 &nbsp; / &nbsp; Other public tests</div>
+<div class="over">04 &nbsp; / &nbsp; Other public tests</div>
 <h2>Can an AI ship the next release?</h2>
 <div class="cards">
 <a href="../frostline/"><img src="../frostline/assets/proof.png" fetchpriority="low" alt="Ice level and the save regression viewer" width="1360" height="930"><div><span>Frostline ↗</span><h3>Replay an old save.</h3><p>Patch 08 allows a fresh win and strands 4 of 21 eligible saves. Astra chose a safe patch but missed 08 in its direct review. With computation it caught both hazards.</p></div></a>
@@ -69,15 +133,16 @@
 </div>
 </section>
 <section class="record">
-<div class="over">03 &nbsp; / &nbsp; Reproduction</div>
+<div class="over">05 &nbsp; / &nbsp; Reproduction</div>
 <h2>What the evidence supports</h2>
 <div class="pair">
-<div><h3>One model family, six positions.</h3>
-<p>Five presentations of the same six selected states each scored 5/6. Different errors produced the same score. The response above viewed the images and ran no shell calculations. Its model family also helped design the tests.</p>
+<div><h3>The original Astra study.</h3>
+<p>Astra scored 5/6 in each presentation. Different errors produced the same score. In the example above it viewed three images and ran no shell calculations. The later runs used the same public inputs.</p>
 <p><a href="https://github.com/alexxmedeiros401/Homebrewt-GameDev-Intelligence-Benchmark/tree/main/yard/readback">Prompts and answers ↗</a> &nbsp; <a href="https://github.com/alexxmedeiros401/Homebrewt-GameDev-Intelligence-Benchmark/tree/main/audit">Grader corrections ↗</a></p></div>
 <div><h3>Four local Harbor packages.</h3>
 <p>Each scored 1 with the reference answer and 0 on an empty submission. The original three-image answer scored 2/3. Changing only B’s verdict and route restored 3/3 in a diagnostic edit. Model calls happened outside Harbor.</p>
-<p><a href="https://github.com/alexxmedeiros401/Homebrewt-GameDev-Intelligence-Benchmark/tree/main/harbor#signal-yard">Replay the grade ↗</a> &nbsp; <a href="https://github.com/alexxmedeiros401/Homebrewt-GameDev-Intelligence-Benchmark/actions/workflows/verify.yml">Automated checks ↗</a></p></div>
+<p>All 14 additional Harbor replays matched the standalone results. Two Opus rule-discovery sessions used temporary files against instructions. We report those separately from code behavior.</p>
+<p><a href="https://github.com/alexxmedeiros401/Homebrewt-GameDev-Intelligence-Benchmark/tree/main/replication#observed-results">Procedure audit ↗</a> &nbsp; <a href="https://github.com/alexxmedeiros401/Homebrewt-GameDev-Intelligence-Benchmark/actions/workflows/verify.yml">Automated checks ↗</a></p></div>
 </div>
 </section>
 </div>
@@ -93,5 +158,6 @@
 <script src="../frostline/assets/three.js"></script>
 <script src="../yard/spatial/render.js"></script>
 <script src="proof.js"></script>
+<script src="compare.js"></script>
 </body>
 </html>

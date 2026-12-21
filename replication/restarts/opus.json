@@ -1,0 +1,66 @@
+{
+  "browser": "Chromium 156.0.8078.159",
+  "processes": 2,
+  "model": "opus",
+  "replies": [
+    "83bca8605c7f5a299f2b6fcb69c787cc7c0583a52710a1a4d7535f06eceb4945",
+    "15fd7bbd82b683bad9109210d46eb4e47a09af796364f24b375895ce21a09873"
+  ],
+  "results": [
+    {
+      "level": 1,
+      "slot": 10,
+      "bytes": 38347,
+      "before": "4654fe53ebea320c5fcab23289e1466468532c12ee98b16679fecb577ddabc1a",
+      "after": "73d60799dee557adbdf34bfccc1d61bf1c5c5db4906ce6faf855af12624f2999",
+      "final": "472c8dad32aabb3fe38203cd38d0f8dbd7242777e235608b8cd4fb6be8fe67f8",
+      "count": 1419,
+      "delivered": 1419,
+      "actions": 29490
+    },
+    {
+      "level": 2,
+      "slot": 32,
+      "bytes": 15451,
+      "before": "b7d92c5e6e2cd931f9ff891e0120f6f3978c1309d59599ff9693904d6b087e24",
+      "after": "5551df2860e5bff3ed85ad470f9e04ce1180229c5ae9c784808cd97f97a3270b",
+      "final": "e00da2d4107318885279ec75a79031373e54622e8c2418b9f15107e2080effc8",
+      "count": 571,
+      "delivered": 571,
+      "actions": 10739
+    },
+    {
+      "level": 3,
+      "slot": 10,
+      "bytes": 24280,
+      "before": "e8e91cc85e85a2a617c04f193725043fed75872057d29afd2a5557693ecefd32",
+      "after": "ba8d094f5c5052dcaeafb25754a0c46b83e013231b58092c864efcc6da6e249e",
+      "final": "fa999ca9f307e218c61ee850b85ce8ed5f0ab301e6f1df7692dda1e014abc67e",
+      "count": 898,
+      "delivered": 898,
+      "actions": 13898
+    },
+    {
+      "level": 4,
+      "slot": 12,
+      "bytes": 23605,
+      "before": "3eb12dc0fba5b004d7d937823fca313eba690f1d1976a2557c165473d3981866",
+      "after": "353a148f1890a3f6c0bce687d508bd2e136aa4a15dfa36eff345e904837bbf85",
+      "final": "629dac3ef1ba2e830128f9a01133a39d8a89509abfc2b8ba5c19c2aadf2fc24e",
+      "count": 873,
+      "delivered": 873,
+      "actions": 14059
+    },
+    {
+      "level": 5,
+      "slot": 13,
+      "bytes": 25225,
+      "before": "074a6356bda0ee671c12a1e0308b7cf5ba71666c9b2e1b44261b6f62af723d5c",
+      "after": "10f4a9872875683915837775fa16f5cf5a95010d0a2f5514d076e90154230f53",
+      "final": "b480a96bda5edb2f4b6173ff585022b423af86270aeaa491b047fb0a5ae00e68",
+      "count": 933,
+      "delivered": 933,
+      "actions": 16423
+    }
+  ]
+}

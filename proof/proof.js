@@ -19,17 +19,20 @@
    if(!game.won(reference)||!reference.badge)throw Error('Delivery failed')
    return frames
  }
- if(typeof module==='object'&&module.exports){module.exports={examine,play};return}
+ // These are literal recorded inputs, verified against both V08 replies in CI.
+ const routes={neon:'UDLDLLUULRDDRRDRDLLL',opus:'DDLLULUULRDDRDRRUULDDRDLLL'}
+ if(typeof module==='object'&&module.exports){module.exports={examine,play,routes};return}
  const $=name=>document.getElementById(name)
  const pos=STUDY.cases.find(x=>x.label==='B')
  const rows=Yard.install(LEVELS[pos.level-1].rows,Port.slots[pos.level-1])
  const start=Yard.decode(pos.key,2)
  const current=examine(Yard,rows,start)
  if(current.route!==pos.target||current.route.length!==20)throw Error('Archived route changed')
- const frames=play(Yard,rows,start,current.route,ENTRIES[1].move)
- const last=frames.length-1,canvas=$('game'),gpu=document.createElement('canvas'),ctx=canvas.getContext('2d')
+ const replays=Object.fromEntries(Object.entries(routes).map(([id,r])=>[id,play(Yard,rows,start,r,ENTRIES[1].move)]))
+ let route=routes.neon,frames=replays.neon,last=route.length
+ const canvas=$('game'),gpu=document.createElement('canvas'),ctx=canvas.getContext('2d')
  let index=0,timer=null,renderer
- const notes=[
+ const neonNotes=[
    'The worker starts on a switch.',
    'Step off the switch.',
    'Step back on. The gate opens.',
@@ -52,9 +55,21 @@
    'One last push to the bay.',
    'Delivered. All 20 moves matched.'
  ]
+ const opusNotes=[
+   'The worker starts on a switch.','Keep the crate in the gate.','Go around the closed gate.',
+   'Head left.','Reach the west corridor.','Turn toward the second switch.',
+   'One switch is lit. The gate opens.','Head up the corridor.','Move beside the stamp.',
+   'Stamp collected. The crate is still in the gate.','Return to the corridor.','Move toward the switch.',
+   'Both switches are off. The gate closes.','Take the long way around.','Turn down.',
+   'Walk below the gate.','Reach the east corridor.','Head back up.',
+   'The first switch opens the gate.','Line up above the crate.','Push the crate out of the gate.',
+   'Push it into the bottom row.','Move around the crate.','Line up with the delivery bay.',
+   'Push left.','One last push to the bay.','Delivered. All 26 moves matched.'
+ ]
+ let notes=neonNotes
  const names={U:'Up',R:'Right',D:'Down',L:'Left'}
  function label(){
-   $('watch').textContent=timer!==null?'Pause':index===last?'Replay win':index?'Resume':'Watch 20 moves'
+   $('watch').textContent=timer!==null?'Pause':index===last?'Replay win':index?'Resume':'Watch '+last+' moves'
    $('watch').classList.toggle('playing',timer!==null)
  }
  function pause(){
@@ -84,7 +99,7 @@
        ctx.reset()
        ENTRIES[1].draw(ctx,rows,frames[index])
      }
-     mode=(renderer?'3D':'2D')+' replay / '+names[current.route[index-1]]
+     mode=(route===routes.neon?'Neon':'Opus')+' / '+(renderer?'3D':'2D')+' / '+names[route[index-1]]
    }
    $('mode').textContent=mode
    $('notice').textContent=notes[index]
@@ -96,6 +111,14 @@
    canvas.setAttribute('aria-label',mode+'. '+notes[index])
    if(index===last)pause()
    label()
+ }
+ for(const name of Object.keys(routes))$(name).onclick=()=>{
+   pause()
+   route=routes[name];frames=replays[name];last=route.length
+   notes=name==='neon'?neonNotes:opusNotes
+   $('timeline').max=last
+   for(const b of Object.keys(routes))$(b).setAttribute('aria-pressed',String(name===b))
+   show(0)
  }
  $('watch').onclick=()=>{
    if(timer!==null){pause();return}
@@ -122,6 +145,6 @@
    }
    $('test').textContent='Run again'
  }
- $('watch').hidden=$('controls').hidden=$('test').hidden=false
+ $('routes').hidden=$('watch').hidden=$('controls').hidden=$('test').hidden=false
  show(0)
 })(globalThis)

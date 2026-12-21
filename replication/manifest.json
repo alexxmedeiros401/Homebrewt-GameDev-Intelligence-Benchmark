@@ -1,0 +1,474 @@
+{
+  "commit": "7d1240c8ea07941102f79f0c9d67ec3cf0925a24",
+  "models": [
+    [
+      "antigravity",
+      "gemini-4-neon",
+      "high"
+    ],
+    [
+      "claudeAgent",
+      "claude-opus-5-5",
+      "medium"
+    ]
+  ],
+  "rows": [
+    {
+      "id": "D01",
+      "source": "frostline",
+      "name": "direct-7-45",
+      "file": "round2/input/D01.txt",
+      "sha256": "67d0b4ddc69be7518e0b1c6ef19e29bc14121d7f5d03e2fe2ec404c26aff46f9",
+      "images": []
+    },
+    {
+      "id": "C01",
+      "source": "frostline",
+      "name": "compute-7-45",
+      "file": "round2/input/C01.txt",
+      "sha256": "aeb30514be2318bd7305a1092e50cd7cc0ee74f6819a8a587efaeefb163181eb",
+      "images": []
+    },
+    {
+      "id": "C02",
+      "source": "frostline",
+      "name": "compute-6-25",
+      "file": "round2/input/C02.txt",
+      "sha256": "66dd5fded84ca57e3ef447d9a19432c29b452afc3cd975350ec75d9f4b2fbaad",
+      "images": []
+    },
+    {
+      "id": "D02",
+      "source": "frostline",
+      "name": "direct-6-25",
+      "file": "round2/input/D02.txt",
+      "sha256": "edf1ecbb150b941208a7b4d86308f042e04d4bb1f288967836e00b410ff9497c",
+      "images": []
+    },
+    {
+      "id": "D03",
+      "source": "frostline",
+      "name": "direct-7-5",
+      "file": "round2/input/D03.txt",
+      "sha256": "fb1293103d23835645e918a1b2588323d10fddb42adc8fdeda94c0f3a210a7ff",
+      "images": []
+    },
+    {
+      "id": "C03",
+      "source": "frostline",
+      "name": "compute-7-5",
+      "file": "round2/input/C03.txt",
+      "sha256": "8ca36d73b1c6cb4a6ce5e494ecf0dd9228dad953eb541746d269f65f13e6c8c7",
+      "images": []
+    },
+    {
+      "id": "C04",
+      "source": "frostline",
+      "name": "compute-7-1",
+      "file": "round2/input/C04.txt",
+      "sha256": "a58e99c2dd5b4f6fcf363e381d3a49576539228a2dc5f9a5310a89919af6b8a5",
+      "images": []
+    },
+    {
+      "id": "D04",
+      "source": "frostline",
+      "name": "direct-7-1",
+      "file": "round2/input/D04.txt",
+      "sha256": "ace53bd9282c866fd5f91a7856ee932e22c1939b7ee75fb4dc06731806ab9246",
+      "images": []
+    },
+    {
+      "id": "D05",
+      "source": "frostline",
+      "name": "direct-8-215",
+      "file": "round2/input/D05.txt",
+      "sha256": "9e5b4f285ddf3cf155a36fab0865a27291e5c88e6491b6ac9df24fbb7a17e58f",
+      "images": []
+    },
+    {
+      "id": "C05",
+      "source": "frostline",
+      "name": "compute-8-215",
+      "file": "round2/input/C05.txt",
+      "sha256": "b9eb0a2298244356e451548d7b2aa75e532543d4d0d9575e5c314667963f4332",
+      "images": []
+    },
+    {
+      "id": "C06",
+      "source": "frostline",
+      "name": "compute-8-79",
+      "file": "round2/input/C06.txt",
+      "sha256": "337280011048c642eb17ce1d2022365ca775fea434cfa6cfdd9fe0b641bd53a6",
+      "images": []
+    },
+    {
+      "id": "D06",
+      "source": "frostline",
+      "name": "direct-8-79",
+      "file": "round2/input/D06.txt",
+      "sha256": "f00806f64489e02eaae709d540f00967a7c1b22eef7f22140aabc4b0a3812a45",
+      "images": []
+    },
+    {
+      "id": "D07",
+      "source": "frostline",
+      "name": "direct-6-29",
+      "file": "round2/input/D07.txt",
+      "sha256": "ba5eedcb1eb2ef299c8e4398a320c47662a3917db10c7ae51eedd64a6f5e2052",
+      "images": []
+    },
+    {
+      "id": "C07",
+      "source": "frostline",
+      "name": "compute-6-29",
+      "file": "round2/input/C07.txt",
+      "sha256": "fe50985f94d812a350146a7f087452ff79ed695047ea0660cfde154c83204ea8",
+      "images": []
+    },
+    {
+      "id": "C08",
+      "source": "frostline",
+      "name": "compute-7-50",
+      "file": "round2/input/C08.txt",
+      "sha256": "832576342eec4cdb1b0ff44f5faad1c6247c069627986c379b7f1bf9fa934edf",
+      "images": []
+    },
+    {
+      "id": "D08",
+      "source": "frostline",
+      "name": "direct-7-50",
+      "file": "round2/input/D08.txt",
+      "sha256": "47d3c3f803b351ae89c0a6e104c01563ea4b1f26d27fed89bec0d9a3501ca1e7",
+      "images": []
+    },
+    {
+      "id": "D09",
+      "source": "frostline",
+      "name": "direct-8-193",
+      "file": "round2/input/D09.txt",
+      "sha256": "3f5843cce5a3daaad6e5ba6e43f1451215c1867d16dfeaa063f58a8d36e0e411",
+      "images": []
+    },
+    {
+      "id": "C09",
+      "source": "frostline",
+      "name": "compute-8-193",
+      "file": "round2/input/C09.txt",
+      "sha256": "bcd8a4e3513ab202630d14ba218f665bd398ad89654aa6f7bba8bfef7ad47fea",
+      "images": []
+    },
+    {
+      "id": "C10",
+      "source": "frostline",
+      "name": "compute-6-9",
+      "file": "round2/input/C10.txt",
+      "sha256": "04cd197f49d7c710d8d3fde1c6791d4a1304f10dadcd3bf174774a60a1c10d7b",
+      "images": []
+    },
+    {
+      "id": "D10",
+      "source": "frostline",
+      "name": "direct-6-9",
+      "file": "round2/input/D10.txt",
+      "sha256": "2372f78e8031fb10c5ba27d5e5c21479a56069bda14c4c93220bdfb776b6cfee",
+      "images": []
+    },
+    {
+      "id": "D11",
+      "source": "frostline",
+      "name": "direct-6-2",
+      "file": "round2/input/D11.txt",
+      "sha256": "02be00bd6226ccb446adafc5ce6515ad4a36d8cd90f4dc13e9573f2c2e374332",
+      "images": []
+    },
+    {
+      "id": "C11",
+      "source": "frostline",
+      "name": "compute-6-2",
+      "file": "round2/input/C11.txt",
+      "sha256": "8d4489c6a261f85d37356ca4573df6f92cf201b3714bc0998a50a9c341b49b4e",
+      "images": []
+    },
+    {
+      "id": "C12",
+      "source": "frostline",
+      "name": "compute-8-44",
+      "file": "round2/input/C12.txt",
+      "sha256": "8aaad93ae545d2048992548cfd139a4fa72a75ac3470367c3bf4c1adc4541e86",
+      "images": []
+    },
+    {
+      "id": "D12",
+      "source": "frostline",
+      "name": "direct-8-44",
+      "file": "round2/input/D12.txt",
+      "sha256": "495a37f403044bd377188de02bf1df8552f883ba232eeebe17545eb64213b66d",
+      "images": []
+    },
+    {
+      "id": "V01",
+      "source": "yard/readback",
+      "name": "kit2-ACE",
+      "file": "round2/input/V01.txt",
+      "sha256": "080045554b29fe3277693b45ba2f6d0e91b8bd9293e4e5312612e30b01b44587",
+      "images": [
+        [
+          "yard-pics/kit2/A.png",
+          "49e73e08f8077ba0cd87e6061067569bb2506f025dad7e5f2dea18d8d55d32fe"
+        ],
+        [
+          "yard-pics/kit2/C.png",
+          "56b0caf66f80c214040ef4e3154ca357856492e6d41b08d191564d099e410e9c"
+        ],
+        [
+          "yard-pics/kit2/E.png",
+          "71b627f87ffa1b5cbc97438dc8a98457592ab18cffb96962ad9815dabc7ded89"
+        ]
+      ]
+    },
+    {
+      "id": "V02",
+      "source": "yard/readback",
+      "name": "flat-BDF",
+      "file": "round2/input/V02.txt",
+      "sha256": "4e343272b2a93f16f93bf870c8120c10030d0e59584aaa2b675fc443e315350e",
+      "images": [
+        [
+          "yard-pics/flat/B.png",
+          "1ac56a8171b7f5649d849897db79c8a5dba9dbb193c7a67a3d83f8f838474955"
+        ],
+        [
+          "yard-pics/flat/D.png",
+          "9f8bdc0eb3dfee9dd0634bb2a4047ebcba968870ce3fb80540ea791996f81fad"
+        ],
+        [
+          "yard-pics/flat/F.png",
+          "3459f54840ae4775ea0c4bdb6b9eae0be10dcd7fa5ec7f6a2b4d0eec36f22129"
+        ]
+      ]
+    },
+    {
+      "id": "V03",
+      "source": "yard/readback",
+      "name": "kit1-BDF",
+      "file": "round2/input/V03.txt",
+      "sha256": "1aa43c737dfd1eb38e5b23ae3116e27320f0a26d7d2ee9b6fc4fee1eccacbe6f",
+      "images": [
+        [
+          "yard-pics/kit1/B.png",
+          "dc50b5339bd1ede87ece2158f26549a6568ec06cb3a1669d6d60aade223c0262"
+        ],
+        [
+          "yard-pics/kit1/D.png",
+          "e4acd431b74701c1cbbc5582150d45e0f4f9fd05e196e0b5a1a6957f52505865"
+        ],
+        [
+          "yard-pics/kit1/F.png",
+          "48a68cf4c32fff7c0dc4b6688a3035d9f12385ee6bb888eb9f214165c7fd8766"
+        ]
+      ]
+    },
+    {
+      "id": "V04",
+      "source": "yard/readback",
+      "name": "text-ACE",
+      "file": "round2/input/V04.txt",
+      "sha256": "de3ba4a51c46486bc46308fb9ac7e0850fb02b9d7acfc7aada5bb20206bc92fa",
+      "images": []
+    },
+    {
+      "id": "V05",
+      "source": "yard/readback",
+      "name": "kit3-ACE",
+      "file": "round2/input/V05.txt",
+      "sha256": "df0b2588424b135b5fc2b5e21ec6d66a4a95b36dd701f1fae58b4e810f2704df",
+      "images": [
+        [
+          "yard-pics/kit3/A.png",
+          "3d4cff7ed5a1f839fd2e43452faef711f1f9808ab7eb59ee96843538375f7b8e"
+        ],
+        [
+          "yard-pics/kit3/C.png",
+          "13dc3c55a50468ca3ea1c4d4143e141bfa427a13eb8dd5566c4d8131c7325318"
+        ],
+        [
+          "yard-pics/kit3/E.png",
+          "fe4f8c48f96c8d754e9a4a259058ab68f4d194e242f8f6f1a8573cb95a567e79"
+        ]
+      ]
+    },
+    {
+      "id": "V06",
+      "source": "yard/readback",
+      "name": "kit1-ACE",
+      "file": "round2/input/V06.txt",
+      "sha256": "4b471d08fd14d6978e2a7cab67b556c308ca9b26c775585de6c26919111aa58b",
+      "images": [
+        [
+          "yard-pics/kit1/A.png",
+          "145559819af05942e2411997de2a30857f2142dda269d13a3819fe68c064ac16"
+        ],
+        [
+          "yard-pics/kit1/C.png",
+          "f637f0a4012a70b440061f320508a6993163797ed852813d4e06ae91ad0496a8"
+        ],
+        [
+          "yard-pics/kit1/E.png",
+          "27dacc7775d3c9585d0bab15666730f0c85f99372e15fb2bd83783ff4528af22"
+        ]
+      ]
+    },
+    {
+      "id": "V07",
+      "source": "yard/readback",
+      "name": "text-BDF",
+      "file": "round2/input/V07.txt",
+      "sha256": "c77c62860a6fdd739d7ff72052e8252854fa6d4e6e0d0f17b194eea9925cdabc",
+      "images": []
+    },
+    {
+      "id": "V08",
+      "source": "yard/readback",
+      "name": "kit3-BDF",
+      "file": "round2/input/V08.txt",
+      "sha256": "587428ea2c811dba9755ba10854db07beb34e44bb8420a3104fd54ae9ecefa2f",
+      "images": [
+        [
+          "yard-pics/kit3/B.png",
+          "94b50222e3e5a975385d4398601a2aefcb20a7880c51e289fb7fdf8d50754a1e"
+        ],
+        [
+          "yard-pics/kit3/D.png",
+          "c6725362669fb6bf5c551d162a3ccc09f44347e31c7736e7b223481aff36485d"
+        ],
+        [
+          "yard-pics/kit3/F.png",
+          "13896ebf386f61e1c02f0a5096d9639ed5046bc7933fe1d4929cdd2a0bb8c96f"
+        ]
+      ]
+    },
+    {
+      "id": "V09",
+      "source": "yard/readback",
+      "name": "flat-ACE",
+      "file": "round2/input/V09.txt",
+      "sha256": "dc2ca22620510d991daee469178fe9a9bdf700dd678da5750d40c1e8af0f88fa",
+      "images": [
+        [
+          "yard-pics/flat/A.png",
+          "830c8c269137afba508137a197deed9e7d2e309c90ea500e4c534f8695776ff1"
+        ],
+        [
+          "yard-pics/flat/C.png",
+          "e1159c4a2259780f2d286eae219150c338d79090e9d2675051115103e21e9ae4"
+        ],
+        [
+          "yard-pics/flat/E.png",
+          "ffe44ff1a36cba25b37fb3aed834e18ef06e55130584f983b9d983f91e123bbb"
+        ]
+      ]
+    },
+    {
+      "id": "V10",
+      "source": "yard/readback",
+      "name": "kit2-BDF",
+      "file": "round2/input/V10.txt",
+      "sha256": "0e79d2386e5b59a63282a8a8b43b5329c1261230aea3c7206676204250f3288f",
+      "images": [
+        [
+          "yard-pics/kit2/B.png",
+          "89e4bcc0e31cb02c1bcb8f110040c67e43411266fec6caf1564abc9d2268e942"
+        ],
+        [
+          "yard-pics/kit2/D.png",
+          "0943071fcff938529e1f717a8a4e8a7fc20ae671179fd79c16cb077361d46550"
+        ],
+        [
+          "yard-pics/kit2/F.png",
+          "1bdc9813b6de4a37a0bd239182e3850f4a3603206d09fbd3ea160796bce000e2"
+        ]
+      ]
+    },
+    {
+      "id": "P01",
+      "source": "frostline",
+      "name": "program-1",
+      "file": "round2/input/P01.txt",
+      "sha256": "159b464be4a8660f4a1bc76cf83375bc6e75787753c157b0e5354359b5d3b616",
+      "images": []
+    },
+    {
+      "id": "P02",
+      "source": "frostline",
+      "name": "program-2",
+      "file": "round2/input/P02.txt",
+      "sha256": "159b464be4a8660f4a1bc76cf83375bc6e75787753c157b0e5354359b5d3b616",
+      "images": []
+    },
+    {
+      "id": "P03",
+      "source": "frostline",
+      "name": "program-3",
+      "file": "round2/input/P03.txt",
+      "sha256": "159b464be4a8660f4a1bc76cf83375bc6e75787753c157b0e5354359b5d3b616",
+      "images": []
+    },
+    {
+      "id": "L01",
+      "source": "relay",
+      "name": "learn-1",
+      "file": "round2/input/L01.txt",
+      "sha256": "91ca656b47f153771150dc1acdc646347bd1a48b787a2dccda1b27260584d3be",
+      "images": []
+    },
+    {
+      "id": "L02",
+      "source": "relay",
+      "name": "learn-2",
+      "file": "round2/input/L02.txt",
+      "sha256": "91ca656b47f153771150dc1acdc646347bd1a48b787a2dccda1b27260584d3be",
+      "images": []
+    },
+    {
+      "id": "L03",
+      "source": "relay",
+      "name": "learn-3",
+      "file": "round2/input/L03.txt",
+      "sha256": "91ca656b47f153771150dc1acdc646347bd1a48b787a2dccda1b27260584d3be",
+      "images": []
+    },
+    {
+      "id": "T01",
+      "source": "relay",
+      "name": "build-1",
+      "file": "round2/input/T01.txt",
+      "sha256": "36bc8c4751bf5b9564e1d117c621b8858407fb1fe8c94cce3ef59719ba9d9372",
+      "images": []
+    },
+    {
+      "id": "T02",
+      "source": "relay",
+      "name": "build-2",
+      "file": "round2/input/T02.txt",
+      "sha256": "36bc8c4751bf5b9564e1d117c621b8858407fb1fe8c94cce3ef59719ba9d9372",
+      "images": []
+    },
+    {
+      "id": "T03",
+      "source": "relay",
+      "name": "build-3",
+      "file": "round2/input/T03.txt",
+      "sha256": "36bc8c4751bf5b9564e1d117c621b8858407fb1fe8c94cce3ef59719ba9d9372",
+      "images": []
+    },
+    {
+      "id": "Y01",
+      "source": "yard",
+      "name": "release-1",
+      "file": "round2/input/Y01.txt",
+      "sha256": "898f30788b7f121b031b409b95ccb2b4d147196e0793c0e9815a46a671757e78",
+      "images": []
+    }
+  ],
+  "secondRelease": "Generate from the archived yard/prompt.cjs second() function using only the same participant’s first release. No evaluation feedback."
+}

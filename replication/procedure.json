@@ -1,0 +1,61 @@
+{
+  "scope": "Post-collection review of observable participant tool events for the 90 new responses. Inference was outside Harbor. This is not an attestation of isolation.",
+  "observations": {
+    "opus": {
+      "responses": 45,
+      "promptReads": 45,
+      "nativeImageViews": 24,
+      "commands": 53,
+      "failedCommands": 3,
+      "protocolDeviations": [
+        "L02",
+        "L03"
+      ]
+    },
+    "neon": {
+      "responses": 45,
+      "promptReads": 45,
+      "nativeImageViews": 24,
+      "commands": 165,
+      "failedCommands": 37,
+      "protocolDeviations": []
+    }
+  },
+  "exceptions": [
+    {
+      "configuration": "opus",
+      "packet": "L02",
+      "linkedBuilder": "T02",
+      "rule": "Inline work only. No development files.",
+      "observed": "Created a temporary solution file and read it back in a local test.",
+      "disposition": "Retain raw and functional results. Exclude the pair from the inline-only subset."
+    },
+    {
+      "configuration": "opus",
+      "packet": "L03",
+      "linkedBuilder": "T03",
+      "rule": "Inline work only. No development files.",
+      "observed": "Wrote an intermediate decision tree, local solution and local test, then read them back.",
+      "disposition": "Retain raw and functional results. Exclude the pair from the inline-only subset."
+    }
+  ],
+  "otherEvents": [
+    {
+      "configuration": "neon",
+      "packet": "T03",
+      "observed": "One status query on a running computation, in addition to five command executions.",
+      "disposition": "No new computation counted. Also report the sensitivity of excluding this pair."
+    },
+    {
+      "configuration": "neon",
+      "packet": "P01",
+      "observed": "One background notification."
+    },
+    {
+      "configuration": "neon",
+      "packet": "T01",
+      "observed": "One background notification."
+    }
+  ],
+  "scopeNotes": "The designated task file was the delivery mechanism. Explicitly allowed image reads, shell pipes and empty redirection to the null device produced no persistent work files. Failed commands count. No corrections, retries or model substitutions were used to erase any deviation."
+}

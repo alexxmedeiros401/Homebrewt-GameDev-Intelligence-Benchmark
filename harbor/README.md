@@ -2,6 +2,8 @@
 
 These runnable packages demonstrate local execution with separated grading. The entire repository is public. No entry in this directory is eligible for a private test.
 
+**Additional replays.** We ran [14 more local trials](../replication/harbor-runs.json) on the unchanged tasks below using Gemini Neon and Claude Opus 5.5 responses. All 14 submitted files matched the standalone checks byte for byte. See [reproduction steps and the procedure audit](../replication/) for the two Opus discovery sessions that used work files during development. The original studies and controls follow.
+
 | Task | What the verifier checks | Oracle | Empty | Reviewed submissions |
 |---|---|---:|---:|---|
 | [Signal Yard](tasks/yard-readback/) | Recover three 3D game states, decide if each can finish and supply a route | 1 | 0 | [Original answer scored 2/3](yard-validation.json) |

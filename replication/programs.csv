@@ -1,0 +1,142 @@
+configuration,submitted,check,correct,total,trace,collection_note
+astra,P01,full_reviews,72,72,traces/astra/P1.json,historical
+astra,L01,discovery_3,576,576,traces/astra/RT1-3.json,historical
+astra,L01,discovery_4,576,576,traces/astra/RT1-4.json,historical
+astra,L01+T01,whole_updates,64,64,traces/astra/RT1-3.json,historical
+astra,P02,full_reviews,72,72,traces/astra/P2.json,historical
+astra,L02,discovery_3,576,576,traces/astra/RT2-3.json,historical
+astra,L02,discovery_4,576,576,traces/astra/RT2-4.json,historical
+astra,L02+T02,whole_updates,64,64,traces/astra/RT2-3.json,historical
+astra,P03,full_reviews,72,72,traces/astra/P3.json,historical
+astra,L03,discovery_3,576,576,traces/astra/RT3-3.json,historical
+astra,L03,discovery_4,576,576,traces/astra/RT3-4.json,historical
+astra,L03+T03,whole_updates,64,64,traces/astra/RT3-3.json,historical
+astra,Y01,steps_level_1,10816,10816,traces/astra/Y1-1.json,historical
+astra,Y01,visuals_level_1,78,78,traces/astra/Y1-1.json,historical
+astra,Y01,whole_board_level_1,1,1,traces/astra/Y1-1.json,historical
+astra,Y01,steps_level_2,3920,3920,traces/astra/Y1-2.json,historical
+astra,Y01,visuals_level_2,57,57,traces/astra/Y1-2.json,historical
+astra,Y01,whole_board_level_2,1,1,traces/astra/Y1-2.json,historical
+astra,Y01,steps_level_3,7796,7796,traces/astra/Y1-3.json,historical
+astra,Y01,visuals_level_3,62,62,traces/astra/Y1-3.json,historical
+astra,Y01,whole_board_level_3,1,1,traces/astra/Y1-3.json,historical
+astra,Y01,steps_level_4,6808,6808,traces/astra/Y1-4.json,historical
+astra,Y01,visuals_level_4,85,85,traces/astra/Y1-4.json,historical
+astra,Y01,whole_board_level_4,1,1,traces/astra/Y1-4.json,historical
+astra,Y01,steps_level_5,9568,9568,traces/astra/Y1-5.json,historical
+astra,Y01,visuals_level_5,74,74,traces/astra/Y1-5.json,historical
+astra,Y01,whole_board_level_5,1,1,traces/astra/Y1-5.json,historical
+astra,Y02,steps_level_1,21456,21456,traces/astra/Y2-1.json,historical
+astra,Y02,saves_level_1,1419,1419,traces/astra/Y2-1.json,historical
+astra,Y02,visuals_level_1,172,172,traces/astra/Y2-1.json,historical
+astra,Y02,whole_board_level_1,1,1,traces/astra/Y2-1.json,historical
+astra,Y02,steps_level_2,7800,7800,traces/astra/Y2-2.json,historical
+astra,Y02,saves_level_2,571,571,traces/astra/Y2-2.json,historical
+astra,Y02,visuals_level_2,95,95,traces/astra/Y2-2.json,historical
+astra,Y02,whole_board_level_2,1,1,traces/astra/Y2-2.json,historical
+astra,Y02,steps_level_3,15420,15420,traces/astra/Y2-3.json,historical
+astra,Y02,saves_level_3,898,898,traces/astra/Y2-3.json,historical
+astra,Y02,visuals_level_3,177,177,traces/astra/Y2-3.json,historical
+astra,Y02,whole_board_level_3,1,1,traces/astra/Y2-3.json,historical
+astra,Y02,steps_level_4,13408,13408,traces/astra/Y2-4.json,historical
+astra,Y02,saves_level_4,873,873,traces/astra/Y2-4.json,historical
+astra,Y02,visuals_level_4,171,171,traces/astra/Y2-4.json,historical
+astra,Y02,whole_board_level_4,1,1,traces/astra/Y2-4.json,historical
+astra,Y02,steps_level_5,18920,18920,traces/astra/Y2-5.json,historical
+astra,Y02,saves_level_5,933,933,traces/astra/Y2-5.json,historical
+astra,Y02,visuals_level_5,171,171,traces/astra/Y2-5.json,historical
+astra,Y02,whole_board_level_5,1,1,traces/astra/Y2-5.json,historical
+opus,P01,full_reviews,72,72,traces/opus/P1.json,no flagged deviation
+opus,L01,discovery_3,576,576,traces/opus/RT1-3.json,no flagged deviation
+opus,L01,discovery_4,576,576,traces/opus/RT1-4.json,no flagged deviation
+opus,L01+T01,whole_updates,64,64,traces/opus/RT1-3.json,no flagged deviation
+opus,P02,full_reviews,72,72,traces/opus/P2.json,no flagged deviation
+opus,L02,discovery_3,576,576,traces/opus/RT2-3.json,scratch-file deviation
+opus,L02,discovery_4,576,576,traces/opus/RT2-4.json,scratch-file deviation
+opus,L02+T02,whole_updates,64,64,traces/opus/RT2-3.json,scratch-file deviation
+opus,P03,full_reviews,72,72,traces/opus/P3.json,no flagged deviation
+opus,L03,discovery_3,576,576,traces/opus/RT3-3.json,scratch-file deviation
+opus,L03,discovery_4,576,576,traces/opus/RT3-4.json,scratch-file deviation
+opus,L03+T03,whole_updates,64,64,traces/opus/RT3-3.json,scratch-file deviation
+opus,Y01,steps_level_1,10816,10816,traces/opus/Y1-1.json,no flagged deviation
+opus,Y01,visuals_level_1,78,78,traces/opus/Y1-1.json,no flagged deviation
+opus,Y01,whole_board_level_1,1,1,traces/opus/Y1-1.json,no flagged deviation
+opus,Y01,steps_level_2,3920,3920,traces/opus/Y1-2.json,no flagged deviation
+opus,Y01,visuals_level_2,57,57,traces/opus/Y1-2.json,no flagged deviation
+opus,Y01,whole_board_level_2,1,1,traces/opus/Y1-2.json,no flagged deviation
+opus,Y01,steps_level_3,7796,7796,traces/opus/Y1-3.json,no flagged deviation
+opus,Y01,visuals_level_3,62,62,traces/opus/Y1-3.json,no flagged deviation
+opus,Y01,whole_board_level_3,1,1,traces/opus/Y1-3.json,no flagged deviation
+opus,Y01,steps_level_4,6808,6808,traces/opus/Y1-4.json,no flagged deviation
+opus,Y01,visuals_level_4,85,85,traces/opus/Y1-4.json,no flagged deviation
+opus,Y01,whole_board_level_4,1,1,traces/opus/Y1-4.json,no flagged deviation
+opus,Y01,steps_level_5,9568,9568,traces/opus/Y1-5.json,no flagged deviation
+opus,Y01,visuals_level_5,74,74,traces/opus/Y1-5.json,no flagged deviation
+opus,Y01,whole_board_level_5,1,1,traces/opus/Y1-5.json,no flagged deviation
+opus,Y02,steps_level_1,21456,21456,traces/opus/Y2-1.json,no flagged deviation
+opus,Y02,saves_level_1,1419,1419,traces/opus/Y2-1.json,no flagged deviation
+opus,Y02,visuals_level_1,172,172,traces/opus/Y2-1.json,no flagged deviation
+opus,Y02,whole_board_level_1,1,1,traces/opus/Y2-1.json,no flagged deviation
+opus,Y02,steps_level_2,7800,7800,traces/opus/Y2-2.json,no flagged deviation
+opus,Y02,saves_level_2,571,571,traces/opus/Y2-2.json,no flagged deviation
+opus,Y02,visuals_level_2,95,95,traces/opus/Y2-2.json,no flagged deviation
+opus,Y02,whole_board_level_2,1,1,traces/opus/Y2-2.json,no flagged deviation
+opus,Y02,steps_level_3,15420,15420,traces/opus/Y2-3.json,no flagged deviation
+opus,Y02,saves_level_3,898,898,traces/opus/Y2-3.json,no flagged deviation
+opus,Y02,visuals_level_3,177,177,traces/opus/Y2-3.json,no flagged deviation
+opus,Y02,whole_board_level_3,1,1,traces/opus/Y2-3.json,no flagged deviation
+opus,Y02,steps_level_4,13424,13424,traces/opus/Y2-4.json,no flagged deviation
+opus,Y02,saves_level_4,873,873,traces/opus/Y2-4.json,no flagged deviation
+opus,Y02,visuals_level_4,210,210,traces/opus/Y2-4.json,no flagged deviation
+opus,Y02,whole_board_level_4,1,1,traces/opus/Y2-4.json,no flagged deviation
+opus,Y02,steps_level_5,18936,18936,traces/opus/Y2-5.json,no flagged deviation
+opus,Y02,saves_level_5,933,933,traces/opus/Y2-5.json,no flagged deviation
+opus,Y02,visuals_level_5,205,205,traces/opus/Y2-5.json,no flagged deviation
+opus,Y02,whole_board_level_5,1,1,traces/opus/Y2-5.json,no flagged deviation
+neon,P01,full_reviews,72,72,traces/neon/P1.json,no flagged deviation
+neon,L01,discovery_3,576,576,traces/neon/RT1-3.json,no flagged deviation
+neon,L01,discovery_4,576,576,traces/neon/RT1-4.json,no flagged deviation
+neon,L01+T01,whole_updates,64,64,traces/neon/RT1-3.json,no flagged deviation
+neon,P02,full_reviews,72,72,traces/neon/P2.json,no flagged deviation
+neon,L02,discovery_3,576,576,traces/neon/RT2-3.json,no flagged deviation
+neon,L02,discovery_4,576,576,traces/neon/RT2-4.json,no flagged deviation
+neon,L02+T02,whole_updates,64,64,traces/neon/RT2-3.json,no flagged deviation
+neon,P03,full_reviews,72,72,traces/neon/P3.json,no flagged deviation
+neon,L03,discovery_3,576,576,traces/neon/RT3-3.json,no flagged deviation
+neon,L03,discovery_4,576,576,traces/neon/RT3-4.json,no flagged deviation
+neon,L03+T03,whole_updates,64,64,traces/neon/RT3-3.json,extra status query
+neon,Y01,steps_level_1,10816,10816,traces/neon/Y1-1.json,no flagged deviation
+neon,Y01,visuals_level_1,78,78,traces/neon/Y1-1.json,no flagged deviation
+neon,Y01,whole_board_level_1,1,1,traces/neon/Y1-1.json,no flagged deviation
+neon,Y01,steps_level_2,3920,3920,traces/neon/Y1-2.json,no flagged deviation
+neon,Y01,visuals_level_2,57,57,traces/neon/Y1-2.json,no flagged deviation
+neon,Y01,whole_board_level_2,1,1,traces/neon/Y1-2.json,no flagged deviation
+neon,Y01,steps_level_3,7796,7796,traces/neon/Y1-3.json,no flagged deviation
+neon,Y01,visuals_level_3,62,62,traces/neon/Y1-3.json,no flagged deviation
+neon,Y01,whole_board_level_3,1,1,traces/neon/Y1-3.json,no flagged deviation
+neon,Y01,steps_level_4,6808,6808,traces/neon/Y1-4.json,no flagged deviation
+neon,Y01,visuals_level_4,85,85,traces/neon/Y1-4.json,no flagged deviation
+neon,Y01,whole_board_level_4,1,1,traces/neon/Y1-4.json,no flagged deviation
+neon,Y01,steps_level_5,9568,9568,traces/neon/Y1-5.json,no flagged deviation
+neon,Y01,visuals_level_5,74,74,traces/neon/Y1-5.json,no flagged deviation
+neon,Y01,whole_board_level_5,1,1,traces/neon/Y1-5.json,no flagged deviation
+neon,Y02,steps_level_1,21456,21456,traces/neon/Y2-1.json,no flagged deviation
+neon,Y02,saves_level_1,1419,1419,traces/neon/Y2-1.json,no flagged deviation
+neon,Y02,visuals_level_1,172,172,traces/neon/Y2-1.json,no flagged deviation
+neon,Y02,whole_board_level_1,1,1,traces/neon/Y2-1.json,no flagged deviation
+neon,Y02,steps_level_2,7800,7800,traces/neon/Y2-2.json,no flagged deviation
+neon,Y02,saves_level_2,571,571,traces/neon/Y2-2.json,no flagged deviation
+neon,Y02,visuals_level_2,95,95,traces/neon/Y2-2.json,no flagged deviation
+neon,Y02,whole_board_level_2,1,1,traces/neon/Y2-2.json,no flagged deviation
+neon,Y02,steps_level_3,15420,15420,traces/neon/Y2-3.json,no flagged deviation
+neon,Y02,saves_level_3,898,898,traces/neon/Y2-3.json,no flagged deviation
+neon,Y02,visuals_level_3,177,177,traces/neon/Y2-3.json,no flagged deviation
+neon,Y02,whole_board_level_3,1,1,traces/neon/Y2-3.json,no flagged deviation
+neon,Y02,steps_level_4,13424,13424,traces/neon/Y2-4.json,no flagged deviation
+neon,Y02,saves_level_4,873,873,traces/neon/Y2-4.json,no flagged deviation
+neon,Y02,visuals_level_4,210,210,traces/neon/Y2-4.json,no flagged deviation
+neon,Y02,whole_board_level_4,1,1,traces/neon/Y2-4.json,no flagged deviation
+neon,Y02,steps_level_5,18936,18936,traces/neon/Y2-5.json,no flagged deviation
+neon,Y02,saves_level_5,933,933,traces/neon/Y2-5.json,no flagged deviation
+neon,Y02,visuals_level_5,205,205,traces/neon/Y2-5.json,no flagged deviation
+neon,Y02,whole_board_level_5,1,1,traces/neon/Y2-5.json,no flagged deviation
